@@ -99,7 +99,32 @@ def convert(e):
         item.update(kind="other", text=names.get(kind, kind))
     return item
 
+CALENDAR = Path("site/data/calendar.json")
+QUERY = """query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{
+weeks{contributionDays{date contributionCount contributionLevel}}}}}}"""
+LEVELS = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"]
+
+def graphql(query, variables):
+    req = urllib.request.Request(API + "/graphql",
+        data=json.dumps({"query": query, "variables": variables}).encode(),
+        headers={"Authorization": "Bearer " + os.environ.get("GITHUB_TOKEN", ""), "User-Agent": USER})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        body = json.load(r)
+    if body.get("errors"):
+        raise RuntimeError(body["errors"])
+    return body["data"]
+
+def update_calendar():
+    """The last year of the profile's contribution graph: date -> [count, level]."""
+    weeks = graphql(QUERY, {"login": USER})["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+    days = {d["date"]: [d["contributionCount"], LEVELS.index(d["contributionLevel"])]
+            for w in weeks for d in w["contributionDays"]}
+    CALENDAR.parent.mkdir(parents=True, exist_ok=True)
+    CALENDAR.write_text(json.dumps(days, separators=(",", ":")) + "\n")
+    print(f"calendar: {len(days)} days")
+
 def main():
+    update_calendar()
     old = json.loads(OUT.read_text())["events"] if OUT.exists() else []
     seen = {e["id"] for e in old}
     new = []

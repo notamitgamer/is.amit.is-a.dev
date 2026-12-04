@@ -45,7 +45,7 @@ const $ = s => document.querySelector(s);
 const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
 const ago = t => { const m = Math.max(0, (Date.now() - new Date(t)) / 60000 | 0);
   return m < 60 ? m + "m ago" : m < 1440 ? (m / 60 | 0) + "h ago" : (m / 1440 | 0) + "d ago"; };
-let events = [], filter = "all", limit = 50, group = "all", day = null;
+let calendar = {}, events = [], filter = "all", limit = 50, group = "all", day = null;
 
 const key = d => d.toLocaleDateString("en-CA"); // YYYY-MM-DD in the viewer's time zone
 const nice = k => new Date(k + "T00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
@@ -54,15 +54,18 @@ function graph(list) {
   const counts = {};
   list.forEach(e => { const k = key(new Date(e.time)); counts[k] = (counts[k] || 0) + 1; });
   const max = Math.max(1, ...Object.values(counts));
+  // unfiltered, show the profile's own graph; the activity feed only covers recent weeks
+  const full = filter === "all" && group === "all" && Object.keys(calendar).length > 0;
   // at least 20 weeks, further back if the data goes further, starting on a Sunday
   const start = new Date(); start.setHours(12, 0, 0, 0); start.setDate(start.getDate() - 139);
+  if (full) start.setTime(new Date(Object.keys(calendar).sort()[0] + "T12:00"));
   if (events.length) { const first = new Date(events[events.length - 1].time); first.setHours(12, 0, 0, 0); if (first < start) start.setTime(first); }
   start.setDate(start.getDate() - start.getDay());
   const boxes = [], today = key(new Date());
   for (const d = new Date(start); key(d) <= today; d.setDate(d.getDate() + 1)) {
-    const k = key(d), n = counts[k] || 0, b = el("button");
-    b.dataset.level = n ? Math.ceil(n / max * 4) : 0;
-    b.title = `${nice(k)}: ${n} event(s)`;
+    const k = key(d), n = full ? (calendar[k]?.[0] || 0) : (counts[k] || 0), b = el("button");
+    b.dataset.level = full ? (calendar[k]?.[1] || 0) : n ? Math.ceil(n / max * 4) : 0;
+    b.title = `${nice(k)}: ${n} ${full ? "contribution(s)" : "event(s)"}`;
     b.setAttribute("aria-label", b.title);
     b.setAttribute("aria-pressed", k === day);
     b.dataset.day = k;
@@ -83,6 +86,11 @@ function render() {
   const list = day ? matched.filter(e => key(new Date(e.time)) === day) : matched;
   $("#day").textContent = day ? `${nice(day)}: ${list.length} event(s)` : "Click a box to see that day.";
   $("#clear").hidden = !day;
+  if (day && calendar[day]) {
+    const a = el("a", `${calendar[day][0]} contribution(s) on GitHub`);
+    a.href = `https://github.com/notamitgamer?tab=overview&from=${day}&to=${day}`;
+    $("#day").append(" · ", a);
+  }
   $("main").replaceChildren(...list.slice(0, limit).map(e => {
     const a = el("article"), link = el("a", e.text);
     link.href = e.url;
@@ -97,7 +105,7 @@ function render() {
     }
     return a;
   }));
-  if (!list.length) $("main").append(el("p", "Nothing here yet.", "dim"));
+  if (!list.length) $("main").append(el("p", day ? "No saved details for this day." : "Nothing here yet.", "dim"));
   $("#more").hidden = list.length <= limit;
 }
 
@@ -115,7 +123,9 @@ buttons($("#repos"), [["all","All repos"],["is-a-dev","is-a-dev"],["free-domains
 $("#clear").onclick = () => { day = null; limit = 50; render(); };
 $("#more").onclick = () => { limit += 50; render(); };
 
-fetch("data/events.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => {
+const load = url => fetch(url, { cache: "no-cache" }).then(r => { if (!r.ok) throw 0; return r.json(); });
+Promise.all([load("data/events.json"), load("data/calendar.json").catch(() => ({}))]).then(([d, c]) => {
+  calendar = c;
   events = d.events;
   const last = events[0];
   const days = last ? (Date.now() - new Date(last.time)) / 864e5 : Infinity;
