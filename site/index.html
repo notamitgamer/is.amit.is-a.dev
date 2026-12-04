@@ -20,6 +20,13 @@ article{border-top:1px solid var(--line);padding:12px 0}
 ul{margin:6px 0;padding-left:18px}
 button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:6px;padding:4px 10px;margin:0 4px 6px 0;cursor:pointer}
 button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
+#graph{display:grid;grid-template-rows:repeat(7,14px);grid-auto-flow:column;grid-auto-columns:14px;gap:3px;overflow-x:auto;padding:3px;margin:20px 0 6px}
+#graph button{margin:0;padding:0;border:0;border-radius:3px;background:var(--line)}
+#graph button[data-level="1"]{background:color-mix(in srgb,var(--acc) 35%,var(--bg))}
+#graph button[data-level="2"]{background:color-mix(in srgb,var(--acc) 55%,var(--bg))}
+#graph button[data-level="3"]{background:color-mix(in srgb,var(--acc) 78%,var(--bg))}
+#graph button[data-level="4"]{background:var(--acc)}
+#graph button[aria-pressed=true]{outline:2px solid var(--fg)}
 </style>
 </head>
 <body>
@@ -29,6 +36,8 @@ button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
 <small>Yes, the URL has an extra "is". Devs ship bugs. <a href="https://github.com/notamitgamer">Check for yourself</a>.</small>
 <nav id="types" style="margin:28px 0 8px"></nav>
 <nav id="repos" style="margin-bottom:8px"></nav>
+<div id="graph" aria-label="Activity per day"></div>
+<p><span id="day" class="dim">Click a box to see that day.</span> <button id="clear" hidden>Show all days</button></p>
 <main></main>
 <button id="more" hidden>Show more</button>
 <script>
@@ -36,13 +45,44 @@ const $ = s => document.querySelector(s);
 const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
 const ago = t => { const m = Math.max(0, (Date.now() - new Date(t)) / 60000 | 0);
   return m < 60 ? m + "m ago" : m < 1440 ? (m / 60 | 0) + "h ago" : (m / 1440 | 0) + "d ago"; };
-let events = [], filter = "all", limit = 50, group = "all";
+let events = [], filter = "all", limit = 50, group = "all", day = null;
+
+const key = d => d.toLocaleDateString("en-CA"); // YYYY-MM-DD in the viewer's time zone
+const nice = k => new Date(k + "T00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+
+function graph(list) {
+  const counts = {};
+  list.forEach(e => { const k = key(new Date(e.time)); counts[k] = (counts[k] || 0) + 1; });
+  const max = Math.max(1, ...Object.values(counts));
+  // at least 20 weeks, further back if the data goes further, starting on a Sunday
+  const start = new Date(); start.setHours(12, 0, 0, 0); start.setDate(start.getDate() - 139);
+  if (events.length) { const first = new Date(events[events.length - 1].time); first.setHours(12, 0, 0, 0); if (first < start) start.setTime(first); }
+  start.setDate(start.getDate() - start.getDay());
+  const boxes = [], today = key(new Date());
+  for (const d = new Date(start); key(d) <= today; d.setDate(d.getDate() + 1)) {
+    const k = key(d), n = counts[k] || 0, b = el("button");
+    b.dataset.level = n ? Math.ceil(n / max * 4) : 0;
+    b.title = `${nice(k)}: ${n} event(s)`;
+    b.setAttribute("aria-label", b.title);
+    b.setAttribute("aria-pressed", k === day);
+    b.dataset.day = k;
+    b.onclick = () => { day = day === k ? null : k; limit = 50; render(); };
+    boxes.push(b);
+  }
+  const g = $("#graph"), x = g.scrollLeft, firstDraw = !g.children.length;
+  g.replaceChildren(...boxes);
+  g.scrollLeft = firstDraw ? g.scrollWidth : x;
+}
 
 // matches an owner, a repo name, or a full "owner/repo"
 const inGroup = (repo, g) => g === "all" || repo === g || repo.split("/").includes(g);
 
 function render() {
-  const list = events.filter(e => (filter === "all" || e.kind === filter) && inGroup(e.repo, group));
+  const matched = events.filter(e => (filter === "all" || e.kind === filter) && inGroup(e.repo, group));
+  graph(matched);
+  const list = day ? matched.filter(e => key(new Date(e.time)) === day) : matched;
+  $("#day").textContent = day ? `${nice(day)}: ${list.length} event(s)` : "Click a box to see that day.";
+  $("#clear").hidden = !day;
   $("main").replaceChildren(...list.slice(0, limit).map(e => {
     const a = el("article"), link = el("a", e.text);
     link.href = e.url;
@@ -72,6 +112,7 @@ function buttons(nav, options, pick) {
 }
 buttons($("#types"), [["all","All"],["push","Pushes"],["pr","PRs & reviews"],["issue","Issues"],["comment","Comments"],["other","Other"]], k => filter = k);
 buttons($("#repos"), [["all","All repos"],["is-a-dev","is-a-dev"],["free-domains/is-a.bot","is-a-bot"],["wdhdev/free-for-life","free-for-life"]], k => group = k);
+$("#clear").onclick = () => { day = null; limit = 50; render(); };
 $("#more").onclick = () => { limit += 50; render(); };
 
 fetch("data/events.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => {
