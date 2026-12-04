@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is Amit a dev?</title>
+<style>
+:root{color-scheme:light dark;--bg:#fafaf7;--fg:#161616;--dim:#6b6b6b;--line:#ddd;--acc:#15803d}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1110;--fg:#e8e8e3;--dim:#8d928e;--line:#2a2e2b;--acc:#4ade80}}
+body{background:var(--bg);color:var(--fg);font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;max-width:720px;margin:auto;padding:48px 16px;overflow-wrap:anywhere}
+h1{font-size:clamp(28px,7vw,48px);margin:0}
+#verdict{color:var(--acc);font-size:20px;margin:8px 0}
+small,.dim{color:var(--dim)}
+a{color:inherit}
+article{border-top:1px solid var(--line);padding:12px 0}
+ul{margin:6px 0;padding-left:18px}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:6px;padding:4px 10px;margin:0 4px 6px 0;cursor:pointer}
+button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
+</style>
+</head>
+<body>
+<h1>Is Amit a dev?</h1>
+<p id="verdict">Checking…</p>
+<small>Yes, the URL has an extra "is". Devs ship bugs. <a href="https://github.com/notamitgamer">Check for yourself</a>.</small>
+<nav style="margin:28px 0 8px"></nav>
+<main></main>
+<button id="more" hidden>Show more</button>
+<script>
+const $ = s => document.querySelector(s);
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
+const ago = t => { const m = Math.max(0, (Date.now() - new Date(t)) / 60000 | 0);
+  return m < 60 ? m + "m ago" : m < 1440 ? (m / 60 | 0) + "h ago" : (m / 1440 | 0) + "d ago"; };
+let events = [], filter = "all", limit = 50;
+
+function render() {
+  const list = events.filter(e => filter === "all" || e.kind === filter);
+  $("main").replaceChildren(...list.slice(0, limit).map(e => {
+    const a = el("article"), link = el("a", e.text);
+    link.href = e.url;
+    a.append(link, " in " + e.repo + " ", el("span", ago(e.time), "dim"));
+    if (e.title) a.append(el("div", e.title, "dim"));
+    const lines = [...(e.commits || []), ...(e.files || []).map(f => f.status + ": " + f.name)];
+    if (lines.length) {
+      const d = el("details"), ul = el("ul");
+      ul.append(...lines.map(l => el("li", l)));
+      d.append(el("summary", `${(e.commits || []).length} commit(s), ${(e.files || []).length} file(s)`, "dim"), ul);
+      a.append(d);
+    }
+    return a;
+  }));
+  if (!list.length) $("main").append(el("p", "Nothing here yet.", "dim"));
+  $("#more").hidden = list.length <= limit;
+}
+
+for (const [key, label] of [["all","All"],["push","Pushes"],["pr","PRs & reviews"],["issue","Issues"],["comment","Comments"],["other","Other"]]) {
+  const b = el("button", label);
+  b.setAttribute("aria-pressed", key === filter);
+  b.onclick = () => { filter = key; limit = 50;
+    document.querySelectorAll("nav button").forEach(x => x.setAttribute("aria-pressed", x === b)); render(); };
+  $("nav").append(b);
+}
+$("#more").onclick = () => { limit += 50; render(); };
+
+fetch("data/events.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => {
+  events = d.events;
+  const last = events[0];
+  const days = last ? (Date.now() - new Date(last.time)) / 864e5 : Infinity;
+  $("#verdict").textContent = !last ? "No evidence yet." :
+    (days < 1 ? "Yes. " : days < 7 ? "Probably. " : "Allegedly. ") + "Last seen doing dev things " + ago(last.time) + ".";
+  render();
+}).catch(() => $("#verdict").textContent = "Couldn't load the evidence.");
+</script>
+</body>
+</html>
