@@ -38,6 +38,25 @@ def push_details(repo, p):
         "files": [{"name": f["filename"], "status": f["status"]} for f in data.get("files", [])][:50],
     }
 
+def add_pr_titles(events):
+    """The events feed leaves out PR titles, so look up the missing ones."""
+    titles, changed = {}, False
+    for e in events:
+        if e["kind"] != "pr" or e["title"]:
+            continue
+        repo, n = e["repo"], e["url"].rsplit("/", 1)[-1]
+        if (repo, n) not in titles:
+            try:
+                titles[repo, n] = first_line(get(f"/repos/{repo}/pulls/{n}")["title"])
+            except urllib.error.HTTPError as err:
+                print(f"no title for {repo}#{n}: HTTP {err.code}")
+                if err.code in (403, 429):  # rate limited; the next run continues
+                    break
+                titles[repo, n] = ""
+        if titles[repo, n]:
+            e["title"], changed = titles[repo, n], True
+    return changed
+
 def convert(e):
     kind, p, repo = e["type"], e.get("payload", {}), e["repo"]["name"]
     item = {"id": e["id"], "time": e["created_at"], "repo": repo,
@@ -90,10 +109,10 @@ def main():
         new += [convert(e) for e in fresh]
         if len(batch) < 100 or len(fresh) < len(batch):
             break
-    if not new:
+    events = sorted(new + old, key=lambda e: (e["time"], e["id"]), reverse=True)[:KEEP]
+    if not add_pr_titles(events) and not new:
         print("nothing new")
         return
-    events = sorted(new + old, key=lambda e: (e["time"], e["id"]), reverse=True)[:KEEP]
     OUT.parent.mkdir(parents=True, exist_ok=True)
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     OUT.write_text(json.dumps({"updated": now, "events": events}, indent=1) + "\n")

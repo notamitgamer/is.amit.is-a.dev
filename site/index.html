@@ -66,7 +66,7 @@ function buttons(nav, options, pick) {
   });
 }
 buttons($("#types"), [["all","All"],["push","Pushes"],["pr","PRs & reviews"],["issue","Issues"],["comment","Comments"],["other","Other"]], k => filter = k);
-buttons($("#repos"), [["all","All repos"],["is-a-dev","is-a-dev"],["is-a-bot","is-a-bot"],["wdhdev/free-for-life","free-for-life"]], k => group = k);
+buttons($("#repos"), [["all","All repos"],["is-a-dev","is-a-dev"],["free-domains/is-a.bot","is-a-bot"],["wdhdev/free-for-life","free-for-life"]], k => group = k);
 $("#more").onclick = () => { limit += 50; render(); };
 
 fetch("data/events.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => {
