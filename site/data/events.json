@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T08:30:25Z",
+ "updated": "2026-12-04T08:37:03Z",
  "events": [
   {
    "id": "22242276368",
    "time": "2026-12-04T08:17:07Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/11",
-   "title": "",
+   "title": "Archive script: skip when unconfigured, clear 401 message",
    "kind": "pr",
    "text": "merged PR #11"
   },
@@ -15,7 +15,7 @@
    "time": "2026-12-04T08:13:16Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/11",
-   "title": "",
+   "title": "Archive script: skip when unconfigured, clear 401 message",
    "kind": "pr",
    "text": "opened PR #11"
   },
@@ -24,7 +24,7 @@
    "time": "2026-12-04T08:10:28Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/10",
-   "title": "",
+   "title": "Clay logo + dim bolt on non-dispatch workflows",
    "kind": "pr",
    "text": "merged PR #10"
   },
@@ -33,7 +33,7 @@
    "time": "2026-12-04T08:10:11Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/10",
-   "title": "",
+   "title": "Clay logo + dim bolt on non-dispatch workflows",
    "kind": "pr",
    "text": "opened PR #10"
   },
@@ -42,7 +42,7 @@
    "time": "2026-12-04T03:44:40Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/9",
-   "title": "",
+   "title": "Plain-English cron descriptions",
    "kind": "pr",
    "text": "merged PR #9"
   },
@@ -51,7 +51,7 @@
    "time": "2026-12-04T03:12:54Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/9",
-   "title": "",
+   "title": "Plain-English cron descriptions",
    "kind": "pr",
    "text": "opened PR #9"
   },
@@ -60,7 +60,7 @@
    "time": "2026-12-04T03:01:56Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/8",
-   "title": "",
+   "title": "Schedules tab + friendly schedule picker",
    "kind": "pr",
    "text": "merged PR #8"
   },
@@ -69,7 +69,7 @@
    "time": "2026-12-04T03:01:38Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/8",
-   "title": "",
+   "title": "Schedules tab + friendly schedule picker",
    "kind": "pr",
    "text": "opened PR #8"
   },
@@ -78,7 +78,7 @@
    "time": "2026-12-04T02:54:50Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/7",
-   "title": "",
+   "title": "Schedules (fired by the dashboard via workflow_dispatch)",
    "kind": "pr",
    "text": "merged PR #7"
   },
@@ -87,7 +87,7 @@
    "time": "2026-12-04T02:53:34Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/7",
-   "title": "",
+   "title": "Schedules (fired by the dashboard via workflow_dispatch)",
    "kind": "pr",
    "text": "opened PR #7"
   },
@@ -127,7 +127,7 @@
    "time": "2026-12-03T17:01:52Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/6",
-   "title": "",
+   "title": "Animated tab icons (Lucide animated set)",
    "kind": "pr",
    "text": "merged PR #6"
   },
@@ -136,7 +136,7 @@
    "time": "2026-12-03T16:15:26Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/6",
-   "title": "",
+   "title": "Animated tab icons (Lucide animated set)",
    "kind": "pr",
    "text": "opened PR #6"
   },
@@ -154,7 +154,7 @@
    "time": "2026-12-03T13:23:41Z",
    "repo": "free-domains/is-a.bot",
    "url": "https://github.com/free-domains/is-a.bot/pull/960",
-   "title": "",
+   "title": "Register garudaterbang.is-a.bot",
    "kind": "pr",
    "text": "reviewed PR #960 (commented)"
   },
@@ -163,7 +163,7 @@
    "time": "2026-12-03T13:22:44Z",
    "repo": "free-domains/is-a.bot",
    "url": "https://github.com/free-domains/is-a.bot/pull/959",
-   "title": "",
+   "title": "Add JSON configuration for GitHub Pages challenge",
    "kind": "pr",
    "text": "reviewed PR #959 (approved)"
   },
@@ -181,7 +181,7 @@
    "time": "2026-12-03T13:20:06Z",
    "repo": "free-domains/is-a.bot",
    "url": "https://github.com/free-domains/is-a.bot/pull/958",
-   "title": "",
+   "title": "Register nuomi.is-a.bot",
    "kind": "pr",
    "text": "reviewed PR #958 (commented)"
   },
@@ -190,7 +190,7 @@
    "time": "2026-12-03T13:18:20Z",
    "repo": "free-domains/is-a.bot",
    "url": "https://github.com/free-domains/is-a.bot/pull/951",
-   "title": "",
+   "title": "Add GitHub verification TXT for ayanxd.is-a.bot",
    "kind": "pr",
    "text": "reviewed PR #951 (approved)"
   },
@@ -218,7 +218,7 @@
    "time": "2026-12-03T13:11:17Z",
    "repo": "free-domains/is-a.bot",
    "url": "https://github.com/free-domains/is-a.bot/pull/956",
-   "title": "",
+   "title": "Add GitHub Pages verification TXT record for sg.is-a.bot",
    "kind": "pr",
    "text": "reviewed PR #956 (approved)"
   },
@@ -246,7 +246,7 @@
    "time": "2026-12-03T13:10:59Z",
    "repo": "free-domains/is-a.bot",
    "url": "https://github.com/free-domains/is-a.bot/pull/955",
-   "title": "",
+   "title": "Add GitHub Pages verification TXT record for sck.is-a.bot",
    "kind": "pr",
    "text": "reviewed PR #955 (approved)"
   },
@@ -274,7 +274,7 @@
    "time": "2026-12-03T13:10:41Z",
    "repo": "free-domains/is-a.bot",
    "url": "https://github.com/free-domains/is-a.bot/pull/954",
-   "title": "",
+   "title": "Add GitHub Pages verification TXT record for abc.is-a.bot",
    "kind": "pr",
    "text": "reviewed PR #954 (approved)"
   },
@@ -283,7 +283,7 @@
    "time": "2026-12-03T13:10:20Z",
    "repo": "free-domains/is-a.bot",
    "url": "https://github.com/free-domains/is-a.bot/pull/954",
-   "title": "",
+   "title": "Add GitHub Pages verification TXT record for abc.is-a.bot",
    "kind": "pr",
    "text": "reviewed PR #954 (commented)"
   },
@@ -292,7 +292,7 @@
    "time": "2026-12-03T13:10:01Z",
    "repo": "free-domains/is-a.bot",
    "url": "https://github.com/free-domains/is-a.bot/pull/953",
-   "title": "",
+   "title": "Add dog.json for dog.is-a.bot domain",
    "kind": "pr",
    "text": "reviewed PR #953 (approved)"
   },
@@ -301,7 +301,7 @@
    "time": "2026-12-03T13:08:04Z",
    "repo": "free-domains/is-a.bot",
    "url": "https://github.com/free-domains/is-a.bot/pull/953",
-   "title": "",
+   "title": "Add dog.json for dog.is-a.bot domain",
    "kind": "pr",
    "text": "reviewed PR #953 (commented)"
   },
@@ -310,7 +310,7 @@
    "time": "2026-12-03T13:07:29Z",
    "repo": "free-domains/is-a.bot",
    "url": "https://github.com/free-domains/is-a.bot/pull/952",
-   "title": "",
+   "title": "Add noxuscenter.is-a.bot",
    "kind": "pr",
    "text": "reviewed PR #952 (approved)"
   },
@@ -338,7 +338,7 @@
    "time": "2026-12-03T13:04:46Z",
    "repo": "free-domains/is-a.bot",
    "url": "https://github.com/free-domains/is-a.bot/pull/950",
-   "title": "",
+   "title": "Add Zoho TXT verification for vom-ai-agent-lab",
    "kind": "pr",
    "text": "reviewed PR #950 (approved)"
   },
@@ -356,7 +356,7 @@
    "time": "2026-12-03T11:51:32Z",
    "repo": "free-domains/is-a.bot",
    "url": "https://github.com/free-domains/is-a.bot/pull/949",
-   "title": "",
+   "title": "feat(domains): add GitHub Pages verification for zaidhmi.is-a.bot",
    "kind": "pr",
    "text": "reviewed PR #949 (commented)"
   },
@@ -365,7 +365,7 @@
    "time": "2026-12-03T11:51:28Z",
    "repo": "free-domains/is-a.bot",
    "url": "https://github.com/free-domains/is-a.bot/pull/949",
-   "title": "",
+   "title": "feat(domains): add GitHub Pages verification for zaidhmi.is-a.bot",
    "kind": "pr",
    "text": "closed PR #949"
   },
@@ -383,7 +383,7 @@
    "time": "2026-12-03T11:49:49Z",
    "repo": "free-domains/is-a.bot",
    "url": "https://github.com/free-domains/is-a.bot/pull/931",
-   "title": "",
+   "title": "domain: create aigel.is-a.bot",
    "kind": "pr",
    "text": "reviewed PR #931 (approved)"
   },
@@ -410,7 +410,7 @@
    "time": "2026-12-03T08:16:26Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/5",
-   "title": "",
+   "title": "Remove tab icon animation",
    "kind": "pr",
    "text": "merged PR #5"
   },
@@ -419,7 +419,7 @@
    "time": "2026-12-03T08:16:05Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/5",
-   "title": "",
+   "title": "Remove tab icon animation",
    "kind": "pr",
    "text": "opened PR #5"
   },
@@ -437,7 +437,7 @@
    "time": "2026-12-03T08:11:21Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/4",
-   "title": "",
+   "title": "Run now (workflow_dispatch aware) + tab icon animation",
    "kind": "pr",
    "text": "merged PR #4"
   },
@@ -446,7 +446,7 @@
    "time": "2026-12-03T08:04:17Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/4",
-   "title": "",
+   "title": "Run now (workflow_dispatch aware) + tab icon animation",
    "kind": "pr",
    "text": "opened PR #4"
   },
@@ -455,7 +455,7 @@
    "time": "2026-12-03T07:59:29Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/3",
-   "title": "",
+   "title": "Workflows repo filter + smoother bottom sheet",
    "kind": "pr",
    "text": "merged PR #3"
   },
@@ -464,7 +464,7 @@
    "time": "2026-12-03T07:55:02Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/3",
-   "title": "",
+   "title": "Workflows repo filter + smoother bottom sheet",
    "kind": "pr",
    "text": "opened PR #3"
   },
@@ -482,7 +482,7 @@
    "time": "2026-12-03T00:26:39Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/2",
-   "title": "",
+   "title": "Read-only dashboard, reliable polling, Noto Sans Mono redesign",
    "kind": "pr",
    "text": "merged PR #2"
   },
@@ -491,7 +491,7 @@
    "time": "2026-12-03T00:23:34Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/2",
-   "title": "",
+   "title": "Read-only dashboard, reliable polling, Noto Sans Mono redesign",
    "kind": "pr",
    "text": "opened PR #2"
   },
@@ -500,7 +500,7 @@
    "time": "2026-12-02T14:25:40Z",
    "repo": "wdhdev/free-for-life",
    "url": "https://github.com/wdhdev/free-for-life/pull/307",
-   "title": "",
+   "title": "Add AlmaLinux, Alpine Linux, Bazzite, CachyOS, EndeavourOS, Fedora, Gentoo, Manjaro, MX Linux, Pop!_OS, Qubes OS, Rocky Linux and Void Linux",
    "kind": "pr",
    "text": "merged PR #307"
   },
@@ -509,7 +509,7 @@
    "time": "2026-12-02T08:18:37Z",
    "repo": "wdhdev/free-for-life",
    "url": "https://github.com/wdhdev/free-for-life/pull/307",
-   "title": "",
+   "title": "Add AlmaLinux, Alpine Linux, Bazzite, CachyOS, EndeavourOS, Fedora, Gentoo, Manjaro, MX Linux, Pop!_OS, Qubes OS, Rocky Linux and Void Linux",
    "kind": "pr",
    "text": "opened PR #307"
   },
@@ -554,7 +554,7 @@
    "time": "2026-12-02T07:55:25Z",
    "repo": "wdhdev/free-for-life",
    "url": "https://github.com/wdhdev/free-for-life/pull/260",
-   "title": "",
+   "title": "Add Formkove to Forms",
    "kind": "pr",
    "text": "reviewed PR #260 (approved)"
   },
@@ -563,7 +563,7 @@
    "time": "2026-12-02T07:53:57Z",
    "repo": "wdhdev/free-for-life",
    "url": "https://github.com/wdhdev/free-for-life/pull/260",
-   "title": "",
+   "title": "Add Formkove to Forms",
    "kind": "pr",
    "text": "reviewed PR #260 (commented)"
   },
@@ -581,7 +581,7 @@
    "time": "2026-12-02T07:52:03Z",
    "repo": "wdhdev/free-for-life",
    "url": "https://github.com/wdhdev/free-for-life/pull/259",
-   "title": "",
+   "title": "Add Out Plane to Code Editors",
    "kind": "pr",
    "text": "reviewed PR #259 (commented)"
   },
@@ -590,7 +590,7 @@
    "time": "2026-12-02T07:52:02Z",
    "repo": "wdhdev/free-for-life",
    "url": "https://github.com/wdhdev/free-for-life/pull/259",
-   "title": "",
+   "title": "Add Out Plane to Code Editors",
    "kind": "pr",
    "text": "closed PR #259"
   },
@@ -608,7 +608,7 @@
    "time": "2026-12-02T07:47:48Z",
    "repo": "wdhdev/free-for-life",
    "url": "https://github.com/wdhdev/free-for-life/pull/257",
-   "title": "",
+   "title": "Add DESIGN:OS Studio to Design and UI",
    "kind": "pr",
    "text": "reviewed PR #257 (approved)"
   },
@@ -626,7 +626,7 @@
    "time": "2026-12-02T07:45:36Z",
    "repo": "wdhdev/free-for-life",
    "url": "https://github.com/wdhdev/free-for-life/pull/256",
-   "title": "",
+   "title": "Add OneTag AI to Artificial Intelligence",
    "kind": "pr",
    "text": "reviewed PR #256 (commented)"
   },
@@ -635,7 +635,7 @@
    "time": "2026-12-02T07:45:31Z",
    "repo": "wdhdev/free-for-life",
    "url": "https://github.com/wdhdev/free-for-life/pull/256",
-   "title": "",
+   "title": "Add OneTag AI to Artificial Intelligence",
    "kind": "pr",
    "text": "closed PR #256"
   },
@@ -644,7 +644,7 @@
    "time": "2026-12-02T07:37:54Z",
    "repo": "wdhdev/free-for-life",
    "url": "https://github.com/wdhdev/free-for-life/pull/254",
-   "title": "",
+   "title": "Add LogBrew to Monitoring",
    "kind": "pr",
    "text": "reviewed PR #254 (approved)"
   },
@@ -653,7 +653,7 @@
    "time": "2026-12-02T07:35:32Z",
    "repo": "wdhdev/free-for-life",
    "url": "https://github.com/wdhdev/free-for-life/pull/253",
-   "title": "",
+   "title": "Add InboxSetup to Email",
    "kind": "pr",
    "text": "reviewed PR #253 (approved)"
   },
@@ -682,7 +682,7 @@
    "time": "2026-12-02T07:33:20Z",
    "repo": "wdhdev/free-for-life",
    "url": "https://github.com/wdhdev/free-for-life/pull/252",
-   "title": "",
+   "title": "Add Datacircle to APIs, Data and ML",
    "kind": "pr",
    "text": "reviewed PR #252 (approved)"
   },
@@ -691,7 +691,7 @@
    "time": "2026-12-02T07:29:30Z",
    "repo": "wdhdev/free-for-life",
    "url": "https://github.com/wdhdev/free-for-life/pull/252",
-   "title": "",
+   "title": "Add Datacircle to APIs, Data and ML",
    "kind": "pr",
    "text": "reviewed PR #252 (commented)"
   },
@@ -719,7 +719,7 @@
    "time": "2026-12-02T07:27:08Z",
    "repo": "wdhdev/free-for-life",
    "url": "https://github.com/wdhdev/free-for-life/pull/251",
-   "title": "",
+   "title": "Add CoolColor Space Gradient Generator to Design and UI",
    "kind": "pr",
    "text": "reviewed PR #251 (approved)"
   },
@@ -728,7 +728,7 @@
    "time": "2026-12-02T07:24:43Z",
    "repo": "wdhdev/free-for-life",
    "url": "https://github.com/wdhdev/free-for-life/pull/250",
-   "title": "",
+   "title": "Add TryCalculatingNow and TryQuickImg to Design and UI, TryDevSnip to APIs, Data and ML",
    "kind": "pr",
    "text": "labeled PR #250"
   },
@@ -737,7 +737,7 @@
    "time": "2026-12-02T07:24:43Z",
    "repo": "wdhdev/free-for-life",
    "url": "https://github.com/wdhdev/free-for-life/pull/250",
-   "title": "",
+   "title": "Add TryCalculatingNow and TryQuickImg to Design and UI, TryDevSnip to APIs, Data and ML",
    "kind": "pr",
    "text": "reviewed PR #250 (changes requested)"
   },
@@ -765,7 +765,7 @@
    "time": "2026-12-02T07:17:50Z",
    "repo": "wdhdev/free-for-life",
    "url": "https://github.com/wdhdev/free-for-life/pull/249",
-   "title": "",
+   "title": "Add positron",
    "kind": "pr",
    "text": "reviewed PR #249 (approved)"
   },
@@ -944,7 +944,7 @@
    "time": "2026-12-02T02:45:56Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/1",
-   "title": "",
+   "title": "GitHub Actions dashboard (Cloudflare Workers + D1)",
    "kind": "pr",
    "text": "merged PR #1"
   },
@@ -1007,7 +1007,7 @@
    "time": "2026-12-02T02:31:02Z",
    "repo": "notamitgamer/actions",
    "url": "https://github.com/notamitgamer/actions/pull/1",
-   "title": "",
+   "title": "GitHub Actions dashboard (Cloudflare Workers + D1)",
    "kind": "pr",
    "text": "opened PR #1"
   },
@@ -1025,7 +1025,7 @@
    "time": "2026-12-01T15:12:53Z",
    "repo": "free-domains/is-a.bot",
    "url": "https://github.com/free-domains/is-a.bot/pull/960",
-   "title": "",
+   "title": "Register garudaterbang.is-a.bot",
    "kind": "pr",
    "text": "closed PR #960"
   },
@@ -1034,7 +1034,7 @@
    "time": "2026-12-01T12:34:04Z",
    "repo": "free-domains/is-a.bot",
    "url": "https://github.com/free-domains/is-a.bot/pull/958",
-   "title": "",
+   "title": "Register nuomi.is-a.bot",
    "kind": "pr",
    "text": "closed PR #958"
   },
@@ -1181,7 +1181,7 @@
    "time": "2026-12-01T11:52:32Z",
    "repo": "notamitgamer/bsc",
    "url": "https://github.com/notamitgamer/bsc/pull/165",
-   "title": "",
+   "title": "Restyle site with Noir Pink theme and update semester content",
    "kind": "pr",
    "text": "merged PR #165"
   },
@@ -1190,7 +1190,7 @@
    "time": "2026-12-01T11:51:36Z",
    "repo": "notamitgamer/bsc",
    "url": "https://github.com/notamitgamer/bsc/pull/165",
-   "title": "",
+   "title": "Restyle site with Noir Pink theme and update semester content",
    "kind": "pr",
    "text": "opened PR #165"
   },
@@ -1378,7 +1378,7 @@
    "time": "2026-12-01T11:14:38Z",
    "repo": "notamitgamer/WhatsApp-Logger-Self-Hosted-",
    "url": "https://github.com/notamitgamer/WhatsApp-Logger-Self-Hosted-/pull/17",
-   "title": "",
+   "title": "Enhance contact handling and implement client reconnection logic",
    "kind": "pr",
    "text": "merged PR #17"
   },
@@ -1387,7 +1387,7 @@
    "time": "2026-12-01T11:14:25Z",
    "repo": "notamitgamer/WhatsApp-Logger-Self-Hosted-",
    "url": "https://github.com/notamitgamer/WhatsApp-Logger-Self-Hosted-/pull/17",
-   "title": "",
+   "title": "Enhance contact handling and implement client reconnection logic",
    "kind": "pr",
    "text": "opened PR #17"
   },
@@ -1499,7 +1499,7 @@
    "time": "2026-12-01T09:10:19Z",
    "repo": "notamitgamer/WhatsApp-Logger-Self-Hosted-",
    "url": "https://github.com/notamitgamer/WhatsApp-Logger-Self-Hosted-/pull/16",
-   "title": "",
+   "title": "v4.5.8: fix 405 reconnect loop, offline queue, contact names",
    "kind": "pr",
    "text": "merged PR #16"
   },
@@ -1508,7 +1508,7 @@
    "time": "2026-12-01T09:09:29Z",
    "repo": "notamitgamer/WhatsApp-Logger-Self-Hosted-",
    "url": "https://github.com/notamitgamer/WhatsApp-Logger-Self-Hosted-/pull/16",
-   "title": "",
+   "title": "v4.5.8: fix 405 reconnect loop, offline queue, contact names",
    "kind": "pr",
    "text": "opened PR #16"
   },
@@ -1517,7 +1517,7 @@
    "time": "2026-11-30T15:06:25Z",
    "repo": "free-domains/is-a.bot",
    "url": "https://github.com/free-domains/is-a.bot/pull/946",
-   "title": "",
+   "title": "Register Deer in a Box bot subdomains",
    "kind": "pr",
    "text": "closed PR #946"
   },
@@ -1526,7 +1526,7 @@
    "time": "2026-11-30T14:00:13Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63483",
-   "title": "",
+   "title": "Add aevum.indirect-b.is-a.dev (Firebase Hosting)",
    "kind": "pr",
    "text": "labeled PR #63483"
   },
@@ -1535,7 +1535,7 @@
    "time": "2026-11-30T14:00:13Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63483",
-   "title": "",
+   "title": "Add aevum.indirect-b.is-a.dev (Firebase Hosting)",
    "kind": "pr",
    "text": "labeled PR #63483"
   },
@@ -1553,7 +1553,7 @@
    "time": "2026-11-30T13:56:08Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63483",
-   "title": "",
+   "title": "Add aevum.indirect-b.is-a.dev (Firebase Hosting)",
    "kind": "pr",
    "text": "reviewed PR #63483 (commented)"
   },
@@ -1562,7 +1562,7 @@
    "time": "2026-11-30T13:56:04Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63483",
-   "title": "",
+   "title": "Add aevum.indirect-b.is-a.dev (Firebase Hosting)",
    "kind": "pr",
    "text": "closed PR #63483"
   },
@@ -1571,7 +1571,7 @@
    "time": "2026-11-30T13:54:00Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63482",
-   "title": "",
+   "title": "Add www.abdullahsaif.is-a.dev CNAME for Vercel",
    "kind": "pr",
    "text": "reviewed PR #63482 (approved)"
   },
@@ -1611,7 +1611,7 @@
    "time": "2026-11-30T13:53:09Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63480",
-   "title": "",
+   "title": "Register mounirguizani",
    "kind": "pr",
    "text": "reviewed PR #63480 (approved)"
   },
@@ -1620,7 +1620,7 @@
    "time": "2026-11-30T13:52:25Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63480",
-   "title": "",
+   "title": "Register mounirguizani",
    "kind": "pr",
    "text": "reviewed PR #63480 (commented)"
   },
@@ -1629,7 +1629,7 @@
    "time": "2026-11-30T13:51:22Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63479",
-   "title": "",
+   "title": "Add dominhan.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63479 (approved)"
   },
@@ -1638,7 +1638,7 @@
    "time": "2026-11-30T13:50:49Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63479",
-   "title": "",
+   "title": "Add dominhan.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63479 (commented)"
   },
@@ -1669,7 +1669,7 @@
    "time": "2026-11-30T13:44:57Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63477",
-   "title": "",
+   "title": "Modify domain owner and update DNS records",
    "kind": "pr",
    "text": "reviewed PR #63477 (approved)"
   },
@@ -1687,7 +1687,7 @@
    "time": "2026-11-30T13:38:21Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63453",
-   "title": "",
+   "title": "Register prajwalpradhan.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63453 (commented)"
   },
@@ -1714,7 +1714,7 @@
    "time": "2026-11-30T13:36:58Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63451",
-   "title": "",
+   "title": "affer-cli.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #63451"
   },
@@ -1723,7 +1723,7 @@
    "time": "2026-11-30T13:36:58Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63451",
-   "title": "",
+   "title": "affer-cli.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #63451"
   },
@@ -1732,7 +1732,7 @@
    "time": "2026-11-30T13:36:23Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63451",
-   "title": "",
+   "title": "affer-cli.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63451 (commented)"
   },
@@ -1741,7 +1741,7 @@
    "time": "2026-11-30T13:36:17Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63451",
-   "title": "",
+   "title": "affer-cli.is-a.dev",
    "kind": "pr",
    "text": "closed PR #63451"
   },
@@ -1750,7 +1750,7 @@
    "time": "2026-11-30T13:33:31Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63450",
-   "title": "",
+   "title": "Add goosebio.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63450 (approved)"
   },
@@ -1759,7 +1759,7 @@
    "time": "2026-11-30T13:32:53Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63450",
-   "title": "",
+   "title": "Add goosebio.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63450 (commented)"
   },
@@ -1777,7 +1777,7 @@
    "time": "2026-11-30T13:32:31Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63449",
-   "title": "",
+   "title": "Add hos.json for domain configuration",
    "kind": "pr",
    "text": "closed PR #63449"
   },
@@ -1786,7 +1786,7 @@
    "time": "2026-11-30T13:32:25Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63449",
-   "title": "",
+   "title": "Add hos.json for domain configuration",
    "kind": "pr",
    "text": "reviewed PR #63449 (commented)"
   },
@@ -1795,7 +1795,7 @@
    "time": "2026-11-30T13:32:21Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63449",
-   "title": "",
+   "title": "Add hos.json for domain configuration",
    "kind": "pr",
    "text": "labeled PR #63449"
   },
@@ -1804,7 +1804,7 @@
    "time": "2026-11-30T13:32:21Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63449",
-   "title": "",
+   "title": "Add hos.json for domain configuration",
    "kind": "pr",
    "text": "labeled PR #63449"
   },
@@ -1813,7 +1813,7 @@
    "time": "2026-11-30T13:31:55Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63448",
-   "title": "",
+   "title": "Add domain configuration and Vercel verification JSON",
    "kind": "pr",
    "text": "reviewed PR #63448 (approved)"
   },
@@ -1822,7 +1822,7 @@
    "time": "2026-11-30T13:31:23Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63448",
-   "title": "",
+   "title": "Add domain configuration and Vercel verification JSON",
    "kind": "pr",
    "text": "reviewed PR #63448 (commented)"
   },
@@ -1855,7 +1855,7 @@
    "time": "2026-11-30T13:30:49Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63447",
-   "title": "",
+   "title": "Request for anser.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63447 (approved)"
   },
@@ -1873,7 +1873,7 @@
    "time": "2026-11-30T13:28:06Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63446",
-   "title": "",
+   "title": "Church domain requirement",
    "kind": "pr",
    "text": "reviewed PR #63446 (commented)"
   },
@@ -1882,7 +1882,7 @@
    "time": "2026-11-30T13:28:02Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63446",
-   "title": "",
+   "title": "Church domain requirement",
    "kind": "pr",
    "text": "closed PR #63446"
   },
@@ -1891,7 +1891,7 @@
    "time": "2026-11-30T13:26:30Z",
    "repo": "notamitgamer/cdnV2",
    "url": "https://github.com/notamitgamer/cdnV2/pull/76",
-   "title": "",
+   "title": "Restyle UI with Noir Pink colors and updated design elements",
    "kind": "pr",
    "text": "merged PR #76"
   },
@@ -1900,7 +1900,7 @@
    "time": "2026-11-30T13:26:16Z",
    "repo": "notamitgamer/cdnV2",
    "url": "https://github.com/notamitgamer/cdnV2/pull/76",
-   "title": "",
+   "title": "Restyle UI with Noir Pink colors and updated design elements",
    "kind": "pr",
    "text": "opened PR #76"
   },
@@ -1957,7 +1957,7 @@
    "time": "2026-11-30T09:43:16Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63232",
-   "title": "",
+   "title": "Register toriqul.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63232 (commented)"
   },
@@ -1966,7 +1966,7 @@
    "time": "2026-11-30T09:42:43Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63231",
-   "title": "",
+   "title": "Register pranavkolekar.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63231 (approved)"
   },
@@ -1975,7 +1975,7 @@
    "time": "2026-11-30T09:41:33Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63231",
-   "title": "",
+   "title": "Register pranavkolekar.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63231 (commented)"
   },
@@ -1984,7 +1984,7 @@
    "time": "2026-11-30T09:41:16Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63230",
-   "title": "",
+   "title": "Register flexanimes.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63230 (commented)"
   },
@@ -1993,7 +1993,7 @@
    "time": "2026-11-30T09:41:14Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63230",
-   "title": "",
+   "title": "Register flexanimes.is-a.dev",
    "kind": "pr",
    "text": "closed PR #63230"
   },
@@ -2002,7 +2002,7 @@
    "time": "2026-11-30T09:41:02Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63228",
-   "title": "",
+   "title": "Update A record for pratyushkumarrai.is-a.dev to 129.225.115.108",
    "kind": "pr",
    "text": "reviewed PR #63228 (approved)"
   },
@@ -2011,7 +2011,7 @@
    "time": "2026-11-30T09:40:49Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63228",
-   "title": "",
+   "title": "Update A record for pratyushkumarrai.is-a.dev to 129.225.115.108",
    "kind": "pr",
    "text": "reviewed PR #63228 (commented)"
   },
@@ -2020,7 +2020,7 @@
    "time": "2026-11-30T09:39:57Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63227",
-   "title": "",
+   "title": "Create utopiachat.json",
    "kind": "pr",
    "text": "reviewed PR #63227 (commented)"
   },
@@ -2029,7 +2029,7 @@
    "time": "2026-11-30T09:39:43Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63227",
-   "title": "",
+   "title": "Create utopiachat.json",
    "kind": "pr",
    "text": "closed PR #63227"
   },
@@ -2061,7 +2061,7 @@
    "time": "2026-11-30T09:39:09Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63224",
-   "title": "",
+   "title": "Migrate ali-sdg.is-a.dev to Vercel",
    "kind": "pr",
    "text": "reviewed PR #63224 (approved)"
   },
@@ -2090,7 +2090,7 @@
    "time": "2026-11-30T09:38:30Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63223",
-   "title": "",
+   "title": "Register saikumargudelly.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63223 (approved)"
   },
@@ -2099,7 +2099,7 @@
    "time": "2026-11-30T09:38:09Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63223",
-   "title": "",
+   "title": "Register saikumargudelly.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63223 (commented)"
   },
@@ -2108,7 +2108,7 @@
    "time": "2026-11-30T09:37:41Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63222",
-   "title": "",
+   "title": "register for subdomain",
    "kind": "pr",
    "text": "reviewed PR #63222 (approved)"
   },
@@ -2117,7 +2117,7 @@
    "time": "2026-11-30T09:37:36Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63222",
-   "title": "",
+   "title": "register for subdomain",
    "kind": "pr",
    "text": "reviewed PR #63222 (commented)"
   },
@@ -2145,7 +2145,7 @@
    "time": "2026-11-30T09:36:27Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63221",
-   "title": "",
+   "title": "Add domain verification for 'me.pantane.is-a.dev'",
    "kind": "pr",
    "text": "reviewed PR #63221 (approved)"
   },
@@ -2163,7 +2163,7 @@
    "time": "2026-11-30T09:35:45Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63220",
-   "title": "",
+   "title": "Add chenwinny.is-a.dev",
    "kind": "pr",
    "text": "closed PR #63220"
   },
@@ -2172,7 +2172,7 @@
    "time": "2026-11-30T09:35:36Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63220",
-   "title": "",
+   "title": "Add chenwinny.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #63220"
   },
@@ -2181,7 +2181,7 @@
    "time": "2026-11-30T09:35:24Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63220",
-   "title": "",
+   "title": "Add chenwinny.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63220 (commented)"
   },
@@ -2190,7 +2190,7 @@
    "time": "2026-11-30T09:35:22Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63220",
-   "title": "",
+   "title": "Add chenwinny.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #63220"
   },
@@ -2199,7 +2199,7 @@
    "time": "2026-11-30T09:30:29Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63219",
-   "title": "",
+   "title": "Add swayamsaini.json for domain configuration",
    "kind": "pr",
    "text": "reviewed PR #63219 (approved)"
   },
@@ -2208,7 +2208,7 @@
    "time": "2026-11-30T09:24:43Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63219",
-   "title": "",
+   "title": "Add swayamsaini.json for domain configuration",
    "kind": "pr",
    "text": "reviewed PR #63219 (commented)"
   },
@@ -2217,7 +2217,7 @@
    "time": "2026-11-30T09:24:06Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63217",
-   "title": "",
+   "title": "Register me.pantane.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63217 (approved)"
   },
@@ -2226,7 +2226,7 @@
    "time": "2026-11-30T09:23:37Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63216",
-   "title": "",
+   "title": "Add 5.is-a.dev domain record",
    "kind": "pr",
    "text": "reviewed PR #63216 (approved)"
   },
@@ -2244,7 +2244,7 @@
    "time": "2026-11-30T09:22:53Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63214",
-   "title": "",
+   "title": "Register meelaad.is-a.dev",
    "kind": "pr",
    "text": "closed PR #63214"
   },
@@ -2253,7 +2253,7 @@
    "time": "2026-11-30T09:22:24Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63214",
-   "title": "",
+   "title": "Register meelaad.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63214 (commented)"
   },
@@ -2262,7 +2262,7 @@
    "time": "2026-11-30T09:22:22Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63214",
-   "title": "",
+   "title": "Register meelaad.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #63214"
   },
@@ -2271,7 +2271,7 @@
    "time": "2026-11-30T09:22:22Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63214",
-   "title": "",
+   "title": "Register meelaad.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #63214"
   },
@@ -2280,7 +2280,7 @@
    "time": "2026-11-30T09:21:57Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63213",
-   "title": "",
+   "title": "Aina",
    "kind": "pr",
    "text": "closed PR #63213"
   },
@@ -2289,7 +2289,7 @@
    "time": "2026-11-30T09:21:36Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63213",
-   "title": "",
+   "title": "Aina",
    "kind": "pr",
    "text": "reviewed PR #63213 (commented)"
   },
@@ -2298,7 +2298,7 @@
    "time": "2026-11-30T09:21:34Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63213",
-   "title": "",
+   "title": "Aina",
    "kind": "pr",
    "text": "labeled PR #63213"
   },
@@ -2307,7 +2307,7 @@
    "time": "2026-11-30T09:21:34Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63213",
-   "title": "",
+   "title": "Aina",
    "kind": "pr",
    "text": "labeled PR #63213"
   },
@@ -2316,7 +2316,7 @@
    "time": "2026-11-30T09:20:17Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63211",
-   "title": "",
+   "title": "Add mmd.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #63211"
   },
@@ -2325,7 +2325,7 @@
    "time": "2026-11-30T09:20:17Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63211",
-   "title": "",
+   "title": "Add mmd.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #63211"
   },
@@ -2343,7 +2343,7 @@
    "time": "2026-11-30T09:19:58Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63211",
-   "title": "",
+   "title": "Add mmd.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63211 (commented)"
   },
@@ -2352,7 +2352,7 @@
    "time": "2026-11-30T09:19:56Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63211",
-   "title": "",
+   "title": "Add mmd.is-a.dev",
    "kind": "pr",
    "text": "closed PR #63211"
   },
@@ -2384,7 +2384,7 @@
    "time": "2026-11-30T09:19:43Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63210",
-   "title": "",
+   "title": "Add arjunperunelly.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63210 (approved)"
   },
@@ -2393,7 +2393,7 @@
    "time": "2026-11-30T09:19:06Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63210",
-   "title": "",
+   "title": "Add arjunperunelly.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63210 (commented)"
   },
@@ -2402,7 +2402,7 @@
    "time": "2026-11-30T09:18:33Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63209",
-   "title": "",
+   "title": "Create smonk.json",
    "kind": "pr",
    "text": "reviewed PR #63209 (commented)"
   },
@@ -2411,7 +2411,7 @@
    "time": "2026-11-30T09:18:32Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63209",
-   "title": "",
+   "title": "Create smonk.json",
    "kind": "pr",
    "text": "closed PR #63209"
   },
@@ -2420,7 +2420,7 @@
    "time": "2026-11-30T09:18:06Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63208",
-   "title": "",
+   "title": "Vyrn dev patch 1",
    "kind": "pr",
    "text": "reviewed PR #63208 (approved)"
   },
@@ -2429,7 +2429,7 @@
    "time": "2026-11-30T09:16:05Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63208",
-   "title": "",
+   "title": "Vyrn dev patch 1",
    "kind": "pr",
    "text": "reviewed PR #63208 (commented)"
   },
@@ -2438,7 +2438,7 @@
    "time": "2026-11-30T09:15:12Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63207",
-   "title": "",
+   "title": "course-ilos.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63207 (commented)"
   },
@@ -2447,7 +2447,7 @@
    "time": "2026-11-30T09:15:10Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63207",
-   "title": "",
+   "title": "course-ilos.is-a.dev",
    "kind": "pr",
    "text": "closed PR #63207"
   },
@@ -2456,7 +2456,7 @@
    "time": "2026-11-30T09:15:10Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63207",
-   "title": "",
+   "title": "course-ilos.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #63207"
   },
@@ -2465,7 +2465,7 @@
    "time": "2026-11-30T09:15:10Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63207",
-   "title": "",
+   "title": "course-ilos.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #63207"
   },
@@ -2474,7 +2474,7 @@
    "time": "2026-11-30T09:14:58Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63206",
-   "title": "",
+   "title": "Add zeeshanshabbir.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63206 (approved)"
   },
@@ -2483,7 +2483,7 @@
    "time": "2026-11-30T09:13:41Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63206",
-   "title": "",
+   "title": "Add zeeshanshabbir.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63206 (commented)"
   },
@@ -2492,7 +2492,7 @@
    "time": "2026-11-30T09:12:15Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63205",
-   "title": "",
+   "title": "Add chahine.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63205 (approved)"
   },
@@ -2501,7 +2501,7 @@
    "time": "2026-11-30T09:07:22Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63205",
-   "title": "",
+   "title": "Add chahine.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63205 (commented)"
   },
@@ -2510,7 +2510,7 @@
    "time": "2026-11-30T09:07:01Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63204",
-   "title": "",
+   "title": "Merge pull request #1 from is-a-dev/main",
    "kind": "pr",
    "text": "closed PR #63204"
   },
@@ -2519,7 +2519,7 @@
    "time": "2026-11-30T09:06:45Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63204",
-   "title": "",
+   "title": "Merge pull request #1 from is-a-dev/main",
    "kind": "pr",
    "text": "reviewed PR #63204 (commented)"
   },
@@ -2528,7 +2528,7 @@
    "time": "2026-11-30T09:06:43Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63204",
-   "title": "",
+   "title": "Merge pull request #1 from is-a-dev/main",
    "kind": "pr",
    "text": "labeled PR #63204"
   },
@@ -2537,7 +2537,7 @@
    "time": "2026-11-30T09:06:43Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63204",
-   "title": "",
+   "title": "Merge pull request #1 from is-a-dev/main",
    "kind": "pr",
    "text": "labeled PR #63204"
   },
@@ -2565,7 +2565,7 @@
    "time": "2026-11-30T09:06:28Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63202",
-   "title": "",
+   "title": "Register kidus.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63202 (approved)"
   },
@@ -2574,7 +2574,7 @@
    "time": "2026-11-30T09:05:42Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63197",
-   "title": "",
+   "title": "Add bhavyacodes.json for domain configuration",
    "kind": "pr",
    "text": "reviewed PR #63197 (commented)"
   },
@@ -2583,7 +2583,7 @@
    "time": "2026-11-30T09:05:38Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63197",
-   "title": "",
+   "title": "Add bhavyacodes.json for domain configuration",
    "kind": "pr",
    "text": "closed PR #63197"
   },
@@ -2592,7 +2592,7 @@
    "time": "2026-11-30T09:05:38Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63197",
-   "title": "",
+   "title": "Add bhavyacodes.json for domain configuration",
    "kind": "pr",
    "text": "labeled PR #63197"
   },
@@ -2601,7 +2601,7 @@
    "time": "2026-11-30T09:05:38Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63197",
-   "title": "",
+   "title": "Add bhavyacodes.json for domain configuration",
    "kind": "pr",
    "text": "labeled PR #63197"
   },
@@ -2610,7 +2610,7 @@
    "time": "2026-11-30T09:03:47Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63196",
-   "title": "",
+   "title": "Register dogukanguner.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63196 (approved)"
   },
@@ -2619,7 +2619,7 @@
    "time": "2026-11-30T09:03:18Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63196",
-   "title": "",
+   "title": "Register dogukanguner.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63196 (commented)"
   },
@@ -2653,7 +2653,7 @@
    "time": "2026-11-30T09:01:57Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63195",
-   "title": "",
+   "title": "Register manleensingh.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63195 (approved)"
   },
@@ -2662,7 +2662,7 @@
    "time": "2026-11-30T09:00:47Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63195",
-   "title": "",
+   "title": "Register manleensingh.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63195 (commented)"
   },
@@ -2671,7 +2671,7 @@
    "time": "2026-11-30T09:00:29Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63194",
-   "title": "",
+   "title": "Add circuitlab.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63194 (commented)"
   },
@@ -2680,7 +2680,7 @@
    "time": "2026-11-30T09:00:27Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63194",
-   "title": "",
+   "title": "Add circuitlab.is-a.dev",
    "kind": "pr",
    "text": "closed PR #63194"
   },
@@ -2712,7 +2712,7 @@
    "time": "2026-11-30T09:00:12Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63193",
-   "title": "",
+   "title": "Add shubhampawar.json",
    "kind": "pr",
    "text": "reviewed PR #63193 (approved)"
   },
@@ -2721,7 +2721,7 @@
    "time": "2026-11-30T08:59:35Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63193",
-   "title": "",
+   "title": "Add shubhampawar.json",
    "kind": "pr",
    "text": "reviewed PR #63193 (commented)"
   },
@@ -2762,7 +2762,7 @@
    "time": "2026-11-30T08:56:44Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63192",
-   "title": "",
+   "title": "Register akshaymurali.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63192 (approved)"
   },
@@ -2771,7 +2771,7 @@
    "time": "2026-11-30T08:56:16Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63192",
-   "title": "",
+   "title": "Register akshaymurali.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63192 (commented)"
   },
@@ -2789,7 +2789,7 @@
    "time": "2026-11-30T08:55:09Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63191",
-   "title": "",
+   "title": "Create xtobizk.json",
    "kind": "pr",
    "text": "closed PR #63191"
   },
@@ -2798,7 +2798,7 @@
    "time": "2026-11-30T08:55:09Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63191",
-   "title": "",
+   "title": "Create xtobizk.json",
    "kind": "pr",
    "text": "labeled PR #63191"
   },
@@ -2807,7 +2807,7 @@
    "time": "2026-11-30T08:55:09Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63191",
-   "title": "",
+   "title": "Create xtobizk.json",
    "kind": "pr",
    "text": "labeled PR #63191"
   },
@@ -2816,7 +2816,7 @@
    "time": "2026-11-30T08:54:58Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63191",
-   "title": "",
+   "title": "Create xtobizk.json",
    "kind": "pr",
    "text": "reviewed PR #63191 (commented)"
   },
@@ -2825,7 +2825,7 @@
    "time": "2026-11-30T08:54:30Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63191",
-   "title": "",
+   "title": "Create xtobizk.json",
    "kind": "pr",
    "text": "reviewed PR #63191 (commented)"
   },
@@ -2834,7 +2834,7 @@
    "time": "2026-11-30T08:53:49Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63190",
-   "title": "",
+   "title": "domain",
    "kind": "pr",
    "text": "reviewed PR #63190 (approved)"
   },
@@ -2843,7 +2843,7 @@
    "time": "2026-11-30T08:53:27Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63190",
-   "title": "",
+   "title": "domain",
    "kind": "pr",
    "text": "reviewed PR #63190 (commented)"
   },
@@ -2852,7 +2852,7 @@
    "time": "2026-11-30T08:52:22Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63189",
-   "title": "",
+   "title": "Rename wickedxeno.is-a.dev to encryqted.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63189 (approved)"
   },
@@ -2861,7 +2861,7 @@
    "time": "2026-11-30T08:51:39Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63188",
-   "title": "",
+   "title": "Add yafim domain and ACM validation records",
    "kind": "pr",
    "text": "reviewed PR #63188 (approved)"
   },
@@ -2870,7 +2870,7 @@
    "time": "2026-11-30T08:51:28Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63188",
-   "title": "",
+   "title": "Add yafim domain and ACM validation records",
    "kind": "pr",
    "text": "reviewed PR #63188 (commented)"
   },
@@ -2879,7 +2879,7 @@
    "time": "2026-11-30T08:50:29Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63177",
-   "title": "",
+   "title": "Register jacksonmisquitta.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63177 (approved)"
   },
@@ -2888,7 +2888,7 @@
    "time": "2026-11-30T08:47:51Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63176",
-   "title": "",
+   "title": "Register asynctric.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63176 (approved)"
   },
@@ -2897,7 +2897,7 @@
    "time": "2026-11-30T08:46:28Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63174",
-   "title": "",
+   "title": "Register melloukijamal.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63174 (approved)"
   },
@@ -2906,7 +2906,7 @@
    "time": "2026-11-30T08:41:04Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63174",
-   "title": "",
+   "title": "Register melloukijamal.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63174 (commented)"
   },
@@ -2915,7 +2915,7 @@
    "time": "2026-11-30T08:40:23Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63173",
-   "title": "",
+   "title": "Register duokong.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63173 (commented)"
   },
@@ -2924,7 +2924,7 @@
    "time": "2026-11-30T08:40:21Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63173",
-   "title": "",
+   "title": "Register duokong.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #63173"
   },
@@ -2933,7 +2933,7 @@
    "time": "2026-11-30T08:40:21Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63173",
-   "title": "",
+   "title": "Register duokong.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #63173"
   },
@@ -2962,7 +2962,7 @@
    "time": "2026-11-30T08:39:56Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63171",
-   "title": "",
+   "title": "Add yashwanthponnam.json for domain configuration",
    "kind": "pr",
    "text": "reviewed PR #63171 (approved)"
   },
@@ -2971,7 +2971,7 @@
    "time": "2026-11-30T08:38:57Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63171",
-   "title": "",
+   "title": "Add yashwanthponnam.json for domain configuration",
    "kind": "pr",
    "text": "reviewed PR #63171 (commented)"
   },
@@ -2980,7 +2980,7 @@
    "time": "2026-11-30T08:38:29Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63167",
-   "title": "",
+   "title": "Add DNS records for gujjavarshith.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63167 (approved)"
   },
@@ -2989,7 +2989,7 @@
    "time": "2026-11-30T08:36:38Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63167",
-   "title": "",
+   "title": "Add DNS records for gujjavarshith.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63167 (commented)"
   },
@@ -2998,7 +2998,7 @@
    "time": "2026-11-30T08:36:17Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63166",
-   "title": "",
+   "title": "Register subdomain: gsardar",
    "kind": "pr",
    "text": "closed PR #63166"
   },
@@ -3007,7 +3007,7 @@
    "time": "2026-11-30T08:36:04Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63166",
-   "title": "",
+   "title": "Register subdomain: gsardar",
    "kind": "pr",
    "text": "reviewed PR #63166 (commented)"
   },
@@ -3016,7 +3016,7 @@
    "time": "2026-11-30T08:36:02Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63166",
-   "title": "",
+   "title": "Register subdomain: gsardar",
    "kind": "pr",
    "text": "labeled PR #63166"
   },
@@ -3025,7 +3025,7 @@
    "time": "2026-11-30T08:36:02Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63166",
-   "title": "",
+   "title": "Register subdomain: gsardar",
    "kind": "pr",
    "text": "labeled PR #63166"
   },
@@ -3034,7 +3034,7 @@
    "time": "2026-11-30T08:34:00Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63164",
-   "title": "",
+   "title": "Register personal URL shortener",
    "kind": "pr",
    "text": "reviewed PR #63164 (approved)"
   },
@@ -3043,7 +3043,7 @@
    "time": "2026-11-30T08:33:25Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63164",
-   "title": "",
+   "title": "Register personal URL shortener",
    "kind": "pr",
    "text": "reviewed PR #63164 (dismissed)"
   },
@@ -3052,7 +3052,7 @@
    "time": "2026-11-30T08:33:23Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63164",
-   "title": "",
+   "title": "Register personal URL shortener",
    "kind": "pr",
    "text": "reopened PR #63164"
   },
@@ -3061,7 +3061,7 @@
    "time": "2026-11-30T08:33:05Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63164",
-   "title": "",
+   "title": "Register personal URL shortener",
    "kind": "pr",
    "text": "closed PR #63164"
   },
@@ -3079,7 +3079,7 @@
    "time": "2026-11-30T08:31:00Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63164",
-   "title": "",
+   "title": "Register personal URL shortener",
    "kind": "pr",
    "text": "reviewed PR #63164 (dismissed)"
   },
@@ -3088,7 +3088,7 @@
    "time": "2026-11-30T08:30:24Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63165",
-   "title": "",
+   "title": "Register akhilsabu.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #63165 (approved)"
   },
@@ -3097,7 +3097,7 @@
    "time": "2026-11-30T08:28:30Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63164",
-   "title": "",
+   "title": "Register personal URL shortener",
    "kind": "pr",
    "text": "reviewed PR #63164 (dismissed)"
   },
@@ -3106,7 +3106,7 @@
    "time": "2026-11-30T08:28:19Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63164",
-   "title": "",
+   "title": "Register personal URL shortener",
    "kind": "pr",
    "text": "reviewed PR #63164 (commented)"
   },
@@ -3115,7 +3115,7 @@
    "time": "2026-11-30T08:26:21Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63164",
-   "title": "",
+   "title": "Register personal URL shortener",
    "kind": "pr",
    "text": "reviewed PR #63164 (approved)"
   },
@@ -3124,7 +3124,7 @@
    "time": "2026-11-30T08:25:39Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63164",
-   "title": "",
+   "title": "Register personal URL shortener",
    "kind": "pr",
    "text": "reviewed PR #63164 (dismissed)"
   },
@@ -3133,7 +3133,7 @@
    "time": "2026-11-30T08:23:02Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63162",
-   "title": "",
+   "title": "Add cca-cashflow.json with owner and records data",
    "kind": "pr",
    "text": "reviewed PR #63162 (commented)"
   },
@@ -3151,7 +3151,7 @@
    "time": "2026-11-30T08:20:31Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63161",
-   "title": "",
+   "title": "feat: add bookstore.tevarindol.json",
    "kind": "pr",
    "text": "closed PR #63161"
   },
@@ -3452,7 +3452,7 @@
    "time": "2026-11-29T14:20:18Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63452",
-   "title": "",
+   "title": "kpvapestudiohub.is-a.dev",
    "kind": "pr",
    "text": "closed PR #63452"
   },
@@ -3461,7 +3461,7 @@
    "time": "2026-11-29T14:20:18Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63452",
-   "title": "",
+   "title": "kpvapestudiohub.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #63452"
   },
@@ -3470,7 +3470,7 @@
    "time": "2026-11-29T14:20:18Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63452",
-   "title": "",
+   "title": "kpvapestudiohub.is-a.dev",
    "kind": "pr",
    "text": "unlabeled PR #63452"
   },
@@ -3479,7 +3479,7 @@
    "time": "2026-11-29T12:58:47Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63446",
-   "title": "",
+   "title": "Church domain requirement",
    "kind": "pr",
    "text": "labeled PR #63446"
   },
@@ -3488,7 +3488,7 @@
    "time": "2026-11-29T12:58:47Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63446",
-   "title": "",
+   "title": "Church domain requirement",
    "kind": "pr",
    "text": "labeled PR #63446"
   },
@@ -3815,7 +3815,7 @@
    "time": "2026-11-28T01:17:33Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63162",
-   "title": "",
+   "title": "Add cca-cashflow.json with owner and records data",
    "kind": "pr",
    "text": "closed PR #63162"
   },
@@ -3824,7 +3824,7 @@
    "time": "2026-11-28T01:17:33Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63162",
-   "title": "",
+   "title": "Add cca-cashflow.json with owner and records data",
    "kind": "pr",
    "text": "labeled PR #63162"
   },
@@ -3833,7 +3833,7 @@
    "time": "2026-11-28T01:17:33Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63162",
-   "title": "",
+   "title": "Add cca-cashflow.json with owner and records data",
    "kind": "pr",
    "text": "labeled PR #63162"
   },
@@ -3842,7 +3842,7 @@
    "time": "2026-11-27T19:02:00Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63230",
-   "title": "",
+   "title": "Register flexanimes.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #63230"
   },
@@ -3851,7 +3851,7 @@
    "time": "2026-11-27T18:22:25Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63227",
-   "title": "",
+   "title": "Create utopiachat.json",
    "kind": "pr",
    "text": "labeled PR #63227"
   },
@@ -3860,7 +3860,7 @@
    "time": "2026-11-27T18:22:25Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63227",
-   "title": "",
+   "title": "Create utopiachat.json",
    "kind": "pr",
    "text": "labeled PR #63227"
   },
@@ -3869,7 +3869,7 @@
    "time": "2026-11-27T16:59:27Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63209",
-   "title": "",
+   "title": "Create smonk.json",
    "kind": "pr",
    "text": "labeled PR #63209"
   },
@@ -3878,7 +3878,7 @@
    "time": "2026-11-27T15:39:32Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63194",
-   "title": "",
+   "title": "Add circuitlab.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #63194"
   },
@@ -3887,7 +3887,7 @@
    "time": "2026-11-27T09:39:09Z",
    "repo": "is-a-dev/register",
    "url": "https://github.com/is-a-dev/register/pull/63161",
-   "title": "",
+   "title": "feat: add bookstore.tevarindol.json",
    "kind": "pr",
    "text": "labeled PR #63161"
   },
@@ -3896,7 +3896,7 @@
    "time": "2026-11-18T00:03:40Z",
    "repo": "wdhdev/free-for-life",
    "url": "https://github.com/wdhdev/free-for-life/pull/261",
-   "title": "",
+   "title": "Add AppScreen to Design and UI",
    "kind": "pr",
    "text": "closed PR #261"
   },
@@ -3905,7 +3905,7 @@
    "time": "2026-11-11T12:10:24Z",
    "repo": "wdhdev/free-for-life",
    "url": "https://github.com/wdhdev/free-for-life/pull/258",
-   "title": "",
+   "title": "Add SendRaven (Email) and Domainee (SSL)",
    "kind": "pr",
    "text": "closed PR #258"
   }
