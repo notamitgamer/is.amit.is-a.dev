@@ -27,16 +27,42 @@ button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
 #graph button[data-level="3"]{background:var(--l3)}
 #graph button[data-level="4"]{background:var(--l4)}
 #graph button[aria-pressed=true]{outline:2px solid var(--fg)}
+header{display:flex;flex-direction:column;align-items:flex-start}
+#months{display:grid;grid-auto-flow:column;grid-auto-columns:14px;gap:3px;padding:0 3px;font-size:11px;color:var(--dim);white-space:nowrap;height:18px}
+#scroll{overflow-x:auto;margin:20px 0 6px}
+#scroll>div{width:max-content}
+#graph{overflow:visible;margin:0}
+.key{display:flex;gap:3px;align-items:center;justify-content:flex-end;font-size:11px;color:var(--dim)}
+.key i{width:11px;height:11px;border-radius:2px}
+@media(min-width:1000px){
+body{max-width:960px;padding-top:32px}
+header{display:grid;grid-template-columns:auto 1fr;column-gap:20px;align-items:center}
+header img{grid-row:span 3;width:112px;height:112px}
+header p{margin:4px 0}
+.filters{display:flex;flex-wrap:wrap;justify-content:space-between;margin:24px 0 0}
+.filters nav{margin:0!important}
+#graph{grid-template-rows:repeat(7,13px);grid-auto-columns:13px}
+#months{grid-auto-columns:13px}
+#scroll>div{margin:auto}
+}
 </style>
 </head>
 <body>
+<header>
 <img src="logo.svg" alt="" width="64" height="64" style="margin-left:-10px">
 <h1>Is Amit a dev?</h1>
 <p id="verdict">Checking…</p>
 <small>Yes, the URL has an extra "is". Devs ship bugs. <a href="https://github.com/notamitgamer">Check for yourself</a>.</small>
+</header>
+<div class="filters">
 <nav id="types" style="margin:28px 0 8px"></nav>
 <nav id="repos" style="margin-bottom:8px"></nav>
+</div>
+<div id="scroll"><div>
+<div id="months" aria-hidden="true"></div>
 <div id="graph" aria-label="Activity per day"></div>
+</div></div>
+<div class="key">Less <i style="background:var(--l0)"></i><i style="background:var(--l1)"></i><i style="background:var(--l2)"></i><i style="background:var(--l3)"></i><i style="background:var(--l4)"></i> More</div>
 <p><span id="day" class="dim">Click a box to see that day.</span> <button id="clear" hidden>Show all days</button></p>
 <main></main>
 <button id="more" hidden>Show more</button>
@@ -72,9 +98,16 @@ function graph(list) {
     b.onclick = () => { day = day === k ? null : k; limit = 50; render(); };
     boxes.push(b);
   }
-  const g = $("#graph"), x = g.scrollLeft, firstDraw = !g.children.length;
+  // label the week in which each month starts
+  const months = [];
+  for (let i = 0; i < boxes.length; i += 7) {
+    const first = boxes.slice(i, i + 7).find(b => b.dataset.day.endsWith("-01"));
+    months.push(el("span", first ? new Date(first.dataset.day + "T00:00").toLocaleDateString("en-GB", { month: "short" }) : ""));
+  }
+  $("#months").replaceChildren(...months);
+  const g = $("#graph"), sc = $("#scroll"), x = sc.scrollLeft, firstDraw = !g.children.length;
   g.replaceChildren(...boxes);
-  g.scrollLeft = firstDraw ? g.scrollWidth : x;
+  sc.scrollLeft = firstDraw ? sc.scrollWidth : x;
 }
 
 // matches an owner, a repo name, or a full "owner/repo"
