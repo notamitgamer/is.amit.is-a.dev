@@ -123,8 +123,14 @@ def update_calendar():
     CALENDAR.write_text(json.dumps(days, separators=(",", ":")) + "\n")
     print(f"calendar: {len(days)} days")
 
+def write_status():
+    """Deployed with the site but not committed, so every run can update it."""
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    Path("site/data/status.json").write_text(json.dumps({"checked": now}) + "\n")
+
 def main():
     update_calendar()
+    write_status()
     old = json.loads(OUT.read_text())["events"] if OUT.exists() else []
     seen = {e["id"] for e in old}
     new = []

@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Is Amit a dev?</title>
+<meta name="description" content="A live log of Amit's GitHub activity. Decide for yourself.">
+<meta property="og:title" content="Is Amit a dev?">
+<meta property="og:description" content="A live log of Amit's GitHub activity. Decide for yourself.">
+<meta property="og:url" content="https://is.amit.is-a.dev/">
+<meta property="og:image" content="https://is.amit.is-a.dev/preview.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,7 +43,7 @@ header{display:flex;flex-direction:column;align-items:flex-start}
 @media(min-width:1000px){
 body{max-width:960px;padding-top:32px}
 header{display:grid;grid-template-columns:auto 1fr;column-gap:20px;align-items:center}
-header img{grid-row:span 3;width:112px;height:112px}
+header img{grid-row:span 5;width:112px;height:112px}
 header p{margin:4px 0}
 .filters{display:flex;flex-wrap:wrap;justify-content:space-between;margin:24px 0 0}
 .filters nav{margin:0!important}
@@ -45,6 +51,12 @@ header p{margin:4px 0}
 #months{grid-auto-columns:13px}
 #scroll>div{margin:auto}
 }
+.icon{width:16px;height:16px;vertical-align:-3px;margin-right:8px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;color:var(--dim)}
+#streak{margin:4px 0;font-weight:700}
+#streak svg{width:18px;height:18px;vertical-align:-3px;margin-right:6px;fill:#f0883e;transform-origin:50% 100%;animation:flicker 1.4s ease-in-out infinite alternate}
+@keyframes flicker{from{transform:scale(1) rotate(-3deg)}to{transform:scale(1.12) rotate(3deg)}}
+@media(prefers-reduced-motion:reduce){#streak svg{animation:none}}
+main h2{font-size:13px;color:var(--dim);margin:24px 0 6px}
 </style>
 </head>
 <body>
@@ -52,6 +64,7 @@ header p{margin:4px 0}
 <img src="logo.svg" alt="" width="64" height="64" style="margin-left:-10px">
 <h1>Is Amit a dev?</h1>
 <p id="verdict">Checking…</p>
+<p id="streak" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1c.5 3 5 4.5 5 8.5a5 5 0 0 1-10 0C3 7.500 4 6 5.500 5c0 1.500.5 2.500 1.500 3C6.500 5.500 7 3 8 1Z"/></svg><span></span></p>
 <small>Yes, the URL has an extra "is". Devs ship bugs. <a href="https://github.com/notamitgamer">Check for yourself</a>.</small>
 </header>
 <div class="filters">
@@ -113,6 +126,42 @@ function graph(list) {
 // matches an owner, a repo name, or a full "owner/repo"
 const inGroup = (repo, g) => g === "all" || repo === g || repo.split("/").includes(g);
 
+const ICONS = {
+  push: "M8 11V2M4.5 5.5 8 2l3.5 3.5M3 14h10",
+  pr: "M4 5v6M4 5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Zm0 6a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Zm8 0V6.5L9 4m3 7a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Z",
+  issue: "M8 2a6 6 0 1 0 0 12A6 6 0 0 0 8 2Zm0 3v3.5m0 2.5v.01",
+  comment: "M2.5 3h11v8H8l-3.5 3v-3h-2Z",
+  other: "M8 2l1.8 4.2L14 8l-4.2 1.8L8 14 6.2 9.8 2 8l4.2-1.8Z"
+};
+function icon(kind) {
+  const ns = "http://www.w3.org/2000/svg", s = document.createElementNS(ns, "svg"), p = document.createElementNS(ns, "path");
+  s.setAttribute("viewBox", "0 0 16 16"); s.setAttribute("class", "icon"); s.setAttribute("aria-hidden", "true");
+  p.setAttribute("d", ICONS[kind] || ICONS.other); s.append(p);
+  return s;
+}
+
+// one line for "opened" + "merged" of the same PR on the same day (list is newest first)
+function group_prs(list) {
+  const seen = {}, out = [];
+  for (const e of list) {
+    const m = e.kind === "pr" && e.text.match(/^(opened|merged|closed) (PR #\d+)$/);
+    if (!m) { out.push(e); continue; }
+    const id = e.repo + m[2] + key(new Date(e.time)), first = seen[id];
+    if (!first) out.push(seen[id] = { ...e, verbs: [m[1]] });
+    else { first.verbs.unshift(m[1]); first.text = first.verbs.join(" and ") + " " + m[2]; }
+  }
+  return out;
+}
+
+// days in a row with a contribution; an empty today doesn't break it yet
+function streak() {
+  const d = new Date(); d.setHours(12, 0, 0, 0);
+  if (!calendar[key(d)]?.[0]) d.setDate(d.getDate() - 1);
+  let n = 0;
+  while (calendar[key(d)]?.[0]) { n++; d.setDate(d.getDate() - 1); }
+  return n;
+}
+
 function render() {
   const matched = events.filter(e => (filter === "all" || e.kind === filter) && inGroup(e.repo, group));
   graph(matched);
@@ -124,10 +173,12 @@ function render() {
     a.href = `https://github.com/notamitgamer?tab=overview&from=${day}&to=${day}`;
     $("#day").append(" · ", a);
   }
-  $("main").replaceChildren(...list.slice(0, limit).map(e => {
+  const rows = group_prs(list);
+  let heading = "";
+  $("main").replaceChildren(...rows.slice(0, limit).flatMap(e => {
     const a = el("article"), link = el("a", e.text);
     link.href = e.url;
-    a.append(link, " in " + e.repo + " ", el("span", ago(e.time), "dim"));
+    a.append(icon(e.kind), link, " in " + e.repo + " ", el("span", ago(e.time), "dim"));
     if (e.title) a.append(el("div", e.title, "dim"));
     const lines = [...(e.commits || []), ...(e.files || []).map(f => f.status + ": " + f.name)];
     if (lines.length) {
@@ -136,10 +187,13 @@ function render() {
       d.append(el("summary", `${(e.commits || []).length} commit(s), ${(e.files || []).length} file(s)`, "dim"), ul);
       a.append(d);
     }
-    return a;
+    const k = key(new Date(e.time));
+    if (k === heading) return [a];
+    heading = k;
+    return [el("h2", nice(k)), a];
   }));
   if (!list.length) $("main").append(el("p", day ? "No saved details for this day." : "Nothing here yet.", "dim"));
-  $("#more").hidden = list.length <= limit;
+  $("#more").hidden = rows.length <= limit;
 }
 
 function buttons(nav, options, pick) {
@@ -159,6 +213,9 @@ $("#more").onclick = () => { limit += 50; render(); };
 const load = url => fetch(url, { cache: "no-cache" }).then(r => { if (!r.ok) throw 0; return r.json(); });
 Promise.all([load("data/events.json"), load("data/calendar.json").catch(() => ({}))]).then(([d, c]) => {
   calendar = c;
+  const n = streak();
+  if (n > 1) { $("#streak span").textContent = `${n}${n >= Object.keys(calendar).length - 1 ? "+" : ""}-day streak`; $("#streak").hidden = false; }
+  load("data/status.json").then(s => $("header small").append(` Last checked ${ago(s.checked)}.`)).catch(() => {});
   events = d.events;
   const last = events[0];
   const days = last ? (Date.now() - new Date(last.time)) / 864e5 : Infinity;
