@@ -4,10 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Is Amit a dev?</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:#fafaf7;--fg:#161616;--dim:#6b6b6b;--line:#ddd;--acc:#15803d}
 @media(prefers-color-scheme:dark){:root{--bg:#0f1110;--fg:#e8e8e3;--dim:#8d928e;--line:#2a2e2b;--acc:#4ade80}}
-body{background:var(--bg);color:var(--fg);font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;max-width:720px;margin:auto;padding:48px 16px;overflow-wrap:anywhere}
+body{background:var(--bg);color:var(--fg);font:15px/1.5 "Noto Sans",system-ui,sans-serif;max-width:720px;margin:auto;padding:48px 16px;overflow-wrap:anywhere}
 h1{font-size:clamp(28px,7vw,48px);margin:0}
 #verdict{color:var(--acc);font-size:20px;margin:8px 0}
 small,.dim{color:var(--dim)}
@@ -19,6 +23,7 @@ button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
 </style>
 </head>
 <body>
+<img src="logo.svg" alt="" width="56" height="56">
 <h1>Is Amit a dev?</h1>
 <p id="verdict">Checking…</p>
 <small>Yes, the URL has an extra "is". Devs ship bugs. <a href="https://github.com/notamitgamer">Check for yourself</a>.</small>
