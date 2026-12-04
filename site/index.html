@@ -22,7 +22,8 @@ button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
 <h1>Is Amit a dev?</h1>
 <p id="verdict">Checking…</p>
 <small>Yes, the URL has an extra "is". Devs ship bugs. <a href="https://github.com/notamitgamer">Check for yourself</a>.</small>
-<nav style="margin:28px 0 8px"></nav>
+<nav id="types" style="margin:28px 0 8px"></nav>
+<nav id="repos" style="margin-bottom:8px"></nav>
 <main></main>
 <button id="more" hidden>Show more</button>
 <script>
@@ -30,10 +31,13 @@ const $ = s => document.querySelector(s);
 const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
 const ago = t => { const m = Math.max(0, (Date.now() - new Date(t)) / 60000 | 0);
   return m < 60 ? m + "m ago" : m < 1440 ? (m / 60 | 0) + "h ago" : (m / 1440 | 0) + "d ago"; };
-let events = [], filter = "all", limit = 50;
+let events = [], filter = "all", limit = 50, group = "all";
+
+// matches an owner, a repo name, or a full "owner/repo"
+const inGroup = (repo, g) => g === "all" || repo === g || repo.split("/").includes(g);
 
 function render() {
-  const list = events.filter(e => filter === "all" || e.kind === filter);
+  const list = events.filter(e => (filter === "all" || e.kind === filter) && inGroup(e.repo, group));
   $("main").replaceChildren(...list.slice(0, limit).map(e => {
     const a = el("article"), link = el("a", e.text);
     link.href = e.url;
@@ -52,13 +56,17 @@ function render() {
   $("#more").hidden = list.length <= limit;
 }
 
-for (const [key, label] of [["all","All"],["push","Pushes"],["pr","PRs & reviews"],["issue","Issues"],["comment","Comments"],["other","Other"]]) {
-  const b = el("button", label);
-  b.setAttribute("aria-pressed", key === filter);
-  b.onclick = () => { filter = key; limit = 50;
-    document.querySelectorAll("nav button").forEach(x => x.setAttribute("aria-pressed", x === b)); render(); };
-  $("nav").append(b);
+function buttons(nav, options, pick) {
+  options.forEach(([key, label], i) => {
+    const btn = el("button", label);
+    btn.setAttribute("aria-pressed", i === 0);
+    btn.onclick = () => { pick(key); limit = 50;
+      nav.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === btn)); render(); };
+    nav.append(btn);
+  });
 }
+buttons($("#types"), [["all","All"],["push","Pushes"],["pr","PRs & reviews"],["issue","Issues"],["comment","Comments"],["other","Other"]], k => filter = k);
+buttons($("#repos"), [["all","All repos"],["is-a-dev","is-a-dev"],["is-a-bot","is-a-bot"],["wdhdev/free-for-life","free-for-life"]], k => group = k);
 $("#more").onclick = () => { limit += 50; render(); };
 
 fetch("data/events.json", { cache: "no-cache" }).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => {
