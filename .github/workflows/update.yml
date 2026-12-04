@@ -19,6 +19,11 @@ jobs:
       - run: python3 scripts/fetch.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # one-time; a failure here must not stop the regular update
+      - run: python3 scripts/backfill.py
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Save data
         run: |
           git add -A site/data

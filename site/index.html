@@ -84,6 +84,7 @@ const $ = s => document.querySelector(s);
 const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
 const ago = t => { const m = Math.max(0, (Date.now() - new Date(t)) / 60000 | 0);
   return m < 60 ? m + "m ago" : m < 1440 ? (m / 60 | 0) + "h ago" : (m / 1440 | 0) + "d ago"; };
+const params = new URLSearchParams(location.search);
 let calendar = {}, events = [], filter = "all", limit = 50, group = "all", day = null;
 
 const key = d => d.toLocaleDateString("en-CA"); // YYYY-MM-DD in the viewer's time zone
@@ -162,7 +163,17 @@ function streak() {
   return n;
 }
 
+// keep the chosen filters and day in the address, so a view can be shared
+function save() {
+  const q = new URLSearchParams();
+  if (filter !== "all") q.set("type", filter);
+  if (group !== "all") q.set("repo", group);
+  if (day) q.set("day", day);
+  window.history.replaceState(null, "", q.size ? "?" + q : location.pathname);
+}
+
 function render() {
+  save();
   const matched = events.filter(e => (filter === "all" || e.kind === filter) && inGroup(e.repo, group));
   graph(matched);
   const list = day ? matched.filter(e => key(new Date(e.time)) === day) : matched;
@@ -196,27 +207,37 @@ function render() {
   $("#more").hidden = rows.length <= limit;
 }
 
-function buttons(nav, options, pick) {
-  options.forEach(([key, label], i) => {
+function buttons(nav, options, current, pick) {
+  options.forEach(([key, label]) => {
     const btn = el("button", label);
-    btn.setAttribute("aria-pressed", i === 0);
+    btn.setAttribute("aria-pressed", key === current);
     btn.onclick = () => { pick(key); limit = 50;
       nav.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === btn)); render(); };
     nav.append(btn);
   });
 }
-buttons($("#types"), [["all","All"],["push","Pushes"],["pr","PRs & reviews"],["issue","Issues"],["comment","Comments"],["other","Other"]], k => filter = k);
-buttons($("#repos"), [["all","All repos"],["is-a-dev","is-a-dev"],["free-domains/is-a.bot","is-a-bot"],["wdhdev/free-for-life","free-for-life"]], k => group = k);
+// ignore anything in the address that isn't a known option or a date
+function fromUrl(name, options) {
+  const v = params.get(name);
+  return options.some(o => o[0] === v) ? v : "all";
+}
+const TYPES = [["all","All"],["push","Pushes"],["pr","PRs & reviews"],["issue","Issues"],["comment","Comments"],["other","Other"]];
+const REPOS = [["all","All repos"],["is-a-dev","is-a-dev"],["free-domains/is-a.bot","is-a-bot"],["wdhdev/free-for-life","free-for-life"]];
+filter = fromUrl("type", TYPES);
+group = fromUrl("repo", REPOS);
+if (/^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(params.get("day"))) day = params.get("day");
+buttons($("#types"), TYPES, filter, k => filter = k);
+buttons($("#repos"), REPOS, group, k => group = k);
 $("#clear").onclick = () => { day = null; limit = 50; render(); };
 $("#more").onclick = () => { limit += 50; render(); };
 
 const load = url => fetch(url, { cache: "no-cache" }).then(r => { if (!r.ok) throw 0; return r.json(); });
-Promise.all([load("data/events.json"), load("data/calendar.json").catch(() => ({}))]).then(([d, c]) => {
+Promise.all([load("data/events.json"), load("data/calendar.json").catch(() => ({})), load("data/history.json").catch(() => [])]).then(([d, c, older]) => {
   calendar = c;
   const n = streak();
   if (n > 1) { $("#streak span").textContent = `${n}${n >= Object.keys(calendar).length - 1 ? "+" : ""}-day streak`; $("#streak").hidden = false; }
   load("data/status.json").then(s => $("header small").append(` Last checked ${ago(s.checked)}.`)).catch(() => {});
-  events = d.events;
+  events = d.events.concat(older);
   const last = events[0];
   const days = last ? (Date.now() - new Date(last.time)) / 864e5 : Infinity;
   $("#verdict").textContent = !last ? "No evidence yet." :
