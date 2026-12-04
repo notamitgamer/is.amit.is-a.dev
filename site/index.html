@@ -172,6 +172,14 @@ function save() {
   window.history.replaceState(null, "", q.size ? "?" + q : location.pathname);
 }
 
+// a day with contributions but nothing public to list was possibly private work
+function emptyText() {
+  if (!day) return "Nothing here yet.";
+  if (calendar[day]?.[0] && group === "all" && (filter === "all" || filter === "push"))
+    return "Nothing public to show for this day. Maybe committed to private repos.";
+  return "No saved details for this day.";
+}
+
 function render() {
   save();
   const matched = events.filter(e => (filter === "all" || e.kind === filter) && inGroup(e.repo, group));
@@ -203,7 +211,7 @@ function render() {
     heading = k;
     return [el("h2", nice(k)), a];
   }));
-  if (!list.length) $("main").append(el("p", day ? "No saved details for this day." : "Nothing here yet.", "dim"));
+  if (!list.length) $("main").append(el("p", emptyText(), "dim"));
   $("#more").hidden = rows.length <= limit;
 }
 
