@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:00:20Z",
+ "updated": "2026-12-07T23:30:21Z",
  "events": [
   {
    "id": "22560317577",
@@ -261,6 +261,32 @@
    "title": "Register weichuanlaw.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #64287 (commented)"
+  },
+  {
+   "id": "29459432299",
+   "time": "2026-12-07T15:33:58Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/96e8ea0cc0eefcf321fc2afa2d8f24b7bf7dc4ab",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add josh-ph.json with domain owner and records",
+    "Change TXT record format from string to array",
+    "Delete TXT record from josh-ph.json",
+    "Add Vercel domain configuration for josh-ph",
+    "Merge pull request #64305 from Razzyzzzzzz/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.josh-ph.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/josh-ph.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22559605726",
