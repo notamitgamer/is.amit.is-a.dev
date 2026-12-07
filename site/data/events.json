@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:15:08Z",
+ "updated": "2026-12-07T11:00:25Z",
  "events": [
   {
    "id": "22507686223",
@@ -63,6 +63,31 @@
    "title": "Create emirhan.json",
    "kind": "pr",
    "text": "reviewed PR #64215 (commented)"
+  },
+  {
+   "id": "29411920766",
+   "time": "2026-12-07T06:29:12Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/506dea8c66a78ac668c7117e9d60dfec948e89c0",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add asifkhan.json for domain configuration",
+    "dd Vercel verification record",
+    "Add email field to owner in asifkhan.json",
+    "Merge pull request #64214 from asifkhan-io/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.asifkhan.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/asifkhan.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22507458207",
