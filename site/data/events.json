@@ -1,6 +1,357 @@
 {
- "updated": "2026-12-07T15:30:45Z",
+ "updated": "2026-12-07T16:00:41Z",
  "events": [
+  {
+   "id": "22560317577",
+   "time": "2026-12-07T15:40:33Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64312",
+   "title": "Add lunaprojects.json for domain configuration",
+   "kind": "pr",
+   "text": "reviewed PR #64312 (commented)"
+  },
+  {
+   "id": "22560206466",
+   "time": "2026-12-07T15:39:30Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64311",
+   "title": "Add win-init.json for domain configuration",
+   "kind": "pr",
+   "text": "reviewed PR #64311 (commented)"
+  },
+  {
+   "id": "22560257873",
+   "time": "2026-12-07T15:39:26Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64311",
+   "title": "Add win-init.json for domain configuration",
+   "kind": "pr",
+   "text": "labeled PR #64311"
+  },
+  {
+   "id": "22560233572",
+   "time": "2026-12-07T15:39:26Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64311",
+   "title": "Add win-init.json for domain configuration",
+   "kind": "pr",
+   "text": "labeled PR #64311"
+  },
+  {
+   "id": "22560169816",
+   "time": "2026-12-07T15:39:12Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64310",
+   "title": "Register cloudchess.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64310 (commented)"
+  },
+  {
+   "id": "22560184805",
+   "time": "2026-12-07T15:39:07Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64310",
+   "title": "Register cloudchess.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64310"
+  },
+  {
+   "id": "22560184599",
+   "time": "2026-12-07T15:39:07Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64310",
+   "title": "Register cloudchess.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64310"
+  },
+  {
+   "id": "22560094945",
+   "time": "2026-12-07T15:38:29Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64309",
+   "title": "Register evtrax.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64309 (commented)"
+  },
+  {
+   "id": "22560094120",
+   "time": "2026-12-07T15:38:28Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64309",
+   "title": "Register evtrax.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64309 (approved)"
+  },
+  {
+   "id": "22560000299",
+   "time": "2026-12-07T15:37:33Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64309",
+   "title": "Register evtrax.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64309 (commented)"
+  },
+  {
+   "id": "22559965380",
+   "time": "2026-12-07T15:37:12Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64291",
+   "title": "Add raihan.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64291 (commented)"
+  },
+  {
+   "id": "22559915359",
+   "time": "2026-12-07T15:36:33Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64308",
+   "title": "Register mazharul.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64308"
+  },
+  {
+   "id": "22559915116",
+   "time": "2026-12-07T15:36:33Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64308",
+   "title": "Register mazharul.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64308"
+  },
+  {
+   "id": "22559894061",
+   "time": "2026-12-07T15:36:31Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64307",
+   "title": "Add goodlearn.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64307 (commented)"
+  },
+  {
+   "id": "22559890041",
+   "time": "2026-12-07T15:36:29Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64308",
+   "title": "Register mazharul.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64308 (commented)"
+  },
+  {
+   "id": "22559903446",
+   "time": "2026-12-07T15:36:04Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64308",
+   "title": "Register mazharul.is-a.dev",
+   "kind": "pr",
+   "text": "closed PR #64308"
+  },
+  {
+   "id": "22559780365",
+   "time": "2026-12-07T15:35:26Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64305",
+   "title": "Add josh-ph.json with domain owner and records",
+   "kind": "pr",
+   "text": "reviewed PR #64305 (approved)"
+  },
+  {
+   "id": "22559831655",
+   "time": "2026-12-07T15:35:04Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64307",
+   "title": "Add goodlearn.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64307"
+  },
+  {
+   "id": "22559831336",
+   "time": "2026-12-07T15:35:04Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64307",
+   "title": "Add goodlearn.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64307"
+  },
+  {
+   "id": "22559831096",
+   "time": "2026-12-07T15:35:04Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64307",
+   "title": "Add goodlearn.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64307"
+  },
+  {
+   "id": "22559730011",
+   "time": "2026-12-07T15:34:39Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64306",
+   "title": "Add wenxing-tools.is-a.dev",
+   "kind": "pr",
+   "text": "closed PR #64306"
+  },
+  {
+   "id": "22559666618",
+   "time": "2026-12-07T15:34:15Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64306",
+   "title": "Add wenxing-tools.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64306 (commented)"
+  },
+  {
+   "id": "22559706294",
+   "time": "2026-12-07T15:34:09Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64306",
+   "title": "Add wenxing-tools.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64306"
+  },
+  {
+   "id": "22559706173",
+   "time": "2026-12-07T15:34:09Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64306",
+   "title": "Add wenxing-tools.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64306"
+  },
+  {
+   "id": "22559705997",
+   "time": "2026-12-07T15:34:09Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64306",
+   "title": "Add wenxing-tools.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64306"
+  },
+  {
+   "id": "22559644122",
+   "time": "2026-12-07T15:34:02Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64287",
+   "title": "Register weichuanlaw.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64287 (commented)"
+  },
+  {
+   "id": "22559605726",
+   "time": "2026-12-07T15:33:39Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64303",
+   "title": "Register shoppingfix",
+   "kind": "pr",
+   "text": "reviewed PR #64303 (commented)"
+  },
+  {
+   "id": "22559587567",
+   "time": "2026-12-07T15:33:29Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64305",
+   "title": "Add josh-ph.json with domain owner and records",
+   "kind": "pr",
+   "text": "reviewed PR #64305 (commented)"
+  },
+  {
+   "id": "22559576159",
+   "time": "2026-12-07T15:33:21Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64304",
+   "title": "Add volna-nk.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64304 (commented)"
+  },
+  {
+   "id": "22559578304",
+   "time": "2026-12-07T15:33:03Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64304",
+   "title": "Add volna-nk.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64304"
+  },
+  {
+   "id": "22559561154",
+   "time": "2026-12-07T15:33:03Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64304",
+   "title": "Add volna-nk.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64304"
+  },
+  {
+   "id": "22559537388",
+   "time": "2026-12-07T15:32:45Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64303",
+   "title": "Register shoppingfix",
+   "kind": "pr",
+   "text": "labeled PR #64303"
+  },
+  {
+   "id": "22559537055",
+   "time": "2026-12-07T15:32:45Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64303",
+   "title": "Register shoppingfix",
+   "kind": "pr",
+   "text": "labeled PR #64303"
+  },
+  {
+   "id": "22559492490",
+   "time": "2026-12-07T15:32:35Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64302",
+   "title": "Add sanadak.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64302 (commented)"
+  },
+  {
+   "id": "22559505785",
+   "time": "2026-12-07T15:32:04Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64302",
+   "title": "Add sanadak.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64302"
+  },
+  {
+   "id": "22559505529",
+   "time": "2026-12-07T15:32:04Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64302",
+   "title": "Add sanadak.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64302"
+  },
+  {
+   "id": "22559266965",
+   "time": "2026-12-07T15:30:27Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64301",
+   "title": "Register satsrush.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64301 (commented)"
+  },
+  {
+   "id": "22559404160",
+   "time": "2026-12-07T15:30:15Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64301",
+   "title": "Register satsrush.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64301"
+  },
+  {
+   "id": "22559368651",
+   "time": "2026-12-07T15:30:15Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64301",
+   "title": "Register satsrush.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64301"
+  },
   {
    "id": "22559207145",
    "time": "2026-12-07T15:29:51Z",
@@ -596,6 +947,15 @@
    "text": "reviewed PR #64273 (commented)"
   },
   {
+   "id": "22562004471",
+   "time": "2026-12-07T15:04:53Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64273#issuecomment-7486208681",
+   "title": "tobidatsuteam.is-a.dev Domain's Verification",
+   "kind": "comment",
+   "text": "commented on PR #64273"
+  },
+  {
    "id": "22556574492",
    "time": "2026-12-07T15:04:48Z",
    "repo": "is-a-dev/register",
@@ -1161,6 +1521,25 @@
    "title": "Register elhanafy.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #64216"
+  },
+  {
+   "id": "29429623226",
+   "time": "2026-12-07T06:30:27Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/e6e7475823985bef055352d3ae5dd41c12d00aee",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Create emirhan.json",
+    "Merge pull request #64215 from emirhandemirden/main"
+   ],
+   "files": [
+    {
+     "name": "domains/emirhan.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22507557490",
