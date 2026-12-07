@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:30:22Z",
+ "updated": "2026-12-07T21:00:22Z",
  "events": [
   {
    "id": "22560317577",
@@ -639,6 +639,27 @@
    "title": "Register runes.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #64289 (commented)"
+  },
+  {
+   "id": "29449484989",
+   "time": "2026-12-07T15:13:43Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/0ff88915e02f03c85de37eba921f5753950a45e9",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Register weichuanlaw.is-a.dev",
+    "Merge branch 'main' into main",
+    "Merge branch 'is-a-dev:main' into main",
+    "Merge pull request #64287 from weichuanlaw/main"
+   ],
+   "files": [
+    {
+     "name": "domains/weichuanlaw.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22557499195",
