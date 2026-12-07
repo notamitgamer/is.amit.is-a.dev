@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:00:22Z",
+ "updated": "2026-12-07T21:30:18Z",
  "events": [
   {
    "id": "22560317577",
@@ -2072,6 +2072,30 @@
    "title": "Create karimrahmani.json",
    "kind": "pr",
    "text": "closed PR #64200"
+  },
+  {
+   "id": "29451429162",
+   "time": "2026-12-07T06:14:31Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/2b96c2232c7b6b84252265ba248e18d4309a2080",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "fix: point novastar.is-a.dev to Vercel",
+    "chore: add Vercel domain verification TXT record",
+    "Merge pull request #64199 from novastardev/fix-novastar-vercel-dns"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.novastar.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/novastar.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22506325493",
