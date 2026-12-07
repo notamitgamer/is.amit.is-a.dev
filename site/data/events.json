@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:30:18Z",
+ "updated": "2026-12-07T22:00:24Z",
  "events": [
   {
    "id": "22560317577",
@@ -81,6 +81,15 @@
    "title": "Register evtrax.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #64309 (approved)"
+  },
+  {
+   "id": "22601349706",
+   "time": "2026-12-07T15:37:55Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64309",
+   "title": "Register evtrax.is-a.dev",
+   "kind": "pr",
+   "text": "commented on code in PR #64309"
   },
   {
    "id": "22560000299",
@@ -1553,6 +1562,35 @@
    "text": "closed PR #64254"
   },
   {
+   "id": "29453107968",
+   "time": "2026-12-07T06:31:59Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/99b99c0101765cee5d241de0b7556eeb6acd1362",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add adityamishra.json for domain configuration",
+    "Add Vercel domain verification JSON configuration",
+    "Update adityamishra.json",
+    "Add email to Vercel domain configuration",
+    "Update adityamishra.json",
+    "Update adityamishra.json",
+    "Update _vercel.adityamishra.json",
+    "Merge pull request #64218 from AdityaPrMishra/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.adityamishra.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/adityamishra.json",
+     "status": "added"
+    }
+   ]
+  },
+  {
    "id": "22507686223",
    "time": "2026-12-07T06:31:51Z",
    "repo": "is-a-dev/register",
@@ -1714,6 +1752,34 @@
    "text": "labeled PR #64213"
   },
   {
+   "id": "29452637928",
+   "time": "2026-12-07T06:27:27Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/4cfa7cc9a5ada8376d0d97440411b81ed7f4e33b",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add JSON configuration for sreekrishnan domain",
+    "Add JSON configuration for GitHub Pages challenge",
+    "Update CNAME record in sreekrishnan.json",
+    "Add email field to sreekrishnan.json",
+    "Fix JSON formatting for username field",
+    "Fix formatting issues in sreekrishnan.json",
+    "Merge pull request #64212 from sreekrishnanTI/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_github-pages-challenge-sreekrishnanti.sreekrishnan.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/sreekrishnan.json",
+     "status": "added"
+    }
+   ]
+  },
+  {
    "id": "22507314873",
    "time": "2026-12-07T06:27:14Z",
    "repo": "is-a-dev/register",
@@ -1730,6 +1796,32 @@
    "title": "Register sreekrishnan.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #64212 (commented)"
+  },
+  {
+   "id": "29452547775",
+   "time": "2026-12-07T06:26:39Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/b18e8bb4ced696a38cef796403c74ac62c68e7f4",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add Vercel A records for rajeshbakshi.is-a.dev",
+    "Add Vercel ownership verification for rajeshbakshi.is-a.dev",
+    "Merge branch 'main' into main",
+    "Merge branch 'main' into main",
+    "Merge pull request #64211 from rajeshbakshi24/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.rajeshbakshi.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/rajeshbakshi.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22507256724",
@@ -1874,6 +1966,33 @@
    "title": "Add naseeb.is-a.dev and naseeb-admin.is-a.dev domains",
    "kind": "pr",
    "text": "labeled PR #64207"
+  },
+  {
+   "id": "29453224817",
+   "time": "2026-12-07T06:20:50Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/b7b2ac34b5c823b1613580275b9cfe9b067d0337",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Create incri.json",
+    "Rename incri.json to aniketprasad.json",
+    "Create aniketprasad.json",
+    "Create www.aniketprasad.json",
+    "Delete aniketprasad.json",
+    "Merge pull request #64206 from prasadaniket/main"
+   ],
+   "files": [
+    {
+     "name": "domains/aniketprasad.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/www.aniketprasad.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22506808906",
