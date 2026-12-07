@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:00:41Z",
+ "updated": "2026-12-07T16:30:27Z",
  "events": [
   {
    "id": "22560317577",
@@ -99,6 +99,15 @@
    "title": "Add raihan.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #64291 (commented)"
+  },
+  {
+   "id": "22565134988",
+   "time": "2026-12-07T15:36:33Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64308#issuecomment-7487201379",
+   "title": "Register mazharul.is-a.dev",
+   "kind": "comment",
+   "text": "commented on PR #64308"
   },
   {
    "id": "22559915359",
@@ -560,6 +569,15 @@
    "text": "reviewed PR #64266 (commented)"
   },
   {
+   "id": "22564947231",
+   "time": "2026-12-07T15:16:20Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64293#issuecomment-7486545909",
+   "title": "Add nottra.is-a.dev",
+   "kind": "comment",
+   "text": "commented on PR #64293"
+  },
+  {
    "id": "22557799667",
    "time": "2026-12-07T15:16:20Z",
    "repo": "is-a-dev/register",
@@ -630,6 +648,15 @@
    "title": "Add gonsujir.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #64282 (commented)"
+  },
+  {
+   "id": "22565937755",
+   "time": "2026-12-07T15:12:55Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64286#issuecomment-7486445353",
+   "title": "Register rishabharaj.is-a.dev",
+   "kind": "comment",
+   "text": "commented on PR #64286"
   },
   {
    "id": "22557671246",
@@ -1188,6 +1215,15 @@
    "title": "portfolio my",
    "kind": "pr",
    "text": "labeled PR #64266"
+  },
+  {
+   "id": "22563782510",
+   "time": "2026-12-07T14:58:16Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64265#issuecomment-7486020299",
+   "title": "Add audio.pantane.json configuration file",
+   "kind": "comment",
+   "text": "commented on PR #64265"
   },
   {
    "id": "22555577110",
@@ -2840,6 +2876,27 @@
    "title": "Add kukypets.json for domain configuration",
    "kind": "pr",
    "text": "labeled PR #64075"
+  },
+  {
+   "id": "29432645368",
+   "time": "2026-12-06T09:45:11Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/32c57e8404777b4956708ffd87a1f89e033a9453",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Create _openai-site-verification.adhityaevan.json",
+    "Merge branch 'is-a-dev:main' into main",
+    "Merge branch 'main' into main",
+    "Merge pull request #64074 from AdhityaEvan/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_openai-site-verification.adhityaevan.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22433940387",
