@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:00:24Z",
+ "updated": "2026-12-07T22:30:23Z",
  "events": [
   {
    "id": "22560317577",
@@ -903,6 +903,27 @@
    "title": "Register ezrastudio.is-a.dev",
    "kind": "pr",
    "text": "closed PR #64280"
+  },
+  {
+   "id": "29455789290",
+   "time": "2026-12-07T15:08:59Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/2baa2fa357bfdc7be3252628c5572ab56d64d8a0",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Update yths.json: add Zoho Mail MX and verification TXT",
+    "Format yths.json",
+    "Add Zoho Mail SPF record",
+    "Merge pull request #64279 from pepsiaaluchat-hash/patch-1"
+   ],
+   "files": [
+    {
+     "name": "domains/yths.json",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "22556999666",
