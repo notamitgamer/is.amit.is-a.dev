@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:30:23Z",
+ "updated": "2026-12-07T23:00:20Z",
  "events": [
   {
    "id": "22560317577",
@@ -522,6 +522,28 @@
    "title": "feat(domain): add _vercel verification TXT record for ashishsahu.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #64295 (commented)"
+  },
+  {
+   "id": "29456946658",
+   "time": "2026-12-07T15:17:41Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/fdd78265a52e6bc925db510197eecac9541834e5",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add verification fnp.is-a.dev",
+    "Add verification fnp.is-a.dev",
+    "Merge branch 'main' of https://github.com/fajarnurprasetyo/is-a-dev",
+    "Add verification fjr.is-a.dev",
+    "Merge pull request #64294 from fajarnurprasetyo/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_github-pages-challenge-fajarnurprasetyo.fjr.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22557926564",
