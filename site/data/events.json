@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:30:27Z",
+ "updated": "2026-12-07T17:00:25Z",
  "events": [
   {
    "id": "22560317577",
@@ -189,6 +189,15 @@
    "title": "Add goodlearn.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #64307"
+  },
+  {
+   "id": "22566872813",
+   "time": "2026-12-07T15:34:46Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64306#issuecomment-7487141069",
+   "title": "Add wenxing-tools.is-a.dev",
+   "kind": "comment",
+   "text": "commented on PR #64306"
   },
   {
    "id": "22559730011",
