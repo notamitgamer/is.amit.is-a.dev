@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:30:22Z",
+ "updated": "2026-12-08T15:00:28Z",
  "events": [
   {
    "id": "22689018721",
@@ -1015,6 +1015,41 @@
    "title": "Register cloudchess.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #64310"
+  },
+  {
+   "id": "29522051011",
+   "time": "2026-12-07T15:38:52Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/7a56c4f0457756ab10204f94696b8359365e370d",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Create evtrax.json",
+    "Create _openai-site-verification.evtrax.json",
+    "Create _cf-custom-hostname.evtrax.json",
+    "Update evtrax.json",
+    "Update _openai-site-verification.evtrax.json",
+    "Update _cf-custom-hostname.evtrax.json",
+    "Fix OpenAI domain verification record",
+    "Fix custom hostname verification record",
+    "Apply suggestion from @notamitgamer",
+    "Merge pull request #64309 from sherifuuu16-spec/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_cf-custom-hostname.evtrax.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_openai-site-verification.evtrax.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/evtrax.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22560094945",
