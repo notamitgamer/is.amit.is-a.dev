@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:00:22Z",
+ "updated": "2026-12-08T07:30:22Z",
  "events": [
   {
    "id": "22560317577",
@@ -539,6 +539,25 @@
    "title": "feat(domain): add _vercel verification TXT record for ashishsahu.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #64295 (approved)"
+  },
+  {
+   "id": "29492361788",
+   "time": "2026-12-07T15:20:15Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/797c007d7ecbf73c1a63066223390e698cc220c6",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add Vercel domain verification JSON configuration",
+    "Merge pull request #64295 from anshuzy52/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.ashishsahu.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22558154366",
