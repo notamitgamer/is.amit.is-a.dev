@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:30:21Z",
+ "updated": "2026-12-08T01:00:22Z",
  "events": [
   {
    "id": "22560317577",
@@ -1397,6 +1397,15 @@
    "text": "reviewed PR #64263 (commented)"
   },
   {
+   "id": "22617735713",
+   "time": "2026-12-07T14:53:28Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64263",
+   "title": "Add audio.pantane.json configuration file",
+   "kind": "pr",
+   "text": "commented on code in PR #64263"
+  },
+  {
    "id": "22555391656",
    "time": "2026-12-07T14:53:25Z",
    "repo": "is-a-dev/register",
@@ -1404,6 +1413,15 @@
    "title": "Add audio.pantane.json configuration file",
    "kind": "pr",
    "text": "reviewed PR #64263 (commented)"
+  },
+  {
+   "id": "22617729209",
+   "time": "2026-12-07T14:53:21Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64263",
+   "title": "Add audio.pantane.json configuration file",
+   "kind": "pr",
+   "text": "commented on code in PR #64263"
   },
   {
    "id": "22555420602",
