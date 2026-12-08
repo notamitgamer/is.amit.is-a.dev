@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:30:22Z",
+ "updated": "2026-12-08T07:00:22Z",
  "events": [
   {
    "id": "22560317577",
@@ -3614,6 +3614,30 @@
    "title": "Create sapnxtdoor.json",
    "kind": "pr",
    "text": "labeled PR #64060"
+  },
+  {
+   "id": "29489830768",
+   "time": "2026-12-06T09:35:55Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/5776a6d3d65effaf6b56719bca35e5af0eae1e87",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add pmaiz.json for domain configuration",
+    "Add email to owner in pmaiz.json",
+    "Add Discord username to pmaiz.json",
+    "Add discord name in pmaiz.json",
+    "Fix formatting of discord field in pmaiz.json",
+    "Merge branch 'main' into main",
+    "Merge pull request #64059 from pmaiz42/main"
+   ],
+   "files": [
+    {
+     "name": "domains/pmaiz.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22433488686",
