@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:00:19Z",
+ "updated": "2026-12-08T04:30:24Z",
  "events": [
   {
    "id": "22560317577",
@@ -843,6 +843,25 @@
    "title": "Add hostname.subdomain.json configuration file",
    "kind": "pr",
    "text": "labeled PR #64284"
+  },
+  {
+   "id": "29479563103",
+   "time": "2026-12-07T15:11:22Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/aba088ab2eac53db48c783227fe88313ba117b39",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Update abolfazl-yousefi.json",
+    "Merge pull request #64283 from abolfazlyousefi5/patch-5"
+   ],
+   "files": [
+    {
+     "name": "domains/abolfazl-yousefi.json",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "22557237559",
