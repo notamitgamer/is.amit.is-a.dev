@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:30:22Z",
+ "updated": "2026-12-08T08:30:23Z",
  "events": [
   {
    "id": "22560317577",
@@ -476,6 +476,30 @@
    "title": "Register itsrohith.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #64297 (commented)"
+  },
+  {
+   "id": "29495638900",
+   "time": "2026-12-07T15:22:59Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/fda84c90a124c36eed66f1e46cbd776f5d07fae0",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Register mohamed-mounir.is-a.dev",
+    "Add GitLab Pages verification for mohamed-mounir.is-a.dev",
+    "Merge pull request #64298 from I-Kakashi-I/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_gitlab-pages-verification-code.mohamed-mounir.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/mohamed-mounir.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22558461372",
