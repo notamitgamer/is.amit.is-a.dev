@@ -1,6 +1,474 @@
 {
- "updated": "2026-12-08T13:00:35Z",
+ "updated": "2026-12-08T13:30:41Z",
  "events": [
+  {
+   "id": "22686464229",
+   "time": "2026-12-08T13:28:30Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64345",
+   "title": "Register hades.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64345 (commented)"
+  },
+  {
+   "id": "22686377178",
+   "time": "2026-12-08T13:27:38Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64344",
+   "title": "irycx subdomain",
+   "kind": "pr",
+   "text": "reviewed PR #64344 (approved)"
+  },
+  {
+   "id": "22686223034",
+   "time": "2026-12-08T13:26:08Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64344",
+   "title": "irycx subdomain",
+   "kind": "pr",
+   "text": "reviewed PR #64344 (commented)"
+  },
+  {
+   "id": "22686289840",
+   "time": "2026-12-08T13:25:43Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64343#issuecomment-7518393779",
+   "title": "Add bytefrost.json for domain configuration",
+   "kind": "comment",
+   "text": "commented on PR #64343"
+  },
+  {
+   "id": "22686202292",
+   "time": "2026-12-08T13:25:43Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64343",
+   "title": "Add bytefrost.json for domain configuration",
+   "kind": "pr",
+   "text": "labeled PR #64343"
+  },
+  {
+   "id": "22686201311",
+   "time": "2026-12-08T13:25:43Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64343",
+   "title": "Add bytefrost.json for domain configuration",
+   "kind": "pr",
+   "text": "labeled PR #64343"
+  },
+  {
+   "id": "22686157524",
+   "time": "2026-12-08T13:25:32Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64343",
+   "title": "Add bytefrost.json for domain configuration",
+   "kind": "pr",
+   "text": "reviewed PR #64343 (commented)"
+  },
+  {
+   "id": "22686180302",
+   "time": "2026-12-08T13:25:16Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64343",
+   "title": "Add bytefrost.json for domain configuration",
+   "kind": "pr",
+   "text": "closed PR #64343"
+  },
+  {
+   "id": "22686084014",
+   "time": "2026-12-08T13:24:52Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64342",
+   "title": "Add blog.whysooraj.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64342 (approved)"
+  },
+  {
+   "id": "22685970319",
+   "time": "2026-12-08T13:23:46Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64341",
+   "title": "e02e0f987e6cab8d0b2dcee4b644ced49958cae7",
+   "kind": "pr",
+   "text": "reviewed PR #64341 (commented)"
+  },
+  {
+   "id": "22686042185",
+   "time": "2026-12-08T13:23:44Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64341",
+   "title": "e02e0f987e6cab8d0b2dcee4b644ced49958cae7",
+   "kind": "pr",
+   "text": "labeled PR #64341"
+  },
+  {
+   "id": "22686040393",
+   "time": "2026-12-08T13:23:44Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64341",
+   "title": "e02e0f987e6cab8d0b2dcee4b644ced49958cae7",
+   "kind": "pr",
+   "text": "labeled PR #64341"
+  },
+  {
+   "id": "22685946411",
+   "time": "2026-12-08T13:23:32Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64340",
+   "title": "Add youssefmo.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64340 (approved)"
+  },
+  {
+   "id": "22685879313",
+   "time": "2026-12-08T13:22:54Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64340",
+   "title": "Add youssefmo.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64340 (commented)"
+  },
+  {
+   "id": "22685859805",
+   "time": "2026-12-08T13:22:33Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64338",
+   "title": "Create andrew-remote.json",
+   "kind": "pr",
+   "text": "labeled PR #64338"
+  },
+  {
+   "id": "22685829355",
+   "time": "2026-12-08T13:22:25Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64338",
+   "title": "Create andrew-remote.json",
+   "kind": "pr",
+   "text": "reviewed PR #64338 (commented)"
+  },
+  {
+   "id": "22685850014",
+   "time": "2026-12-08T13:22:20Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64338",
+   "title": "Create andrew-remote.json",
+   "kind": "pr",
+   "text": "labeled PR #64338"
+  },
+  {
+   "id": "22685844720",
+   "time": "2026-12-08T13:22:20Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64338",
+   "title": "Create andrew-remote.json",
+   "kind": "pr",
+   "text": "labeled PR #64338"
+  },
+  {
+   "id": "22685806301",
+   "time": "2026-12-08T13:22:09Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64338",
+   "title": "Create andrew-remote.json",
+   "kind": "pr",
+   "text": "reviewed PR #64338 (commented)"
+  },
+  {
+   "id": "22685769214",
+   "time": "2026-12-08T13:21:49Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64337",
+   "title": "Update pymite6941.is-a.dev: change owner email",
+   "kind": "pr",
+   "text": "reviewed PR #64337 (approved)"
+  },
+  {
+   "id": "22685692480",
+   "time": "2026-12-08T13:21:02Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64335",
+   "title": "feat: register dsipad",
+   "kind": "pr",
+   "text": "reviewed PR #64335 (commented)"
+  },
+  {
+   "id": "22685725985",
+   "time": "2026-12-08T13:21:01Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64335",
+   "title": "feat: register dsipad",
+   "kind": "pr",
+   "text": "labeled PR #64335"
+  },
+  {
+   "id": "22685725527",
+   "time": "2026-12-08T13:21:01Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64335",
+   "title": "feat: register dsipad",
+   "kind": "pr",
+   "text": "labeled PR #64335"
+  },
+  {
+   "id": "22685663968",
+   "time": "2026-12-08T13:20:46Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64334",
+   "title": "Register vinodh.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64334 (approved)"
+  },
+  {
+   "id": "22685555360",
+   "time": "2026-12-08T13:19:41Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64334",
+   "title": "Register vinodh.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64334 (commented)"
+  },
+  {
+   "id": "22685477937",
+   "time": "2026-12-08T13:18:53Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64333",
+   "title": "Register youness.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64333 (approved)"
+  },
+  {
+   "id": "22685032871",
+   "time": "2026-12-08T13:14:36Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64333",
+   "title": "Register youness.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64333 (commented)"
+  },
+  {
+   "id": "22684965263",
+   "time": "2026-12-08T13:13:56Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64331",
+   "title": "Register noor-app.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64331 (commented)"
+  },
+  {
+   "id": "22684991440",
+   "time": "2026-12-08T13:13:54Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64331",
+   "title": "Register noor-app.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64331"
+  },
+  {
+   "id": "22684981143",
+   "time": "2026-12-08T13:13:54Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64331",
+   "title": "Register noor-app.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64331"
+  },
+  {
+   "id": "22684937195",
+   "time": "2026-12-08T13:13:38Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64329",
+   "title": "Register noorquran.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64329 (commented)"
+  },
+  {
+   "id": "22684953899",
+   "time": "2026-12-08T13:13:37Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64329",
+   "title": "Register noorquran.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64329"
+  },
+  {
+   "id": "22684953120",
+   "time": "2026-12-08T13:13:37Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64329",
+   "title": "Register noorquran.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64329"
+  },
+  {
+   "id": "22684886678",
+   "time": "2026-12-08T13:13:10Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64327",
+   "title": "Updated my GitHub username in duyundz.json (renamed from Ysuuda12413 to DuyunDzz) and added nested records (mc.duyundz.is-a.dev CNAME and _m",
+   "kind": "pr",
+   "text": "reviewed PR #64327 (approved)"
+  },
+  {
+   "id": "22684584991",
+   "time": "2026-12-08T13:10:12Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64327",
+   "title": "Updated my GitHub username in duyundz.json (renamed from Ysuuda12413 to DuyunDzz) and added nested records (mc.duyundz.is-a.dev CNAME and _m",
+   "kind": "pr",
+   "text": "reviewed PR #64327 (commented)"
+  },
+  {
+   "id": "22684250727",
+   "time": "2026-12-08T13:06:38Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64326#issuecomment-7517889290",
+   "title": "Register abd.is-a.dev",
+   "kind": "comment",
+   "text": "commented on PR #64326"
+  },
+  {
+   "id": "22684230115",
+   "time": "2026-12-08T13:06:38Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64326",
+   "title": "Register abd.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64326"
+  },
+  {
+   "id": "22684229921",
+   "time": "2026-12-08T13:06:38Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64326",
+   "title": "Register abd.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64326"
+  },
+  {
+   "id": "22684050879",
+   "time": "2026-12-08T13:05:05Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64326",
+   "title": "Register abd.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64326 (commented)"
+  },
+  {
+   "id": "22684226075",
+   "time": "2026-12-08T13:04:54Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64326",
+   "title": "Register abd.is-a.dev",
+   "kind": "pr",
+   "text": "closed PR #64326"
+  },
+  {
+   "id": "22684020463",
+   "time": "2026-12-08T13:04:33Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64325",
+   "title": "Register youssefabdelrahman.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64325"
+  },
+  {
+   "id": "22683983664",
+   "time": "2026-12-08T13:04:24Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64325",
+   "title": "Register youssefabdelrahman.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64325 (commented)"
+  },
+  {
+   "id": "22684005131",
+   "time": "2026-12-08T13:04:22Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64325",
+   "title": "Register youssefabdelrahman.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64325"
+  },
+  {
+   "id": "22683931615",
+   "time": "2026-12-08T13:03:55Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64324",
+   "title": "Create binondi.json and _vercel.binondi.json",
+   "kind": "pr",
+   "text": "reviewed PR #64324 (commented)"
+  },
+  {
+   "id": "22683958724",
+   "time": "2026-12-08T13:03:53Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64324",
+   "title": "Create binondi.json and _vercel.binondi.json",
+   "kind": "pr",
+   "text": "labeled PR #64324"
+  },
+  {
+   "id": "22683957967",
+   "time": "2026-12-08T13:03:53Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64324",
+   "title": "Create binondi.json and _vercel.binondi.json",
+   "kind": "pr",
+   "text": "labeled PR #64324"
+  },
+  {
+   "id": "22683893235",
+   "time": "2026-12-08T13:03:34Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64323",
+   "title": "Register dimathjayasinghe.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64323 (approved)"
+  },
+  {
+   "id": "22683867318",
+   "time": "2026-12-08T13:03:18Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64323",
+   "title": "Register dimathjayasinghe.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64323 (commented)"
+  },
+  {
+   "id": "22683820746",
+   "time": "2026-12-08T13:02:51Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64322",
+   "title": "Update gotanda.json",
+   "kind": "pr",
+   "text": "reviewed PR #64322 (commented)"
+  },
+  {
+   "id": "22683816374",
+   "time": "2026-12-08T13:02:30Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64322",
+   "title": "Update gotanda.json",
+   "kind": "pr",
+   "text": "labeled PR #64322"
+  },
+  {
+   "id": "22683816249",
+   "time": "2026-12-08T13:02:30Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64322",
+   "title": "Update gotanda.json",
+   "kind": "pr",
+   "text": "labeled PR #64322"
+  },
+  {
+   "id": "22683587264",
+   "time": "2026-12-08T13:00:32Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64321",
+   "title": "Register saraaljaddou.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64321 (approved)"
+  },
   {
    "id": "22683432706",
    "time": "2026-12-08T12:58:56Z",
@@ -1331,6 +1799,39 @@
    "title": "Update yths.is-a.dev: add Zoho Mail MX, SPF and verification TXT",
    "kind": "pr",
    "text": "reviewed PR #64279 (commented)"
+  },
+  {
+   "id": "29516755170",
+   "time": "2026-12-07T15:08:07Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/dc32ff32bb3be2ca3ab8b2a90d5966f93819f6dc",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add jahangir.is-a.dev",
+    "Point apex domain to Vercel A record",
+    "Use Vercel-assigned A record",
+    "Add Vercel domain verification TXT",
+    "Update Vercel verification TXT",
+    "Add owner email for contact info",
+    "Add owner email for contact info",
+    "Merge branch 'main' into main",
+    "Merge branch 'main' into main",
+    "Merge branch 'main' into main",
+    "Merge branch 'main' into main",
+    "Merge pull request #64278 from jay2998/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.jahangir.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/jahangir.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22556815603",
