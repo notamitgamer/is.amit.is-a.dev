@@ -1,6 +1,177 @@
 {
- "updated": "2026-12-08T12:30:25Z",
+ "updated": "2026-12-08T13:00:35Z",
  "events": [
+  {
+   "id": "22683432706",
+   "time": "2026-12-08T12:58:56Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64321",
+   "title": "Register saraaljaddou.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64321 (commented)"
+  },
+  {
+   "id": "22682889701",
+   "time": "2026-12-08T12:53:38Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64320",
+   "title": "Add io.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64320 (commented)"
+  },
+  {
+   "id": "22682905356",
+   "time": "2026-12-08T12:53:35Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64320",
+   "title": "Add io.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64320"
+  },
+  {
+   "id": "22682905320",
+   "time": "2026-12-08T12:53:35Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64320",
+   "title": "Add io.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64320"
+  },
+  {
+   "id": "22682859141",
+   "time": "2026-12-08T12:53:19Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64319",
+   "title": "Add git.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64319 (commented)"
+  },
+  {
+   "id": "22682829971",
+   "time": "2026-12-08T12:53:01Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64318",
+   "title": "Add dev.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64318 (commented)"
+  },
+  {
+   "id": "22682846859",
+   "time": "2026-12-08T12:52:59Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64318",
+   "title": "Add dev.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64318"
+  },
+  {
+   "id": "22682846339",
+   "time": "2026-12-08T12:52:59Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64318",
+   "title": "Add dev.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64318"
+  },
+  {
+   "id": "22682818096",
+   "time": "2026-12-08T12:52:47Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64317",
+   "title": "Initialize volthub.json with owner and records",
+   "kind": "pr",
+   "text": "labeled PR #64317"
+  },
+  {
+   "id": "22682817845",
+   "time": "2026-12-08T12:52:47Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64317",
+   "title": "Initialize volthub.json with owner and records",
+   "kind": "pr",
+   "text": "labeled PR #64317"
+  },
+  {
+   "id": "22682817386",
+   "time": "2026-12-08T12:52:47Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64317#issuecomment-7517541694",
+   "title": "Initialize volthub.json with owner and records",
+   "kind": "comment",
+   "text": "commented on PR #64317"
+  },
+  {
+   "id": "22682797933",
+   "time": "2026-12-08T12:52:42Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64317",
+   "title": "Initialize volthub.json with owner and records",
+   "kind": "pr",
+   "text": "reviewed PR #64317 (commented)"
+  },
+  {
+   "id": "22682806517",
+   "time": "2026-12-08T12:52:33Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64317",
+   "title": "Initialize volthub.json with owner and records",
+   "kind": "pr",
+   "text": "closed PR #64317"
+  },
+  {
+   "id": "22682732242",
+   "time": "2026-12-08T12:52:04Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64316",
+   "title": "Create luoyue.json",
+   "kind": "pr",
+   "text": "reviewed PR #64316 (commented)"
+  },
+  {
+   "id": "22682743598",
+   "time": "2026-12-08T12:51:58Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64316",
+   "title": "Create luoyue.json",
+   "kind": "pr",
+   "text": "labeled PR #64316"
+  },
+  {
+   "id": "22682743299",
+   "time": "2026-12-08T12:51:58Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64316",
+   "title": "Create luoyue.json",
+   "kind": "pr",
+   "text": "labeled PR #64316"
+  },
+  {
+   "id": "22682690656",
+   "time": "2026-12-08T12:51:37Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64315",
+   "title": "Create edite.json",
+   "kind": "pr",
+   "text": "reviewed PR #64315 (commented)"
+  },
+  {
+   "id": "22682708396",
+   "time": "2026-12-08T12:51:34Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64315",
+   "title": "Create edite.json",
+   "kind": "pr",
+   "text": "labeled PR #64315"
+  },
+  {
+   "id": "22682707874",
+   "time": "2026-12-08T12:51:34Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64315",
+   "title": "Create edite.json",
+   "kind": "pr",
+   "text": "labeled PR #64315"
+  },
   {
    "id": "22680013547",
    "time": "2026-12-08T12:24:08Z",
@@ -2732,6 +2903,24 @@
    "title": "Update gaurang.is-a.dev: switch to Cloudflare nameservers",
    "kind": "pr",
    "text": "reviewed PR #64148 (commented)"
+  },
+  {
+   "id": "22682874420",
+   "time": "2026-12-07T01:32:47Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64319",
+   "title": "Add git.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64319"
+  },
+  {
+   "id": "22682873775",
+   "time": "2026-12-07T01:32:47Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64319",
+   "title": "Add git.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64319"
   },
   {
    "id": "22557742308",
