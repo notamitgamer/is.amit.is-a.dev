@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:30:24Z",
+ "updated": "2026-12-08T06:30:22Z",
  "events": [
   {
    "id": "22560317577",
@@ -1569,6 +1569,33 @@
    "title": "Add domain configuration for 0x0x0",
    "kind": "pr",
    "text": "labeled PR #64258"
+  },
+  {
+   "id": "29487604869",
+   "time": "2026-12-07T14:50:08Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/7c803fe95256cdac48b74f7a984dafa8b93c8c97",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add incognitoroyal.is-a.dev",
+    "Add contact email to incognitoroyal.is-a.dev",
+    "Remove no-reply email: is-a.dev CI rejects it",
+    "Add Discord contact to incognitoroyal.is-a.dev",
+    "Add owner email to incognitoroyal.is-a.dev",
+    "Merge pull request #64257 from incognitoroyal/add-incognitoroyal"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.incognitoroyal.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/incognitoroyal.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22554806337",
