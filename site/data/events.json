@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:00:22Z",
+ "updated": "2026-12-08T04:00:19Z",
  "events": [
   {
    "id": "22560317577",
@@ -1305,6 +1305,26 @@
    "title": "Create plural.pyxel.json",
    "kind": "pr",
    "text": "labeled PR #64268"
+  },
+  {
+   "id": "29477858178",
+   "time": "2026-12-07T15:00:15Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/e875cf80201f58acc25470d3dba440d84048433c",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Register duke-titans.is-a.dev",
+    "Clean up duke-titans.json formatting",
+    "Merge pull request #64267 from WELVIA/main"
+   ],
+   "files": [
+    {
+     "name": "domains/duke-titans.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22556100557",
