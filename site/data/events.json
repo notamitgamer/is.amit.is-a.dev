@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:00:33Z",
+ "updated": "2026-12-08T14:30:22Z",
  "events": [
   {
    "id": "22689018721",
@@ -27,6 +27,25 @@
    "title": "Add _vercel.jayesh27 TXT record",
    "kind": "pr",
    "text": "reviewed PR #64353 (commented)"
+  },
+  {
+   "id": "29520316181",
+   "time": "2026-12-08T13:36:41Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/8b6269d025c40f6b55c528ff50a0c4587c79e51a",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Update www.ajmalshan.json",
+    "Merge pull request #64351 from Sha-330/main"
+   ],
+   "files": [
+    {
+     "name": "domains/www.ajmalshan.json",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "22687272536",
