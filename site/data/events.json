@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:00:24Z",
+ "updated": "2026-12-09T16:00:22Z",
  "events": [
   {
    "id": "22781830713",
@@ -2848,6 +2848,25 @@
    "title": "Register pjh-files.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #64314 (commented)"
+  },
+  {
+   "id": "29625060705",
+   "time": "2026-12-08T12:23:19Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/59dde6a6b06f72d8a418a8a9e633986f959e614a",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add MX/TXT for ImprovMX and switch CNAME to A/AAAA for GitHub Pages",
+    "Merge pull request #64313 from studywithremoon/add-improvmx-mx"
+   ],
+   "files": [
+    {
+     "name": "domains/remoon.json",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "22679827296",
