@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:00:59Z",
+ "updated": "2026-12-09T12:00:22Z",
  "events": [
   {
    "id": "22781830713",
@@ -2433,6 +2433,29 @@
    "title": "Create binondi.json and _vercel.binondi.json",
    "kind": "pr",
    "text": "labeled PR #64324"
+  },
+  {
+   "id": "29609903747",
+   "time": "2026-12-08T13:03:38Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/3d631f26b64c55aeb3d55b9bc172b468ae7ecf85",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add dimathjayasinghe.is-a.dev",
+    "Merge pull request #64323 from DimathJayasinghe/add-dimathjayasinghe"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.dimathjayasinghe.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/dimathjayasinghe.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22683893235",
