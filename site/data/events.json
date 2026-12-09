@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:00:22Z",
+ "updated": "2026-12-09T21:30:20Z",
  "events": [
   {
    "id": "29642988009",
@@ -1746,6 +1746,26 @@
    "title": "Create majid-dev.json",
    "kind": "pr",
    "text": "reviewed PR #64354 (commented)"
+  },
+  {
+   "id": "29646321655",
+   "time": "2026-12-08T13:53:13Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/8620041a9cd55a5a40fddf19626103cb2698d45c",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Create _vercel.jayesh27.json",
+    "Create _vercel.jayesh27.json",
+    "Merge pull request #64353 from Jayesh-27/patch-1"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.jayesh27.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22689010554",
