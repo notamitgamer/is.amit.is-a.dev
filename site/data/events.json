@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:00:22Z",
+ "updated": "2026-12-09T18:00:22Z",
  "events": [
   {
    "id": "22781830713",
@@ -1871,6 +1871,25 @@
    "text": "labeled PR #64349"
   },
   {
+   "id": "29633863242",
+   "time": "2026-12-08T13:34:13Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/e75536621c92846b9d7f2b776b247998e967e7fe",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Register dszae.is-a.dev",
+    "Merge pull request #64348 from Dszae/dszae"
+   ],
+   "files": [
+    {
+     "name": "domains/dszae.json",
+     "status": "added"
+    }
+   ]
+  },
+  {
    "id": "22687047733",
    "time": "2026-12-08T13:34:13Z",
    "repo": "is-a-dev/register",
@@ -1887,6 +1906,26 @@
    "title": "Register dszae.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #64348 (commented)"
+  },
+  {
+   "id": "29633733015",
+   "time": "2026-12-08T13:33:16Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/ce49cec2138bdb108a290fcbde96a24c4f87a1af",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add agentx.json",
+    "Add email to owner in agentx.json",
+    "Merge pull request #64347 from abhiyadavj2006-del/add-agentx"
+   ],
+   "files": [
+    {
+     "name": "domains/agentx.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22686940280",
