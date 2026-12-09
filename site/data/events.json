@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:00:22Z",
+ "updated": "2026-12-09T20:00:22Z",
  "events": [
   {
    "id": "22781830713",
@@ -2053,6 +2053,25 @@
    "text": "closed PR #64343"
   },
   {
+   "id": "29641748727",
+   "time": "2026-12-08T13:25:11Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/864219a2015d341f85335d9fcb7e99848d281d13",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add blog.whysooraj.is-a.dev",
+    "Merge pull request #64342 from whysooraj/blog-whysooraj"
+   ],
+   "files": [
+    {
+     "name": "domains/blog.whysooraj.json",
+     "status": "added"
+    }
+   ]
+  },
+  {
    "id": "22686084014",
    "time": "2026-12-08T13:24:52Z",
    "repo": "is-a-dev/register",
@@ -2304,6 +2323,31 @@
    "title": "Register vinodh.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #64334 (commented)"
+  },
+  {
+   "id": "29641085726",
+   "time": "2026-12-08T13:19:27Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/5b5eae2913a10460215cabda43d086af6a990778",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add JSON configuration for domain 'youness'",
+    "Add Vercel configuration for domain verification",
+    "Rename domains/domains/_vercel.youness.json to domains/_vercel.youness.json",
+    "Merge pull request #64333 from younesskababdj/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.youness.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/youness.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22685477937",
@@ -2590,6 +2634,31 @@
    "title": "Update gotanda.json",
    "kind": "pr",
    "text": "labeled PR #64322"
+  },
+  {
+   "id": "29641224801",
+   "time": "2026-12-08T13:00:36Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/2839344b02af7eb754bfc7dbc4505db85f196821",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add saraaljaddou.json with domain owner details",
+    "Add GitHub Pages challenge configuration file",
+    "Move DNS verification file into domains",
+    "Merge pull request #64321 from sara7kj/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_github-pages-challenge-sara7kj.saraaljaddou.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/saraaljaddou.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22683587264",
