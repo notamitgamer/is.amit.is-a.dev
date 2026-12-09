@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:00:22Z",
+ "updated": "2026-12-09T13:00:24Z",
  "events": [
   {
    "id": "22781830713",
@@ -1916,6 +1916,32 @@
    "text": "reviewed PR #64345 (approved)"
   },
   {
+   "id": "29613722774",
+   "time": "2026-12-08T13:30:54Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/c0eefbbbf3c26efb26af021cbf7b75a4bb5313a7",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Create _github-pages-challenge-Aayan2024.hades.json",
+    "Create hades.json",
+    "Update and rename _github-pages-challenge-Aayan2024.hades.json to _github-pages-challenge-aayan2024.hades.json",
+    "Update hades.json",
+    "Merge pull request #64345 from Aayan2024/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_github-pages-challenge-aayan2024.hades.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/hades.json",
+     "status": "added"
+    }
+   ]
+  },
+  {
    "id": "22686464229",
    "time": "2026-12-08T13:28:30Z",
    "repo": "is-a-dev/register",
@@ -2040,6 +2066,30 @@
    "title": "Add kannantncbe.json for domain configuration",
    "kind": "pr",
    "text": "labeled PR #64743"
+  },
+  {
+   "id": "29612708731",
+   "time": "2026-12-08T13:23:36Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/c04c33e502dbbbd89dfbbc6aed76ae76b353956e",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add YoussefMohammed93 domain configuration",
+    "Add Vercel domain configuration for YoussefMohammed93",
+    "Merge pull request #64340 from YoussefMohammed93/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.youssefmo.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/youssefmo.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22685946411",
