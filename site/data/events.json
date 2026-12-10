@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-10T07:30:21Z",
+ "updated": "2026-12-10T08:15:22Z",
  "events": [
+  {
+   "id": "22934993730",
+   "time": "2026-12-10T08:14:40Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/316",
+   "title": "Add Free LLM API Hub to APIs, Data and ML",
+   "kind": "pr",
+   "text": "reviewed PR #316 (approved)"
+  },
+  {
+   "id": "22934852097",
+   "time": "2026-12-10T08:13:11Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/315",
+   "title": "Add Animation Handbook",
+   "kind": "pr",
+   "text": "reviewed PR #315 (approved)"
+  },
+  {
+   "id": "22934649827",
+   "time": "2026-12-10T08:10:59Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/314#issuecomment-7579588653",
+   "title": "Add MyCrew to Artificial Intelligence",
+   "kind": "comment",
+   "text": "commented on PR #314"
+  },
+  {
+   "id": "22934558873",
+   "time": "2026-12-10T08:09:56Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/313#issuecomment-7579564571",
+   "title": "Add Ceptra IDE to Code Editors list",
+   "kind": "comment",
+   "text": "commented on PR #313"
+  },
+  {
+   "id": "22934480519",
+   "time": "2026-12-10T08:09:09Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/311",
+   "title": "Add KeepThread to Artificial Intelligence",
+   "kind": "pr",
+   "text": "reviewed PR #311 (approved)"
+  },
+  {
+   "id": "22934219095",
+   "time": "2026-12-10T08:06:21Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/310",
+   "title": "Add BounceNot Disposable Email Checker to Email",
+   "kind": "pr",
+   "text": "reviewed PR #310 (approved)"
+  },
+  {
+   "id": "22934113788",
+   "time": "2026-12-10T08:05:12Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/309#issuecomment-7579457427",
+   "title": "Add Veyrelo CSV Price Compare to APIs, Data and ML",
+   "kind": "comment",
+   "text": "commented on PR #309"
+  },
+  {
+   "id": "22933820576",
+   "time": "2026-12-10T08:02:01Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/308#issuecomment-7579387813",
+   "title": "Add Out Plane to PaaS",
+   "kind": "comment",
+   "text": "commented on PR #308"
+  },
+  {
+   "id": "22933790622",
+   "time": "2026-12-10T08:01:44Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/308",
+   "title": "Add Out Plane to PaaS",
+   "kind": "pr",
+   "text": "reviewed PR #308 (approved)"
+  },
+  {
+   "id": "22933819672",
+   "time": "2026-12-10T08:01:42Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/308",
+   "title": "Add Out Plane to PaaS",
+   "kind": "pr",
+   "text": "closed PR #308"
+  },
   {
    "id": "22930626554",
    "time": "2026-12-10T07:25:16Z",
@@ -9893,6 +9983,15 @@
    "text": "closed PR #64024"
   },
   {
+   "id": "22934648288",
+   "time": "2026-12-04T20:30:52Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/314",
+   "title": "Add MyCrew to Artificial Intelligence",
+   "kind": "pr",
+   "text": "closed PR #314"
+  },
+  {
    "id": "29362531910",
    "time": "2026-12-04T16:31:04Z",
    "repo": "notamitgamer/bsc",
@@ -9956,6 +10055,15 @@
      "status": "added"
     }
    ]
+  },
+  {
+   "id": "22934552922",
+   "time": "2026-12-04T09:56:32Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/313",
+   "title": "Add Ceptra IDE to Code Editors list",
+   "kind": "pr",
+   "text": "closed PR #313"
   },
   {
    "id": "29323737085",
@@ -10186,6 +10294,15 @@
    "title": "Schedules (fired by the dashboard via workflow_dispatch)",
    "kind": "pr",
    "text": "opened PR #7"
+  },
+  {
+   "id": "22934112326",
+   "time": "2026-12-03T20:49:02Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/309",
+   "title": "Add Veyrelo CSV Price Compare to APIs, Data and ML",
+   "kind": "pr",
+   "text": "closed PR #309"
   },
   {
    "id": "29058841707",
