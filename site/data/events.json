@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-10T05:21:31Z",
+ "updated": "2026-12-10T05:45:20Z",
  "events": [
+  {
+   "id": "22922143262",
+   "time": "2026-12-10T05:41:53Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/250#issuecomment-7576385615",
+   "title": "Add TryCalculatingNow and TryQuickImg to Design and UI, TryDevSnip to APIs, Data and ML",
+   "kind": "comment",
+   "text": "commented on PR #250"
+  },
   {
    "id": "22919982372",
    "time": "2026-12-10T05:13:22Z",
@@ -9673,6 +9682,15 @@
    "title": "Plain-English cron descriptions",
    "kind": "pr",
    "text": "merged PR #9"
+  },
+  {
+   "id": "22922140952",
+   "time": "2026-12-04T03:37:44Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/250",
+   "title": "Add TryCalculatingNow and TryQuickImg to Design and UI, TryDevSnip to APIs, Data and ML",
+   "kind": "pr",
+   "text": "closed PR #250"
   },
   {
    "id": "22218761444",
