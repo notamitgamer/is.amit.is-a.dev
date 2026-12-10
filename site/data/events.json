@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-10T08:45:27Z",
+ "updated": "2026-12-10T09:00:30Z",
  "events": [
+  {
+   "id": "22939042319",
+   "time": "2026-12-10T08:57:46Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/343#issuecomment-7580675422",
+   "title": "Add FormVoxo to Forms",
+   "kind": "comment",
+   "text": "commented on PR #343"
+  },
+  {
+   "id": "22938990713",
+   "time": "2026-12-10T08:57:14Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/342",
+   "title": "Add Facebook Image Ad Mockup in Design and UI",
+   "kind": "pr",
+   "text": "reviewed PR #342 (approved)"
+  },
+  {
+   "id": "22938843210",
+   "time": "2026-12-10T08:55:40Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/341#issuecomment-7580626291",
+   "title": "Add Tivrin to Artificial_Intelligence.md",
+   "kind": "comment",
+   "text": "commented on PR #341"
+  },
+  {
+   "id": "22938769225",
+   "time": "2026-12-10T08:54:52Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/340",
+   "title": "Add Mint Free 3D Models under Design and UI",
+   "kind": "pr",
+   "text": "reviewed PR #340 (approved)"
+  },
+  {
+   "id": "22938648452",
+   "time": "2026-12-10T08:53:35Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/338#issuecomment-7580576880",
+   "title": "Add a Finance Calculators category",
+   "kind": "comment",
+   "text": "commented on PR #338"
+  },
+  {
+   "id": "22938385426",
+   "time": "2026-12-10T08:49:01Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/337#issuecomment-7580469762",
+   "title": "Add SnapApp free browser screenshot tools to Design and UI",
+   "kind": "comment",
+   "text": "commented on PR #337"
+  },
+  {
+   "id": "22938146065",
+   "time": "2026-12-10T08:48:28Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/336",
+   "title": "Add FairValid to email services with monthly free credits",
+   "kind": "pr",
+   "text": "reviewed PR #336 (approved)"
+  },
+  {
+   "id": "22937865682",
+   "time": "2026-12-10T08:45:29Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/335",
+   "title": "Add BuyerNova Email Tools to Email",
+   "kind": "pr",
+   "text": "reviewed PR #335 (approved)"
+  },
   {
    "id": "22937680221",
    "time": "2026-12-10T08:43:31Z",
@@ -90,6 +162,25 @@
    "title": "Add PreviewShip to PaaS",
    "kind": "pr",
    "text": "reviewed PR #325 (approved)"
+  },
+  {
+   "id": "29694637408",
+   "time": "2026-12-10T08:30:06Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/commit/bd5c5507d46d7fef3c9f87e5857c5b66341a8643",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add FeeSlate to Payments and Billing",
+    "Merge pull request #324 from Mdtcy/add-feeslate"
+   ],
+   "files": [
+    {
+     "name": "data/Payments_and_Billing.md",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "22936404957",
@@ -864,6 +955,15 @@
    "title": "Add afg-gamers.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #64878"
+  },
+  {
+   "id": "22939043024",
+   "time": "2026-12-09T20:39:42Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/343",
+   "title": "Add FormVoxo to Forms",
+   "kind": "pr",
+   "text": "closed PR #343"
   },
   {
    "id": "22919981594",
@@ -2315,6 +2415,15 @@
    "text": "labeled PR #64799"
   },
   {
+   "id": "22938849242",
+   "time": "2026-12-09T04:28:41Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/341",
+   "title": "Add Tivrin to Artificial_Intelligence.md",
+   "kind": "pr",
+   "text": "closed PR #341"
+  },
+  {
    "id": "22781825171",
    "time": "2026-12-09T04:17:46Z",
    "repo": "is-a-dev/register",
@@ -2468,6 +2577,15 @@
    "text": "labeled PR #64814"
   },
   {
+   "id": "22938702319",
+   "time": "2026-12-08T17:12:49Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/339",
+   "title": "Add SociHUB to Design and UI",
+   "kind": "pr",
+   "text": "closed PR #339"
+  },
+  {
    "id": "22781817210",
    "time": "2026-12-08T17:09:40Z",
    "repo": "is-a-dev/register",
@@ -2529,6 +2647,15 @@
    "title": "Add maruf.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #64678"
+  },
+  {
+   "id": "22938648080",
+   "time": "2026-12-08T16:06:46Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/338",
+   "title": "Add a Finance Calculators category",
+   "kind": "pr",
+   "text": "closed PR #338"
   },
   {
    "id": "22781769534",
@@ -3531,6 +3658,15 @@
    "title": "Updated my GitHub username in duyundz.json (renamed from Ysuuda12413 to DuyunDzz) and added nested records (mc.duyundz.is-a.dev CNAME and _m",
    "kind": "pr",
    "text": "reviewed PR #64327 (approved)"
+  },
+  {
+   "id": "22938200680",
+   "time": "2026-12-08T13:11:57Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/337",
+   "title": "Add SnapApp free browser screenshot tools to Design and UI",
+   "kind": "pr",
+   "text": "closed PR #337"
   },
   {
    "id": "22684584991",
