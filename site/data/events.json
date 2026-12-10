@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:30:29Z",
+ "updated": "2026-12-10T13:45:16Z",
  "events": [
   {
    "id": "22939484493",
@@ -4808,6 +4808,15 @@
    "title": "Register emado.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #64681"
+  },
+  {
+   "id": "22966861741",
+   "time": "2026-12-07T19:23:25Z",
+   "repo": "notamitgamer/bsc",
+   "url": "https://github.com/notamitgamer/bsc/pull/169",
+   "title": "feat: logic diagram playground (drag and drop gates, SVG export)",
+   "kind": "pr",
+   "text": "closed PR #169"
   },
   {
    "id": "22781779213",
