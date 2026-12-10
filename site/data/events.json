@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-10T06:30:30Z",
+ "updated": "2026-12-10T06:45:25Z",
  "events": [
+  {
+   "id": "22927219417",
+   "time": "2026-12-10T06:45:03Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/291",
+   "title": "Add prod.page to Domains",
+   "kind": "pr",
+   "text": "reviewed PR #291 (approved)"
+  },
+  {
+   "id": "22926968529",
+   "time": "2026-12-10T06:41:56Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/290",
+   "title": "Add Scalekit to Artificial Intelligence",
+   "kind": "pr",
+   "text": "reviewed PR #290 (approved)"
+  },
+  {
+   "id": "22926871006",
+   "time": "2026-12-10T06:40:44Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/289",
+   "title": "Add sendm8 to Forms",
+   "kind": "pr",
+   "text": "reviewed PR #289 (approved)"
+  },
+  {
+   "id": "22926648407",
+   "time": "2026-12-10T06:37:59Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/288",
+   "title": "Add Postmaster of Puppets to Email",
+   "kind": "pr",
+   "text": "reviewed PR #288 (approved)"
+  },
+  {
+   "id": "22926457155",
+   "time": "2026-12-10T06:35:38Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/287#issuecomment-7577570004",
+   "title": "Add Refto Explore to Design and UI",
+   "kind": "comment",
+   "text": "commented on PR #287"
+  },
+  {
+   "id": "22926435453",
+   "time": "2026-12-10T06:35:20Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/286#issuecomment-7577563862",
+   "title": "Add A1 Gallery to Design and UI",
+   "kind": "comment",
+   "text": "commented on PR #286"
+  },
+  {
+   "id": "22926416976",
+   "time": "2026-12-10T06:35:08Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/285#issuecomment-7577559661",
+   "title": "Add Aethel to For Students",
+   "kind": "comment",
+   "text": "commented on PR #285"
+  },
+  {
+   "id": "22926397138",
+   "time": "2026-12-10T06:34:53Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/284#issuecomment-7577554855",
+   "title": "Add Scientific Figure AI to AI tools list",
+   "kind": "comment",
+   "text": "commented on PR #284"
+  },
+  {
+   "id": "22926247733",
+   "time": "2026-12-10T06:33:06Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/283#issuecomment-7577520051",
+   "title": "Add StyleSVG SVG Optimizer to design resources",
+   "kind": "comment",
+   "text": "commented on PR #283"
+  },
+  {
+   "id": "22926038485",
+   "time": "2026-12-10T06:30:29Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/282",
+   "title": "Add ToolsDock Image Format Converter to Design and UI",
+   "kind": "pr",
+   "text": "reviewed PR #282 (approved)"
+  },
   {
    "id": "22925949441",
    "time": "2026-12-10T06:29:19Z",
@@ -13779,6 +13869,51 @@
    "title": "feat: add bookstore.tevarindol.json",
    "kind": "pr",
    "text": "labeled PR #63161"
+  },
+  {
+   "id": "22926456210",
+   "time": "2026-11-25T06:31:09Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/287",
+   "title": "Add Refto Explore to Design and UI",
+   "kind": "pr",
+   "text": "closed PR #287"
+  },
+  {
+   "id": "22926434477",
+   "time": "2026-11-24T21:24:23Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/286",
+   "title": "Add A1 Gallery to Design and UI",
+   "kind": "pr",
+   "text": "closed PR #286"
+  },
+  {
+   "id": "22926413219",
+   "time": "2026-11-24T12:40:12Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/285",
+   "title": "Add Aethel to For Students",
+   "kind": "pr",
+   "text": "closed PR #285"
+  },
+  {
+   "id": "22926395409",
+   "time": "2026-11-24T08:14:20Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/284",
+   "title": "Add Scientific Figure AI to AI tools list",
+   "kind": "pr",
+   "text": "closed PR #284"
+  },
+  {
+   "id": "22926249815",
+   "time": "2026-11-24T08:12:52Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/283",
+   "title": "Add StyleSVG SVG Optimizer to design resources",
+   "kind": "pr",
+   "text": "closed PR #283"
   },
   {
    "id": "22925948406",
