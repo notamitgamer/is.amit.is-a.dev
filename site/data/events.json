@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:30:20Z",
+ "updated": "2026-12-10T03:30:29Z",
  "events": [
   {
    "id": "29642988009",
@@ -3058,6 +3058,26 @@
    "title": "Add MX/TXT for ImprovMX and switch CNAME to A/AAAA for GitHub Pages",
    "kind": "pr",
    "text": "reviewed PR #64313 (approved)"
+  },
+  {
+   "id": "29671212136",
+   "time": "2026-12-08T12:22:48Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/ecc7356694ea12bd62843da0f5ae530ab4259b00",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add lunaprojects.json for domain configuration",
+    "Merge branch 'main' into main",
+    "Merge pull request #64312 from gamesgotg/main"
+   ],
+   "files": [
+    {
+     "name": "domains/lunaprojects.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "22679797683",
