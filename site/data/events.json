@@ -1,6 +1,294 @@
 {
- "updated": "2026-12-10T03:30:29Z",
+ "updated": "2026-12-10T05:21:31Z",
  "events": [
+  {
+   "id": "22919982372",
+   "time": "2026-12-10T05:13:22Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64982",
+   "title": "Add phar.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64982 (changes requested)"
+  },
+  {
+   "id": "22919987349",
+   "time": "2026-12-10T05:13:21Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64878",
+   "title": "Add afg-gamers.is-a.dev",
+   "kind": "pr",
+   "text": "closed PR #64878"
+  },
+  {
+   "id": "22919987045",
+   "time": "2026-12-10T05:13:21Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64885",
+   "title": "Register ashikur.is-a.dev",
+   "kind": "pr",
+   "text": "closed PR #64885"
+  },
+  {
+   "id": "22919985907",
+   "time": "2026-12-10T05:13:21Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64985",
+   "title": "Add GitHub Pages challenge configuration",
+   "kind": "pr",
+   "text": "closed PR #64985"
+  },
+  {
+   "id": "22919985166",
+   "time": "2026-12-10T05:13:21Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64544",
+   "title": "Register lolblg.is-a.dev",
+   "kind": "pr",
+   "text": "closed PR #64544"
+  },
+  {
+   "id": "22919981844",
+   "time": "2026-12-10T05:13:21Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64881",
+   "title": "Remove the retired veyrost.is-a.dev DNS registration",
+   "kind": "pr",
+   "text": "reviewed PR #64881 (changes requested)"
+  },
+  {
+   "id": "22919981474",
+   "time": "2026-12-10T05:13:21Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64680",
+   "title": "Update emirhan.is-a.dev CNAME to portfolio",
+   "kind": "pr",
+   "text": "reviewed PR #64680 (changes requested)"
+  },
+  {
+   "id": "22919981379",
+   "time": "2026-12-10T05:13:21Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64896",
+   "title": "Add libretv-web.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64896 (changes requested)"
+  },
+  {
+   "id": "22919981253",
+   "time": "2026-12-10T05:13:21Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64544",
+   "title": "Register lolblg.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64544 (changes requested)"
+  },
+  {
+   "id": "22919981021",
+   "time": "2026-12-10T05:13:21Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64878",
+   "title": "Add afg-gamers.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64878 (changes requested)"
+  },
+  {
+   "id": "22919980980",
+   "time": "2026-12-10T05:13:21Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64985",
+   "title": "Add GitHub Pages challenge configuration",
+   "kind": "pr",
+   "text": "reviewed PR #64985 (changes requested)"
+  },
+  {
+   "id": "22919980861",
+   "time": "2026-12-10T05:13:21Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64885",
+   "title": "Register ashikur.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64885 (changes requested)"
+  },
+  {
+   "id": "22919980815",
+   "time": "2026-12-10T05:13:21Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64927",
+   "title": "Create GitHub Pages challenge JSON file",
+   "kind": "pr",
+   "text": "reviewed PR #64927 (changes requested)"
+  },
+  {
+   "id": "22919986237",
+   "time": "2026-12-10T05:13:20Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64881",
+   "title": "Remove the retired veyrost.is-a.dev DNS registration",
+   "kind": "pr",
+   "text": "closed PR #64881"
+  },
+  {
+   "id": "22919986093",
+   "time": "2026-12-10T05:13:20Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64927",
+   "title": "Create GitHub Pages challenge JSON file",
+   "kind": "pr",
+   "text": "closed PR #64927"
+  },
+  {
+   "id": "22919986058",
+   "time": "2026-12-10T05:13:20Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64680",
+   "title": "Update emirhan.is-a.dev CNAME to portfolio",
+   "kind": "pr",
+   "text": "closed PR #64680"
+  },
+  {
+   "id": "22919981923",
+   "time": "2026-12-10T05:05:42Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64878",
+   "title": "Add afg-gamers.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64878"
+  },
+  {
+   "id": "22919981458",
+   "time": "2026-12-10T05:05:42Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64878",
+   "title": "Add afg-gamers.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64878"
+  },
+  {
+   "id": "22919981594",
+   "time": "2026-12-09T19:04:34Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64680",
+   "title": "Update emirhan.is-a.dev CNAME to portfolio",
+   "kind": "pr",
+   "text": "labeled PR #64680"
+  },
+  {
+   "id": "22919981061",
+   "time": "2026-12-09T19:04:34Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64680",
+   "title": "Update emirhan.is-a.dev CNAME to portfolio",
+   "kind": "pr",
+   "text": "labeled PR #64680"
+  },
+  {
+   "id": "22919988741",
+   "time": "2026-12-09T15:22:35Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64982",
+   "title": "Add phar.is-a.dev",
+   "kind": "pr",
+   "text": "closed PR #64982"
+  },
+  {
+   "id": "22919981825",
+   "time": "2026-12-09T15:22:35Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64982",
+   "title": "Add phar.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64982"
+  },
+  {
+   "id": "22919981406",
+   "time": "2026-12-09T15:22:35Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64982",
+   "title": "Add phar.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64982"
+  },
+  {
+   "id": "22919981683",
+   "time": "2026-12-09T14:34:08Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64985",
+   "title": "Add GitHub Pages challenge configuration",
+   "kind": "pr",
+   "text": "labeled PR #64985"
+  },
+  {
+   "id": "22919981365",
+   "time": "2026-12-09T14:34:08Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64985",
+   "title": "Add GitHub Pages challenge configuration",
+   "kind": "pr",
+   "text": "labeled PR #64985"
+  },
+  {
+   "id": "22919981266",
+   "time": "2026-12-09T09:01:49Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64927",
+   "title": "Create GitHub Pages challenge JSON file",
+   "kind": "pr",
+   "text": "labeled PR #64927"
+  },
+  {
+   "id": "22919980790",
+   "time": "2026-12-09T09:01:49Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64927",
+   "title": "Create GitHub Pages challenge JSON file",
+   "kind": "pr",
+   "text": "labeled PR #64927"
+  },
+  {
+   "id": "22919993572",
+   "time": "2026-12-09T06:18:10Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64896",
+   "title": "Add libretv-web.is-a.dev",
+   "kind": "pr",
+   "text": "closed PR #64896"
+  },
+  {
+   "id": "22919987575",
+   "time": "2026-12-09T06:18:10Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64896",
+   "title": "Add libretv-web.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64896"
+  },
+  {
+   "id": "22919987339",
+   "time": "2026-12-09T06:18:10Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64896",
+   "title": "Add libretv-web.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64896"
+  },
+  {
+   "id": "22919981350",
+   "time": "2026-12-09T06:07:17Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64885",
+   "title": "Register ashikur.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64885"
+  },
+  {
+   "id": "22919981025",
+   "time": "2026-12-09T06:07:17Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64885",
+   "title": "Register ashikur.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64885"
+  },
   {
    "id": "29642988009",
    "time": "2026-12-09T05:58:28Z",
@@ -27,6 +315,15 @@
    "title": "",
    "kind": "other",
    "text": "created branch main"
+  },
+  {
+   "id": "22919980847",
+   "time": "2026-12-09T05:51:53Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64881",
+   "title": "Remove the retired veyrost.is-a.dev DNS registration",
+   "kind": "pr",
+   "text": "labeled PR #64881"
   },
   {
    "id": "22781830713",
@@ -6772,6 +7069,24 @@
    "title": "Update gaurang.is-a.dev: switch to Cloudflare nameservers",
    "kind": "pr",
    "text": "reviewed PR #64148 (commented)"
+  },
+  {
+   "id": "22919981277",
+   "time": "2026-12-07T01:37:21Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64544",
+   "title": "Register lolblg.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64544"
+  },
+  {
+   "id": "22919980962",
+   "time": "2026-12-07T01:37:21Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64544",
+   "title": "Register lolblg.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64544"
   },
   {
    "id": "22689036753",
