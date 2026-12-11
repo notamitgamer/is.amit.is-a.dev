@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:45:19Z",
+ "updated": "2026-12-11T15:15:18Z",
  "events": [
   {
    "id": "22939484493",
@@ -428,6 +428,25 @@
    "text": "reviewed PR #304 (approved)"
   },
   {
+   "id": "29817091247",
+   "time": "2026-12-10T07:12:56Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/commit/e8d9bccc0173e4f7f55039d9028339516ed2f4ec",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add StudyArena to For Students",
+    "Merge pull request #303 from andsnw/add-studyarena-for-students"
+   ],
+   "files": [
+    {
+     "name": "data/For_Students.md",
+     "status": "modified"
+    }
+   ]
+  },
+  {
    "id": "22929533105",
    "time": "2026-12-10T07:12:38Z",
    "repo": "wdhdev/free-for-life",
@@ -435,6 +454,25 @@
    "title": "Add StudyArena to For Students",
    "kind": "pr",
    "text": "reviewed PR #303 (approved)"
+  },
+  {
+   "id": "29816680810",
+   "time": "2026-12-10T07:08:54Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/commit/bbafc3bb8a5b9924206f2c097a14cd6fc6250fcd",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add Offline GIF Editor to Design and UI",
+    "Merge pull request #302 from soler-yang/add-offline-gif-editor"
+   ],
+   "files": [
+    {
+     "name": "data/Design_and_UI.md",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "22929201127",
