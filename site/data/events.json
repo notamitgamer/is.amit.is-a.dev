@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:15:15Z",
+ "updated": "2026-12-12T18:15:17Z",
  "events": [
   {
    "id": "23194707034",
@@ -263,6 +263,27 @@
    "text": "reviewed PR #64852 (commented)"
   },
   {
+   "id": "29937918369",
+   "time": "2026-12-12T06:51:22Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/aa8d63da81079fd73103dcbdb9684ae697572f42",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add jhibram.is-a.dev",
+    "Remove data",
+    "Add email to jhibram.json",
+    "Merge pull request #64851 from riddancegd/main"
+   ],
+   "files": [
+    {
+     "name": "domains/jhibram.json",
+     "status": "added"
+    }
+   ]
+  },
+  {
    "id": "23194271264",
    "time": "2026-12-12T06:51:15Z",
    "repo": "is-a-dev/register",
@@ -441,6 +462,30 @@
    "title": "Update blog.whysooraj.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #64840 (approved)"
+  },
+  {
+   "id": "29937030120",
+   "time": "2026-12-12T06:36:02Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/e344017c8890f5c2a9d81f2bb5f14330f7720ae4",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add rishabhsajwal.json with domain details",
+    "Add Vercel domain verification JSON file",
+    "Merge pull request #64838 from rishabhkumar1509/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.rishabhsajwal.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/rishabhsajwal.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23193508667",
