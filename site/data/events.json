@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:15:18Z",
+ "updated": "2026-12-12T22:00:22Z",
  "events": [
   {
    "id": "23194707034",
@@ -1056,6 +1056,25 @@
    "title": "Register kenjutsu.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #64802"
+  },
+  {
+   "id": "29955118304",
+   "time": "2026-12-12T05:43:38Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/0797ce29259899d959502d0a7e9339a2dc3292de",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Register dheeraj.is-a.dev",
+    "Merge pull request #64800 from vemuladheeraj/register-dheeraj"
+   ],
+   "files": [
+    {
+     "name": "domains/dheeraj.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23190858813",
