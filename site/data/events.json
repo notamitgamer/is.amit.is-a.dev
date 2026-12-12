@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:00:21Z",
+ "updated": "2026-12-12T17:15:15Z",
  "events": [
   {
    "id": "23194707034",
@@ -1062,6 +1062,26 @@
    "title": "Add nottra.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #64790 (commented)"
+  },
+  {
+   "id": "29932264208",
+   "time": "2026-12-12T05:37:01Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/d99b14069f0eb54db659c43b29f8baa4aa57c497",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Create xdjibonmahmud.json",
+    "Merge branch 'main' into main",
+    "Merge pull request #64789 from XD4RK-W4RR10R/main"
+   ],
+   "files": [
+    {
+     "name": "domains/xdjibonmahmud.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23190466876",
