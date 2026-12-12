@@ -1,6 +1,204 @@
 {
- "updated": "2026-12-12T05:45:23Z",
+ "updated": "2026-12-12T06:00:27Z",
  "events": [
+  {
+   "id": "23191643045",
+   "time": "2026-12-12T05:59:00Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64817",
+   "title": "Add hannya1.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64817 (commented)"
+  },
+  {
+   "id": "23191589897",
+   "time": "2026-12-12T05:57:54Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64815",
+   "title": "Register erraghay.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64815 (approved)"
+  },
+  {
+   "id": "23191563223",
+   "time": "2026-12-12T05:57:21Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64815",
+   "title": "Register erraghay.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64815 (commented)"
+  },
+  {
+   "id": "23191555595",
+   "time": "2026-12-12T05:57:10Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64812#issuecomment-7645848125",
+   "title": "Revert 1 vbbaccin patch 1",
+   "kind": "comment",
+   "text": "commented on PR #64812"
+  },
+  {
+   "id": "23191532930",
+   "time": "2026-12-12T05:56:45Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64812",
+   "title": "Revert 1 vbbaccin patch 1",
+   "kind": "pr",
+   "text": "reviewed PR #64812 (commented)"
+  },
+  {
+   "id": "23191556075",
+   "time": "2026-12-12T05:56:43Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64812",
+   "title": "Revert 1 vbbaccin patch 1",
+   "kind": "pr",
+   "text": "closed PR #64812"
+  },
+  {
+   "id": "23191525360",
+   "time": "2026-12-12T05:56:30Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64811",
+   "title": "Add clydex.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64811"
+  },
+  {
+   "id": "23191525110",
+   "time": "2026-12-12T05:56:30Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64811",
+   "title": "Add clydex.is-a.dev",
+   "kind": "pr",
+   "text": "unlabeled PR #64811"
+  },
+  {
+   "id": "23191505062",
+   "time": "2026-12-12T05:56:11Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64811",
+   "title": "Add clydex.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64811 (commented)"
+  },
+  {
+   "id": "23191521009",
+   "time": "2026-12-12T05:56:09Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64811",
+   "title": "Add clydex.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64811"
+  },
+  {
+   "id": "23191520858",
+   "time": "2026-12-12T05:56:09Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64811",
+   "title": "Add clydex.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64811"
+  },
+  {
+   "id": "23191503570",
+   "time": "2026-12-12T05:56:09Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64811",
+   "title": "Add clydex.is-a.dev",
+   "kind": "pr",
+   "text": "commented on code in PR #64811"
+  },
+  {
+   "id": "23191150536",
+   "time": "2026-12-12T05:49:00Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64810",
+   "title": "Add paradox-nexus.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64810 (commented)"
+  },
+  {
+   "id": "23191482845",
+   "time": "2026-12-12T05:48:59Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64810",
+   "title": "Add paradox-nexus.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64810"
+  },
+  {
+   "id": "23191482669",
+   "time": "2026-12-12T05:48:59Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64810",
+   "title": "Add paradox-nexus.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64810"
+  },
+  {
+   "id": "23191123477",
+   "time": "2026-12-12T05:48:29Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64808",
+   "title": "Register yashpatadiya.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64808 (approved)"
+  },
+  {
+   "id": "23191077588",
+   "time": "2026-12-12T05:47:36Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64808",
+   "title": "Register yashpatadiya.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64808 (commented)"
+  },
+  {
+   "id": "23191064685",
+   "time": "2026-12-12T05:47:21Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64807",
+   "title": "Register ericnascimento.is-a.dev.",
+   "kind": "pr",
+   "text": "reviewed PR #64807 (approved)"
+  },
+  {
+   "id": "23191035674",
+   "time": "2026-12-12T05:46:48Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64807",
+   "title": "Register ericnascimento.is-a.dev.",
+   "kind": "pr",
+   "text": "reviewed PR #64807 (commented)"
+  },
+  {
+   "id": "23191019422",
+   "time": "2026-12-12T05:46:29Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64806",
+   "title": "Create sseptian.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64806 (approved)"
+  },
+  {
+   "id": "23190977449",
+   "time": "2026-12-12T05:45:41Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64806",
+   "title": "Create sseptian.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64806 (commented)"
+  },
+  {
+   "id": "23190959804",
+   "time": "2026-12-12T05:45:22Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64805",
+   "title": "Create danieldigitalstudio.json",
+   "kind": "pr",
+   "text": "reviewed PR #64805 (approved)"
+  },
   {
    "id": "23190895989",
    "time": "2026-12-12T05:44:12Z",
