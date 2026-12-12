@@ -1,6 +1,132 @@
 {
- "updated": "2026-12-12T06:30:20Z",
+ "updated": "2026-12-12T06:45:25Z",
  "events": [
+  {
+   "id": "23193955653",
+   "time": "2026-12-12T06:44:51Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64847",
+   "title": "register devesh.is-a.dev subdomain",
+   "kind": "pr",
+   "text": "reviewed PR #64847 (approved)"
+  },
+  {
+   "id": "23193930349",
+   "time": "2026-12-12T06:44:21Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64847",
+   "title": "register devesh.is-a.dev subdomain",
+   "kind": "pr",
+   "text": "reviewed PR #64847 (commented)"
+  },
+  {
+   "id": "23193919178",
+   "time": "2026-12-12T06:44:06Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64844#issuecomment-7646600128",
+   "title": "Add binance-login.is-a.dev",
+   "kind": "comment",
+   "text": "commented on PR #64844"
+  },
+  {
+   "id": "23193907236",
+   "time": "2026-12-12T06:43:53Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64844",
+   "title": "Add binance-login.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64844 (commented)"
+  },
+  {
+   "id": "23193920093",
+   "time": "2026-12-12T06:43:51Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64844",
+   "title": "Add binance-login.is-a.dev",
+   "kind": "pr",
+   "text": "closed PR #64844"
+  },
+  {
+   "id": "23193918611",
+   "time": "2026-12-12T06:43:51Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64844",
+   "title": "Add binance-login.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64844"
+  },
+  {
+   "id": "23193918456",
+   "time": "2026-12-12T06:43:51Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64844",
+   "title": "Add binance-login.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64844"
+  },
+  {
+   "id": "23193590306",
+   "time": "2026-12-12T06:37:35Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64842",
+   "title": "Add domain configuration for abdulrahim",
+   "kind": "pr",
+   "text": "reviewed PR #64842 (approved)"
+  },
+  {
+   "id": "23193566722",
+   "time": "2026-12-12T06:37:06Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64842",
+   "title": "Add domain configuration for abdulrahim",
+   "kind": "pr",
+   "text": "reviewed PR #64842 (commented)"
+  },
+  {
+   "id": "23193534357",
+   "time": "2026-12-12T06:36:26Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64840",
+   "title": "Update blog.whysooraj.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64840 (approved)"
+  },
+  {
+   "id": "23193508667",
+   "time": "2026-12-12T06:35:54Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64838",
+   "title": "Register rishabhsajwal.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64838 (approved)"
+  },
+  {
+   "id": "23193493820",
+   "time": "2026-12-12T06:35:36Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64838",
+   "title": "Register rishabhsajwal.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64838 (commented)"
+  },
+  {
+   "id": "23193478091",
+   "time": "2026-12-12T06:35:18Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64835",
+   "title": "Update md-tahseen.is-a.dev to A record",
+   "kind": "pr",
+   "text": "reviewed PR #64835 (approved)"
+  },
+  {
+   "id": "23193408239",
+   "time": "2026-12-12T06:33:53Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64835",
+   "title": "Update md-tahseen.is-a.dev to A record",
+   "kind": "pr",
+   "text": "reviewed PR #64835 (commented)"
+  },
   {
    "id": "23192635641",
    "time": "2026-12-12T06:18:27Z",
@@ -1932,6 +2058,15 @@
    "title": "Update emirhan.is-a.dev CNAME to portfolio",
    "kind": "pr",
    "text": "labeled PR #64680"
+  },
+  {
+   "id": "23193258811",
+   "time": "2026-12-09T17:42:45Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65011",
+   "title": "Register parvpatel.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65011"
   },
   {
    "id": "22919988741",
