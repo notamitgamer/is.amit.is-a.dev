@@ -1,6 +1,213 @@
 {
- "updated": "2026-12-11T20:00:27Z",
+ "updated": "2026-12-12T05:45:23Z",
  "events": [
+  {
+   "id": "23190895989",
+   "time": "2026-12-12T05:44:12Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64805",
+   "title": "Create danieldigitalstudio.json",
+   "kind": "pr",
+   "text": "reviewed PR #64805 (commented)"
+  },
+  {
+   "id": "23190869749",
+   "time": "2026-12-12T05:43:42Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64802",
+   "title": "Register kenjutsu.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64802 (commented)"
+  },
+  {
+   "id": "23190889533",
+   "time": "2026-12-12T05:43:41Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64802",
+   "title": "Register kenjutsu.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64802"
+  },
+  {
+   "id": "23190889278",
+   "time": "2026-12-12T05:43:41Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64802",
+   "title": "Register kenjutsu.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64802"
+  },
+  {
+   "id": "23190858813",
+   "time": "2026-12-12T05:43:31Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64800",
+   "title": "Register dheeraj.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64800 (approved)"
+  },
+  {
+   "id": "23190810276",
+   "time": "2026-12-12T05:42:37Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64800",
+   "title": "Register dheeraj.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64800 (commented)"
+  },
+  {
+   "id": "23190790241",
+   "time": "2026-12-12T05:42:15Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64796",
+   "title": "finance-manager.is-a.dev pull request",
+   "kind": "pr",
+   "text": "reviewed PR #64796 (commented)"
+  },
+  {
+   "id": "23190802437",
+   "time": "2026-12-12T05:42:14Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64796",
+   "title": "finance-manager.is-a.dev pull request",
+   "kind": "pr",
+   "text": "labeled PR #64796"
+  },
+  {
+   "id": "23190802208",
+   "time": "2026-12-12T05:42:14Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64796",
+   "title": "finance-manager.is-a.dev pull request",
+   "kind": "pr",
+   "text": "labeled PR #64796"
+  },
+  {
+   "id": "23190735525",
+   "time": "2026-12-12T05:41:14Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64793",
+   "title": "Add mahan.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64793 (approved)"
+  },
+  {
+   "id": "23190691340",
+   "time": "2026-12-12T05:40:24Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64793",
+   "title": "Add mahan.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64793 (commented)"
+  },
+  {
+   "id": "23190676625",
+   "time": "2026-12-12T05:40:08Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64792",
+   "title": "Update itz0cat.is-a.dev to point to Vercel",
+   "kind": "pr",
+   "text": "reviewed PR #64792 (approved)"
+  },
+  {
+   "id": "23190641946",
+   "time": "2026-12-12T05:39:29Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64792",
+   "title": "Update itz0cat.is-a.dev to point to Vercel",
+   "kind": "pr",
+   "text": "reviewed PR #64792 (commented)"
+  },
+  {
+   "id": "23190617807",
+   "time": "2026-12-12T05:39:02Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64790",
+   "title": "Add nottra.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64790 (approved)"
+  },
+  {
+   "id": "23190534142",
+   "time": "2026-12-12T05:37:27Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64790",
+   "title": "Add nottra.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64790 (commented)"
+  },
+  {
+   "id": "23190466876",
+   "time": "2026-12-12T05:36:10Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64789",
+   "title": "Create xdjibonmahmud.json",
+   "kind": "pr",
+   "text": "reviewed PR #64789 (approved)"
+  },
+  {
+   "id": "23190445568",
+   "time": "2026-12-12T05:35:46Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64789",
+   "title": "Create xdjibonmahmud.json",
+   "kind": "pr",
+   "text": "reviewed PR #64789 (commented)"
+  },
+  {
+   "id": "23190419778",
+   "time": "2026-12-12T05:35:17Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64787",
+   "title": "Deleted www.ajmalshan.json and updated ajmalshan.json",
+   "kind": "pr",
+   "text": "reviewed PR #64787 (approved)"
+  },
+  {
+   "id": "23190401402",
+   "time": "2026-12-12T05:34:55Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64787",
+   "title": "Deleted www.ajmalshan.json and updated ajmalshan.json",
+   "kind": "pr",
+   "text": "reviewed PR #64787 (commented)"
+  },
+  {
+   "id": "23190393134",
+   "time": "2026-12-12T05:34:25Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64781",
+   "title": "Add linuslz.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64781"
+  },
+  {
+   "id": "23190392888",
+   "time": "2026-12-12T05:34:25Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64781",
+   "title": "Add linuslz.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64781"
+  },
+  {
+   "id": "23190377140",
+   "time": "2026-12-12T05:34:25Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64781#issuecomment-7645498135",
+   "title": "Add linuslz.is-a.dev",
+   "kind": "comment",
+   "text": "commented on PR #64781"
+  },
+  {
+   "id": "29878864006",
+   "time": "2026-12-10T13:38:40Z",
+   "repo": "notamitgamer/bsc",
+   "url": "https://github.com/notamitgamer/bsc",
+   "title": "",
+   "kind": "other",
+   "text": "deleted branch feat/logic-diagram-playground"
+  },
   {
    "id": "22939484493",
    "time": "2026-12-10T09:02:25Z",
@@ -3203,6 +3410,15 @@
    "title": "Add _vercel.jayesh27 TXT record",
    "kind": "pr",
    "text": "reviewed PR #64353 (commented)"
+  },
+  {
+   "id": "23190378925",
+   "time": "2026-12-08T13:41:57Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64781",
+   "title": "Add linuslz.is-a.dev",
+   "kind": "pr",
+   "text": "closed PR #64781"
   },
   {
    "id": "22781807369",
