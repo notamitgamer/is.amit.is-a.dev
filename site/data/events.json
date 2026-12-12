@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:45:17Z",
+ "updated": "2026-12-12T17:00:21Z",
  "events": [
   {
    "id": "23194707034",
@@ -1080,6 +1080,30 @@
    "title": "Create xdjibonmahmud.json",
    "kind": "pr",
    "text": "reviewed PR #64789 (commented)"
+  },
+  {
+   "id": "29932115993",
+   "time": "2026-12-12T05:35:30Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/4be55ff6298076f7162f4b534d454306935b5bc6",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Delete domains/www.ajmalshan.json",
+    "Update ajmalshan.json",
+    "Merge pull request #64787 from Sha-330/main"
+   ],
+   "files": [
+    {
+     "name": "domains/ajmalshan.json",
+     "status": "modified"
+    },
+    {
+     "name": "domains/www.ajmalshan.json",
+     "status": "removed"
+    }
+   ]
   },
   {
    "id": "23190419778",
