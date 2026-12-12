@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:15:17Z",
+ "updated": "2026-12-12T19:15:16Z",
  "events": [
   {
    "id": "23194707034",
@@ -207,6 +207,26 @@
    "title": "Add mrkerolsjemmy.is-a.dev",
    "kind": "pr",
    "text": "closed PR #64856"
+  },
+  {
+   "id": "29942443915",
+   "time": "2026-12-12T06:54:00Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/ec86d5400416ffa71320a861af863f7673072fcb",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Register bsantos.is-a.dev for the portfolio",
+    "Remove the misspelled brunoski registration",
+    "Merge pull request #64855 from Brunovski3/rename-brunoski-to-bsantos"
+   ],
+   "files": [
+    {
+     "name": "domains/bsantos.json",
+     "status": "renamed"
+    }
+   ]
   },
   {
    "id": "23194400945",
