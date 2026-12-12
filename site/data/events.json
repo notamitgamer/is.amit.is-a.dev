@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:15:16Z",
+ "updated": "2026-12-12T21:15:18Z",
  "events": [
   {
    "id": "23194707034",
@@ -929,6 +929,34 @@
    "title": "Add paradox-nexus.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #64810"
+  },
+  {
+   "id": "29950995412",
+   "time": "2026-12-12T05:48:55Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/514b0210a456acc22bbc0d7025049f523b3e735a",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add yashpatadiya.json with domain configuration",
+    "Add Vercel configuration for yashpatadiya domain",
+    "Fix Yashpatadiya domain DNS record validation",
+    "Merge branch 'main' into main",
+    "Merge branch 'main' into main",
+    "Merge branch 'main' into main",
+    "Merge pull request #64808 from yashpatadiya1724-cmyk/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.yashpatadiya.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/yashpatadiya.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23191123477",
