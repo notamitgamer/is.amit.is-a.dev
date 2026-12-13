@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:45:17Z",
+ "updated": "2026-12-13T01:00:21Z",
  "events": [
   {
    "id": "23194707034",
@@ -645,6 +645,27 @@
    "text": "reviewed PR #64834 (commented)"
   },
   {
+   "id": "29969603802",
+   "time": "2026-12-12T06:14:30Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/7f4dc7c07a3f26a3c16b2d94fe4250537501fe85",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add larab.json with owner and records information",
+    "Add larab.json for domain configuration",
+    "Delete larab.json",
+    "Merge pull request #64833 from othmanxbaroum/main"
+   ],
+   "files": [
+    {
+     "name": "domains/larab.json",
+     "status": "added"
+    }
+   ]
+  },
+  {
    "id": "23192434741",
    "time": "2026-12-12T06:14:22Z",
    "repo": "is-a-dev/register",
@@ -688,6 +709,25 @@
    "title": "Add apexdispatch.json configuration file",
    "kind": "pr",
    "text": "labeled PR #64832"
+  },
+  {
+   "id": "29969478267",
+   "time": "2026-12-12T06:12:45Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/4d45bd28968b087d6fa9577bcd6ebb6406c7b0ac",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Update DNS records with TXT and proxy settings",
+    "Merge pull request #64830 from ItzMeShadow999/patch-2"
+   ],
+   "files": [
+    {
+     "name": "domains/itzmeshadow.json",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "23192343647",
