@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:00:21Z",
+ "updated": "2026-12-13T07:30:20Z",
  "events": [
   {
    "id": "23267472800",
@@ -1619,6 +1619,29 @@
    "title": "Add mahan.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #64793 (commented)"
+  },
+  {
+   "id": "30000277084",
+   "time": "2026-12-12T05:40:17Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/d2ef582ff5ec46cfbc14524974728c5cb2848983",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Update itz0cat.is-a.dev to point to Vercel",
+    "Merge pull request #64792 from itz0cat/update-vercel"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.itz0cat.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/itz0cat.json",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "23190676625",
