@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:45:17Z",
+ "updated": "2026-12-13T08:00:21Z",
  "events": [
   {
    "id": "23267472800",
@@ -861,6 +861,26 @@
    "text": "reviewed PR #64835 (commented)"
   },
   {
+   "id": "30003409410",
+   "time": "2026-12-12T06:18:44Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/055ae522f5806b0799e90003587a4a21590a8055",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Register amoghbhise.is-a.dev",
+    "Register amoghbhise.is-a.dev",
+    "Merge pull request #64834 from thunderbird-max/main"
+   ],
+   "files": [
+    {
+     "name": "domains/amoghbhise.json",
+     "status": "added"
+    }
+   ]
+  },
+  {
    "id": "23192635641",
    "time": "2026-12-12T06:18:27Z",
    "repo": "is-a-dev/register",
@@ -973,6 +993,32 @@
    "text": "reviewed PR #64830 (approved)"
   },
   {
+   "id": "30002409415",
+   "time": "2026-12-12T06:12:00Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/c9795d295627ec04099b2eb33d878c5a1ce36336",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Create zerzanfluth.json",
+    "Create _vercel.murguy.json",
+    "Create murguy.json",
+    "Remove unused zerzanfluth domain record",
+    "Merge pull request #64828 from keepurspiritbruv/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.murguy.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/murguy.json",
+     "status": "added"
+    }
+   ]
+  },
+  {
    "id": "23192298411",
    "time": "2026-12-12T06:11:47Z",
    "repo": "is-a-dev/register",
@@ -1034,6 +1080,25 @@
    "title": "Register dav1337.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #64827 (commented)"
+  },
+  {
+   "id": "30002715323",
+   "time": "2026-12-12T06:09:48Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/4da5c30e514017d38c3095552ef1378730637902",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add JSON configuration for GitHub Pages challenge",
+    "Merge pull request #64824 from juicevik/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_github-pages-challenge-juicevik.kalyakin.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23192193658",
@@ -1149,6 +1214,31 @@
    "title": "Create saurabh1616.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #64820 (commented)"
+  },
+  {
+   "id": "30002442399",
+   "time": "2026-12-12T06:05:06Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/4f14b6957a94b589b02d1c09c519d7bfe8ded827",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add UtkarshS.json with owner and records details",
+    "Add Vercel domain configuration for Utkarsh",
+    "Rename UtkarshS.json to utkarshs.json",
+    "Merge pull request #64819 from Vukung/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.utkarshs.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/utkarshs.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23191927682",
