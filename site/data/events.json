@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:30:20Z",
+ "updated": "2026-12-13T07:45:17Z",
  "events": [
   {
    "id": "23267472800",
@@ -1095,6 +1095,26 @@
    "text": "reviewed PR #64822 (commented)"
   },
   {
+   "id": "30001956303",
+   "time": "2026-12-12T06:06:44Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/3af89fd544ce9d0881ae38b96f6ebe22e34c74bd",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add sandipan.json with owner and records details",
+    "Fix JSON formatting in sandipan.json",
+    "Merge pull request #64821 from SDuttaCodebase/main"
+   ],
+   "files": [
+    {
+     "name": "domains/sandipan.json",
+     "status": "added"
+    }
+   ]
+  },
+  {
    "id": "23192034713",
    "time": "2026-12-12T06:06:35Z",
    "repo": "is-a-dev/register",
@@ -1261,6 +1281,239 @@
     },
     {
      "name": "domains/erraghay.json",
+     "status": "added"
+    }
+   ]
+  },
+  {
+   "id": "30001407974",
+   "time": "2026-12-12T05:58:19Z",
+   "repo": "aerragha/register",
+   "url": "https://github.com/aerragha/register/commit/c132d38e93bc588810ac3d56a83b576dab6a541b",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Merge pull request #64373 from RustyLegend0/patch-1",
+    "Merge pull request #64771 from perfectmasud/main",
+    "Merge pull request #64773 from abolfazlyousefi5/patch-6",
+    "Merge pull request #64777 from MAYANK7554/main",
+    "Merge pull request #64778 from anshuzy52/patch-1",
+    "Update adityasuryawanshi.json",
+    "Merge pull request #65018 from SuryawanshiAditya/main",
+    "Merge pull request #64782 from shrikrishna-lab/add-shrikrishnahandibag",
+    "Merge pull request #64788 from alimehdi04/main",
+    "Merge pull request #64787 from Sha-330/main",
+    "Merge pull request #64789 from XD4RK-W4RR10R/main",
+    "Merge pull request #64790 from nottra-dev/nottra-is-a-dev-vercel",
+    "Merge pull request #64792 from itz0cat/update-vercel",
+    "Merge pull request #64793 from majlesideveloper-dev/main",
+    "Merge pull request #64800 from vemuladheeraj/register-dheeraj",
+    "Merge pull request #64805 from nikolasdaniel491-max/main",
+    "Merge pull request #64806 from sseptian/main",
+    "Merge pull request #64807 from ericnascimentoyt/main",
+    "Merge pull request #64808 from yashpatadiya1724-cmyk/main",
+    "Merge branch 'main' into main"
+   ],
+   "files": [
+    {
+     "name": "domains/2t.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/3aiwork.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/3bdduo.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_acme-challenge.mail.ferencpalos.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_cf-custom-hostname.kwaksuyoung.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_dmarc.feras.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_dmarc.yths.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_github-pages-challenge-exceldsign-tech.damilare.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_github-pages-challenge-fajarnurprasetyo.fjr.json",
+     "status": "modified"
+    },
+    {
+     "name": "domains/_github-pages-challenge-grehamu.tobidatsuteam.json",
+     "status": "removed"
+    },
+    {
+     "name": "domains/_github-pages-challenge-ndt005.thompson.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_openai-site-verification.kwaksuyoung.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.2t.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.3bdduo.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.aadityaaaaa.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.adityast.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.alimehdinaqvi.json",
+     "status": "modified"
+    },
+    {
+     "name": "domains/_vercel.anadee.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.anuragpaul.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.askari.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.awaisdev.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.bharat.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.bulletart.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.ehsas.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.feres.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.firmanfirdaus.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.harshil.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.hemanthallam.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.ihssmaheel.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.imhexo.json",
+     "status": "modified"
+    },
+    {
+     "name": "domains/_vercel.itz0cat.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.jayrabari.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.jayyan.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.karlcabasagan.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.kmm.json",
+     "status": "modified"
+    },
+    {
+     "name": "domains/_vercel.kryvatechnologies.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.kumar-vaibhav-ugratara.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.majed.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.marcelt.json",
+     "status": "modified"
+    },
+    {
+     "name": "domains/_vercel.mayanksharma.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.mayanksingh.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.mazharul.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.mohamed-hany.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.mohitjoe.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.muhammadashar.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.namish.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.niazy.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.nottra.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.orvnex.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/_vercel.perfectwebdev.json",
      "status": "added"
     }
    ]
