@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:00:22Z",
+ "updated": "2026-12-13T18:16:16Z",
  "events": [
   {
    "id": "23284852285",
@@ -225,6 +225,25 @@
    "title": "upgrade to docsify v5 and add report button",
    "kind": "pr",
    "text": "opened PR #363"
+  },
+  {
+   "id": "30051033475",
+   "time": "2026-12-13T03:39:00Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/dddfa7eace5915eaa8f14c48fea4ce84608d801a",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Show a slim left rail instead of a top bar when the sidebar is hidden",
+    "Merge pull request #81 from notamitgamer/sidebar-closed-rail"
+   ],
+   "files": [
+    {
+     "name": "app/static/app.css",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "23261419248",
