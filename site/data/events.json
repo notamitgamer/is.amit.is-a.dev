@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:00:21Z",
+ "updated": "2026-12-13T08:30:19Z",
  "events": [
   {
    "id": "23267472800",
@@ -664,6 +664,31 @@
    "title": "Add JSON configuration for filehosting domain",
    "kind": "pr",
    "text": "closed PR #64848"
+  },
+  {
+   "id": "30004963972",
+   "time": "2026-12-12T06:48:04Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/ef0aed2f5efea80290b51f7ea0403359407ef7b2",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Update DNS records in devesh.json",
+    "Add Vercel domain configuration for techux",
+    "Merge branch 'main' into main",
+    "Merge pull request #64847 from techux/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.devesh.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/devesh.json",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "23193955653",
