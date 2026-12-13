@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-13T01:00:21Z",
+ "updated": "2026-12-13T03:45:22Z",
  "events": [
+  {
+   "id": "23261419248",
+   "time": "2026-12-13T03:38:59Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/pull/81",
+   "title": "Show a slim left rail instead of a top bar when the sidebar is hidden",
+   "kind": "pr",
+   "text": "merged PR #81"
+  },
+  {
+   "id": "23261410682",
+   "time": "2026-12-13T03:38:49Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/pull/81",
+   "title": "Show a slim left rail instead of a top bar when the sidebar is hidden",
+   "kind": "pr",
+   "text": "opened PR #81"
+  },
   {
    "id": "23194707034",
    "time": "2026-12-12T07:00:12Z",
