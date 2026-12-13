@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:00:24Z",
+ "updated": "2026-12-13T00:30:27Z",
  "events": [
   {
    "id": "23194707034",
@@ -27,6 +27,25 @@
    "title": "Add files via upload",
    "kind": "pr",
    "text": "labeled PR #64862"
+  },
+  {
+   "id": "29966292600",
+   "time": "2026-12-12T06:59:58Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/4e885ce4dfbe1fd6b35d632e2accdf7ddb59cb80",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Update Vercel verification token for angelojoe.is-a.dev",
+    "Merge pull request #64861 from angelojoe20/codex/refresh-angelojoe-verification-20261209"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.angelojoe.json",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "23194689887",
@@ -1152,6 +1171,26 @@
    "title": "Create sseptian.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #64806 (commented)"
+  },
+  {
+   "id": "29967258792",
+   "time": "2026-12-12T05:45:37Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/2f9402263a8a04a7c766991b834721fbee572f50",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Create danieldigitalstudio.json",
+    "Update danieldigitalstudio.json",
+    "Merge pull request #64805 from nikolasdaniel491-max/main"
+   ],
+   "files": [
+    {
+     "name": "domains/danieldigitalstudio.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23190959804",
