@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-13T05:45:16Z",
+ "updated": "2026-12-13T06:00:21Z",
  "events": [
+  {
+   "id": "23267472800",
+   "time": "2026-12-13T05:52:40Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/362",
+   "title": "Add tomai.uk to Design and UI",
+   "kind": "pr",
+   "text": "reviewed PR #362 (approved)"
+  },
+  {
+   "id": "23267454142",
+   "time": "2026-12-13T05:52:15Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/362#issuecomment-7667009540",
+   "title": "Add tomai.uk to Design and UI",
+   "kind": "comment",
+   "text": "commented on PR #362"
+  },
+  {
+   "id": "23267363377",
+   "time": "2026-12-13T05:50:12Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/361",
+   "title": "Add Fair Value Calculator to APIs, Data and ML",
+   "kind": "pr",
+   "text": "reviewed PR #361 (approved)"
+  },
+  {
+   "id": "23267311817",
+   "time": "2026-12-13T05:48:59Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/360#issuecomment-7666971638",
+   "title": "Add Bet On My Year to Design and UI",
+   "kind": "comment",
+   "text": "commented on PR #360"
+  },
+  {
+   "id": "23267201464",
+   "time": "2026-12-13T05:46:30Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/359",
+   "title": "Add the Orkas open-source desktop app",
+   "kind": "pr",
+   "text": "reviewed PR #359 (approved)"
+  },
   {
    "id": "23267135005",
    "time": "2026-12-13T05:44:58Z",
@@ -1717,6 +1762,15 @@
    "title": "Add linuslz.is-a.dev",
    "kind": "comment",
    "text": "commented on PR #64781"
+  },
+  {
+   "id": "23267312558",
+   "time": "2026-12-12T05:06:01Z",
+   "repo": "wdhdev/free-for-life",
+   "url": "https://github.com/wdhdev/free-for-life/pull/360",
+   "title": "Add Bet On My Year to Design and UI",
+   "kind": "pr",
+   "text": "closed PR #360"
   },
   {
    "id": "23267135409",
