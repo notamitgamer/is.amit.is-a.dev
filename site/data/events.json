@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:45:16Z",
+ "updated": "2026-12-14T18:45:20Z",
  "events": [
   {
    "id": "23403276504",
@@ -978,6 +978,36 @@
    "files": [
     {
      "name": "app/static/app.css",
+     "status": "modified"
+    }
+   ]
+  },
+  {
+   "id": "30158901460",
+   "time": "2026-12-13T19:14:12Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/1d06df8bf3f76577461bdd860e91ec339f828190",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to admin-file-manager",
+   "commits": [
+    "File page: Share menu, and file details when opened via a short link"
+   ],
+   "files": [
+    {
+     "name": "app/main.py",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/app.css",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/app.js",
+     "status": "modified"
+    },
+    {
+     "name": "app/templates/_page_file.html",
      "status": "modified"
     }
    ]
