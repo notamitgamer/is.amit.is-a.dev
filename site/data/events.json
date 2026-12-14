@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:15:16Z",
+ "updated": "2026-12-14T20:30:22Z",
  "events": [
   {
    "id": "23435864211",
@@ -81,6 +81,15 @@
    "title": "Add singularity.json with domain owner and records",
    "kind": "pr",
    "text": "closed PR #985"
+  },
+  {
+   "id": "23445404952",
+   "time": "2026-12-14T14:14:49Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/985",
+   "title": "Add singularity.json with domain owner and records",
+   "kind": "pr",
+   "text": "commented on code in PR #985"
   },
   {
    "id": "23401889028",
