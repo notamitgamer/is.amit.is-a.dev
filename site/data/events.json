@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:00:24Z",
+ "updated": "2026-12-14T10:00:26Z",
  "events": [
   {
    "id": "23369029645",
@@ -2691,6 +2691,33 @@
    "title": "Register ericnascimento.is-a.dev.",
    "kind": "pr",
    "text": "reviewed PR #64807 (commented)"
+  },
+  {
+   "id": "30123560850",
+   "time": "2026-12-12T05:46:43Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/c0a6e4d513847c6f70fc00bd9f6df1d7954e9c94",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add sseptian.json for domain configuration",
+    "Add domain verification TXT record for Vercel",
+    "Update _vercel.sseptian.json structure",
+    "Update TXT record for domain verification",
+    "Replace CNAME record with A record",
+    "Merge pull request #64806 from sseptian/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.sseptian.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/sseptian.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23191019422",
