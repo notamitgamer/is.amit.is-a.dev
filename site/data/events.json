@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:45:18Z",
+ "updated": "2026-12-14T22:00:22Z",
  "events": [
   {
    "id": "23435864211",
@@ -972,6 +972,87 @@
    "title": "",
    "kind": "other",
    "text": "deleted branch admin-file-manager"
+  },
+  {
+   "id": "30173376735",
+   "time": "2026-12-14T01:56:42Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/302f87ff18a059956ed9f587cc79d3072f5e4099",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "File page: add Copy short link button",
+    "File page: keep the name readable beside the actions",
+    "File page: put actions below the file name",
+    "Fix tab title on instantly built folder pages",
+    "Admin files: select several items to move or delete",
+    "File page: Share menu, and file details when opened via a short link",
+    "Share sheet: dim background and drag handle",
+    "Drive-like compact folder view",
+    "Custom sort dropdown",
+    "Custom sort dropdown for all browsers",
+    "Row menu, Type/Added columns, sortable headers, previous/next on file pages",
+    "Phones: show full file names in folder view",
+    "Row share sheet: match file page, block tap-through",
+    "Show the sort icon on the custom dropdown",
+    "Sort headers: visible arrows, first Name tap reverses; align Size on phones",
+    "Previous/next as cards at the end of the file page",
+    "Stack previous/next cards and truncate long names",
+    "Footer with line art and links; VitePress-style previous/next",
+    "Serve the footer art (it was 404: /static only allows listed files)",
+    "Merge pull request #82 from notamitgamer/admin-file-manager"
+   ],
+   "files": [
+    {
+     "name": ".github/workflows/ci.yml",
+     "status": "modified"
+    },
+    {
+     "name": "app/admin.py",
+     "status": "modified"
+    },
+    {
+     "name": "app/main.py",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/app.css",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/app.js",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/fasttree.js",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/icons/footer-line.svg",
+     "status": "added"
+    },
+    {
+     "name": "app/storage.py",
+     "status": "modified"
+    },
+    {
+     "name": "app/templates/_page_file.html",
+     "status": "modified"
+    },
+    {
+     "name": "app/templates/base.html",
+     "status": "modified"
+    },
+    {
+     "name": "tests/test_admin_files.py",
+     "status": "added"
+    },
+    {
+     "name": "tests/test_fast_tree.py",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "23336505281",
