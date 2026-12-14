@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-14T08:22:49Z",
+ "updated": "2026-12-14T08:30:23Z",
  "events": [
+  {
+   "id": "23366244606",
+   "time": "2026-12-14T08:29:02Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64997",
+   "title": "Create ficrammanifur.json",
+   "kind": "pr",
+   "text": "reviewed PR #64997 (approved)"
+  },
+  {
+   "id": "23366141309",
+   "time": "2026-12-14T08:27:56Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64997",
+   "title": "Create ficrammanifur.json",
+   "kind": "pr",
+   "text": "reviewed PR #64997 (commented)"
+  },
+  {
+   "id": "23366072208",
+   "time": "2026-12-14T08:27:11Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64995",
+   "title": "Add maheshsindam.json with domain owner details",
+   "kind": "pr",
+   "text": "reviewed PR #64995 (approved)"
+  },
+  {
+   "id": "23366009353",
+   "time": "2026-12-14T08:26:32Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64995",
+   "title": "Add maheshsindam.json with domain owner details",
+   "kind": "pr",
+   "text": "reviewed PR #64995 (commented)"
+  },
+  {
+   "id": "23365988624",
+   "time": "2026-12-14T08:26:19Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64994",
+   "title": "Add Vercel domain configuration for jesusforero",
+   "kind": "pr",
+   "text": "reviewed PR #64994 (approved)"
+  },
+  {
+   "id": "23365696620",
+   "time": "2026-12-14T08:23:16Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64994",
+   "title": "Add Vercel domain configuration for jesusforero",
+   "kind": "pr",
+   "text": "reviewed PR #64994 (commented)"
+  },
   {
    "id": "23365627924",
    "time": "2026-12-14T08:22:32Z",
@@ -4198,6 +4252,24 @@
    "title": "Register parvpatel.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #65011"
+  },
+  {
+   "id": "23366127351",
+   "time": "2026-12-09T16:12:36Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64996",
+   "title": "Register solomangas.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64996"
+  },
+  {
+   "id": "23366126861",
+   "time": "2026-12-09T16:12:36Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64996",
+   "title": "Register solomangas.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64996"
   },
   {
    "id": "22919988741",
