@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:30:22Z",
+ "updated": "2026-12-14T20:15:16Z",
  "events": [
   {
    "id": "23435864211",
@@ -1013,6 +1013,54 @@
    ]
   },
   {
+   "id": "30165801432",
+   "time": "2026-12-14T01:37:18Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/b6eda755c6acc05d8363a1fed1a1e4b6803b1b35",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to admin-file-manager",
+   "commits": [
+    "Row menu, Type/Added columns, sortable headers, previous/next on file pages"
+   ],
+   "files": [
+    {
+     "name": "app/main.py",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/app.css",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/app.js",
+     "status": "modified"
+    }
+   ]
+  },
+  {
+   "id": "30165640129",
+   "time": "2026-12-14T01:35:05Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/5fc37adf47b07b9b0b7c0f5e3a8be5ec38203d69",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to admin-file-manager",
+   "commits": [
+    "Custom sort dropdown for all browsers"
+   ],
+   "files": [
+    {
+     "name": "app/static/app.css",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/app.js",
+     "status": "modified"
+    }
+   ]
+  },
+  {
    "id": "30094291370",
    "time": "2026-12-14T01:32:58Z",
    "repo": "notamitgamer/cdnV2",
@@ -1164,6 +1212,46 @@
    "text": "pushed to admin-file-manager",
    "commits": [
     "Drop the public browse page changes"
+   ],
+   "files": [
+    {
+     "name": "app/static/app.css",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/app.js",
+     "status": "modified"
+    }
+   ]
+  },
+  {
+   "id": "30165225285",
+   "time": "2026-12-13T18:56:43Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/88e3b9328a20ddefbad6c7a481571bcae8cbf4ad",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to admin-file-manager",
+   "commits": [
+    "Narrow the desktop side pane"
+   ],
+   "files": [
+    {
+     "name": "app/static/app.css",
+     "status": "modified"
+    }
+   ]
+  },
+  {
+   "id": "30165137429",
+   "time": "2026-12-13T18:55:44Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/7e20d1c08e9f3ac879c10dbd9c2c767a179bf86a",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to admin-file-manager",
+   "commits": [
+    "Listing: image thumbnails in grid view and a Share button per file"
    ],
    "files": [
     {
