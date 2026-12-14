@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-14T13:45:23Z",
+ "updated": "2026-12-14T14:00:30Z",
  "events": [
+  {
+   "id": "23400147380",
+   "time": "2026-12-14T13:58:43Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/980",
+   "title": "Register eve-muse.is-a.bot",
+   "kind": "pr",
+   "text": "reviewed PR #980 (commented)"
+  },
+  {
+   "id": "23400148156",
+   "time": "2026-12-14T13:58:06Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/979",
+   "title": "Venta Bot",
+   "kind": "pr",
+   "text": "labeled PR #979"
+  },
+  {
+   "id": "23400144289",
+   "time": "2026-12-14T13:58:06Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/979",
+   "title": "Venta Bot",
+   "kind": "pr",
+   "text": "labeled PR #979"
+  },
+  {
+   "id": "23400093112",
+   "time": "2026-12-14T13:57:36Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/979",
+   "title": "Venta Bot",
+   "kind": "pr",
+   "text": "closed PR #979"
+  },
+  {
+   "id": "23399990851",
+   "time": "2026-12-14T13:57:16Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/977",
+   "title": "update _vercel.barry.json",
+   "kind": "pr",
+   "text": "reviewed PR #977 (approved)"
+  },
+  {
+   "id": "23399865910",
+   "time": "2026-12-14T13:56:00Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/975",
+   "title": "Register pnwmc.is-a.bot",
+   "kind": "pr",
+   "text": "labeled PR #975"
+  },
+  {
+   "id": "23399865623",
+   "time": "2026-12-14T13:56:00Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/975",
+   "title": "Register pnwmc.is-a.bot",
+   "kind": "pr",
+   "text": "labeled PR #975"
+  },
+  {
+   "id": "23399851068",
+   "time": "2026-12-14T13:56:00Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/975#issuecomment-7701293132",
+   "title": "Register pnwmc.is-a.bot",
+   "kind": "comment",
+   "text": "commented on PR #975"
+  },
+  {
+   "id": "23399562856",
+   "time": "2026-12-14T13:53:15Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/975",
+   "title": "Register pnwmc.is-a.bot",
+   "kind": "pr",
+   "text": "reviewed PR #975 (commented)"
+  },
+  {
+   "id": "23399848518",
+   "time": "2026-12-14T13:53:10Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/975",
+   "title": "Register pnwmc.is-a.bot",
+   "kind": "pr",
+   "text": "closed PR #975"
+  },
   {
    "id": "23398697816",
    "time": "2026-12-14T13:45:03Z",
@@ -14483,6 +14573,33 @@
    "title": "Animated tab icons (Lucide animated set)",
    "kind": "pr",
    "text": "merged PR #6"
+  },
+  {
+   "id": "23399958055",
+   "time": "2026-12-03T16:55:37Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/976",
+   "title": "Add mobiletraining.is-a.bot",
+   "kind": "pr",
+   "text": "closed PR #976"
+  },
+  {
+   "id": "23399951294",
+   "time": "2026-12-03T16:55:37Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/976",
+   "title": "Add mobiletraining.is-a.bot",
+   "kind": "pr",
+   "text": "labeled PR #976"
+  },
+  {
+   "id": "23399950713",
+   "time": "2026-12-03T16:55:37Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/976",
+   "title": "Add mobiletraining.is-a.bot",
+   "kind": "pr",
+   "text": "labeled PR #976"
   },
   {
    "id": "22154693671",
