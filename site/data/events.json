@@ -1,6 +1,150 @@
 {
- "updated": "2026-12-14T08:15:22Z",
+ "updated": "2026-12-14T08:22:49Z",
  "events": [
+  {
+   "id": "23365627924",
+   "time": "2026-12-14T08:22:32Z",
+   "repo": "notamitgamer/is.amit.is-a.dev",
+   "url": "https://github.com/notamitgamer/is.amit.is-a.dev/pull/1",
+   "title": "Footer: Amit + sleeping cat mark",
+   "kind": "pr",
+   "text": "merged PR #1"
+  },
+  {
+   "id": "23365612004",
+   "time": "2026-12-14T08:22:20Z",
+   "repo": "notamitgamer/is.amit.is-a.dev",
+   "url": "https://github.com/notamitgamer/is.amit.is-a.dev/pull/1",
+   "title": "Footer: Amit + sleeping cat mark",
+   "kind": "pr",
+   "text": "opened PR #1"
+  },
+  {
+   "id": "23365319988",
+   "time": "2026-12-14T08:19:22Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64993",
+   "title": "Pull request for \"archion.is-a.dev\" domain",
+   "kind": "pr",
+   "text": "reviewed PR #64993 (approved)"
+  },
+  {
+   "id": "23365257907",
+   "time": "2026-12-14T08:18:45Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64993",
+   "title": "Pull request for \"archion.is-a.dev\" domain",
+   "kind": "pr",
+   "text": "reviewed PR #64993 (commented)"
+  },
+  {
+   "id": "23365216331",
+   "time": "2026-12-14T08:18:18Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64992",
+   "title": "Add jacquesmasuruku.json for domain configuration",
+   "kind": "pr",
+   "text": "reviewed PR #64992 (commented)"
+  },
+  {
+   "id": "23365228701",
+   "time": "2026-12-14T08:18:16Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64992",
+   "title": "Add jacquesmasuruku.json for domain configuration",
+   "kind": "pr",
+   "text": "labeled PR #64992"
+  },
+  {
+   "id": "23365228619",
+   "time": "2026-12-14T08:18:16Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64992",
+   "title": "Add jacquesmasuruku.json for domain configuration",
+   "kind": "pr",
+   "text": "labeled PR #64992"
+  },
+  {
+   "id": "23365165086",
+   "time": "2026-12-14T08:17:47Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64991",
+   "title": "Update mindstudio.is-a.dev to GitHub Pages",
+   "kind": "pr",
+   "text": "reviewed PR #64991 (commented)"
+  },
+  {
+   "id": "23365129034",
+   "time": "2026-12-14T08:17:25Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64990",
+   "title": "Update DNS records and add Vercel domain configuration",
+   "kind": "pr",
+   "text": "reviewed PR #64990 (approved)"
+  },
+  {
+   "id": "23365080659",
+   "time": "2026-12-14T08:16:56Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64990",
+   "title": "Update DNS records and add Vercel domain configuration",
+   "kind": "pr",
+   "text": "reviewed PR #64990 (commented)"
+  },
+  {
+   "id": "23365032303",
+   "time": "2026-12-14T08:16:10Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64987",
+   "title": "Register sohaibprojects.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64987"
+  },
+  {
+   "id": "23365031923",
+   "time": "2026-12-14T08:16:10Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64987",
+   "title": "Register sohaibprojects.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #64987"
+  },
+  {
+   "id": "23365015555",
+   "time": "2026-12-14T08:16:10Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64987#issuecomment-7692049909",
+   "title": "Register sohaibprojects.is-a.dev",
+   "kind": "comment",
+   "text": "commented on PR #64987"
+  },
+  {
+   "id": "23364992715",
+   "time": "2026-12-14T08:16:00Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64987",
+   "title": "Register sohaibprojects.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64987 (commented)"
+  },
+  {
+   "id": "23365014276",
+   "time": "2026-12-14T08:15:58Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64987",
+   "title": "Register sohaibprojects.is-a.dev",
+   "kind": "pr",
+   "text": "closed PR #64987"
+  },
+  {
+   "id": "23364975954",
+   "time": "2026-12-14T08:15:48Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64986",
+   "title": "Register maruf.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #64986 (approved)"
+  },
   {
    "id": "23364900556",
    "time": "2026-12-14T08:15:01Z",
@@ -171,6 +315,33 @@
    "title": "Add file manager to /admin",
    "kind": "pr",
    "text": "opened PR #82"
+  },
+  {
+   "id": "23365179110",
+   "time": "2026-12-13T17:10:13Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64991",
+   "title": "Update mindstudio.is-a.dev to GitHub Pages",
+   "kind": "pr",
+   "text": "closed PR #64991"
+  },
+  {
+   "id": "23365178364",
+   "time": "2026-12-13T17:10:13Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64991",
+   "title": "Update mindstudio.is-a.dev to GitHub Pages",
+   "kind": "pr",
+   "text": "unlabeled PR #64991"
+  },
+  {
+   "id": "23365178152",
+   "time": "2026-12-13T17:10:13Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/64991",
+   "title": "Update mindstudio.is-a.dev to GitHub Pages",
+   "kind": "pr",
+   "text": "labeled PR #64991"
   },
   {
    "id": "23284852285",
