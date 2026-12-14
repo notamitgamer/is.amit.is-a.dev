@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:30:25Z",
+ "updated": "2026-12-14T11:15:20Z",
  "events": [
   {
    "id": "23369029645",
@@ -477,6 +477,68 @@
    "title": "Add file manager to /admin",
    "kind": "pr",
    "text": "labeled PR #82"
+  },
+  {
+   "id": "30128800449",
+   "time": "2026-12-13T18:59:18Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/ef0117f96117d7d34c5de48e1247955ca8273470",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to admin-file-manager",
+   "commits": [
+    "File page: put actions below the file name"
+   ],
+   "files": [
+    {
+     "name": "app/static/app.css",
+     "status": "modified"
+    }
+   ]
+  },
+  {
+   "id": "30128761942",
+   "time": "2026-12-13T18:58:54Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/169ead790e9ffd1f13db6fd9a0b1ec81736af545",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to admin-file-manager",
+   "commits": [
+    "File page: add Copy short link button"
+   ],
+   "files": [
+    {
+     "name": "app/static/app.js",
+     "status": "modified"
+    },
+    {
+     "name": "app/templates/_page_file.html",
+     "status": "modified"
+    }
+   ]
+  },
+  {
+   "id": "30128687643",
+   "time": "2026-12-13T18:58:04Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/f66046045b6afe5bebec301c949180225298a7a1",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to admin-file-manager",
+   "commits": [
+    "Drop the public browse page changes"
+   ],
+   "files": [
+    {
+     "name": "app/static/app.css",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/app.js",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "23310478155",
