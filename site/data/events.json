@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-14T11:15:20Z",
+ "updated": "2026-12-14T12:30:24Z",
  "events": [
+  {
+   "id": "23390751444",
+   "time": "2026-12-14T12:30:06Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/issues/1040",
+   "title": "`pull_request_target` workflows fail at startup, so no PR can be labelled or merged",
+   "kind": "issue",
+   "text": "assigned issue #1040"
+  },
+  {
+   "id": "23390730252",
+   "time": "2026-12-14T12:29:53Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/issues/1040#issuecomment-7698923681",
+   "title": "`pull_request_target` workflows fail at startup, so no PR can be labelled or merged",
+   "kind": "comment",
+   "text": "commented on issue #1040"
+  },
+  {
+   "id": "23390488402",
+   "time": "2026-12-14T12:27:33Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/issues/1040#issuecomment-7698862877",
+   "title": "`pull_request_target` workflows fail at startup, so no PR can be labelled or merged",
+   "kind": "comment",
+   "text": "commented on issue #1040"
+  },
   {
    "id": "23369029645",
    "time": "2026-12-14T08:57:48Z",
