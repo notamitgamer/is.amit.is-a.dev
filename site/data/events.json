@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-14T14:15:29Z",
+ "updated": "2026-12-14T14:30:25Z",
  "events": [
+  {
+   "id": "23403276504",
+   "time": "2026-12-14T14:27:57Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/985",
+   "title": "Add singularity.json with domain owner and records",
+   "kind": "pr",
+   "text": "reviewed PR #985 (commented)"
+  },
+  {
+   "id": "23402205713",
+   "time": "2026-12-14T14:18:03Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/986",
+   "title": "Create _verel.singularity.json",
+   "kind": "pr",
+   "text": "reviewed PR #986 (commented)"
+  },
+  {
+   "id": "23402079610",
+   "time": "2026-12-14T14:16:33Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/986",
+   "title": "Create _verel.singularity.json",
+   "kind": "pr",
+   "text": "labeled PR #986"
+  },
+  {
+   "id": "23402075328",
+   "time": "2026-12-14T14:16:33Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/986",
+   "title": "Create _verel.singularity.json",
+   "kind": "pr",
+   "text": "labeled PR #986"
+  },
+  {
+   "id": "23402045830",
+   "time": "2026-12-14T14:16:16Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/986",
+   "title": "Create _verel.singularity.json",
+   "kind": "pr",
+   "text": "closed PR #986"
+  },
   {
    "id": "23401895795",
    "time": "2026-12-14T14:15:14Z",
