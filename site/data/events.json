@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-14T13:00:30Z",
+ "updated": "2026-12-14T13:15:19Z",
  "events": [
+  {
+   "id": "23394708770",
+   "time": "2026-12-14T12:59:46Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/961#issuecomment-7699701978",
+   "title": "Register poet.is-a.bot",
+   "kind": "comment",
+   "text": "commented on PR #961"
+  },
   {
    "id": "23393837814",
    "time": "2026-12-14T12:59:46Z",
