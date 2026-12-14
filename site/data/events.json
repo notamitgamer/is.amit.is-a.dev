@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:30:25Z",
+ "updated": "2026-12-14T14:45:17Z",
  "events": [
   {
    "id": "23403276504",
@@ -18,6 +18,15 @@
    "title": "Create _verel.singularity.json",
    "kind": "pr",
    "text": "reviewed PR #986 (commented)"
+  },
+  {
+   "id": "23404598871",
+   "time": "2026-12-14T14:16:33Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/986#issuecomment-7701928002",
+   "title": "Create _verel.singularity.json",
+   "kind": "comment",
+   "text": "commented on PR #986"
   },
   {
    "id": "23402079610",
@@ -198,6 +207,15 @@
    "title": "Add domains/linkrotate.json for linkrotate.is-a.bot",
    "kind": "pr",
    "text": "unlabeled PR #981"
+  },
+  {
+   "id": "23404615259",
+   "time": "2026-12-14T14:02:50Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/981#issuecomment-7701492339",
+   "title": "Add domains/linkrotate.json for linkrotate.is-a.bot",
+   "kind": "comment",
+   "text": "commented on PR #981"
   },
   {
    "id": "23400566237",
