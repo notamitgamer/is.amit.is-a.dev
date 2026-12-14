@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:00:21Z",
+ "updated": "2026-12-14T01:30:21Z",
  "events": [
   {
    "id": "30057294330",
@@ -498,6 +498,28 @@
     },
     {
      "name": "data/Payments_and_Billing.md",
+     "status": "modified"
+    }
+   ]
+  },
+  {
+   "id": "30084713756",
+   "time": "2026-12-13T03:43:16Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/aee57c580aca529ceb9ea921e754144558720d3b",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Fold the sidebar into an icon-only rail with a slide animation"
+   ],
+   "files": [
+    {
+     "name": "app/static/app.css",
+     "status": "modified"
+    },
+    {
+     "name": "app/templates/_sidebar.html",
      "status": "modified"
     }
    ]
