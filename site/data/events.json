@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:15:17Z",
+ "updated": "2026-12-14T19:30:22Z",
  "events": [
   {
    "id": "23435864211",
@@ -986,6 +986,28 @@
     },
     {
      "name": "app/templates/base.html",
+     "status": "modified"
+    }
+   ]
+  },
+  {
+   "id": "30161890651",
+   "time": "2026-12-14T01:47:48Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/8baa53b534c13796be4288e2649c5e51d1d8f457",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to admin-file-manager",
+   "commits": [
+    "Previous/next as cards at the end of the file page"
+   ],
+   "files": [
+    {
+     "name": "app/static/app.css",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/app.js",
      "status": "modified"
     }
    ]
