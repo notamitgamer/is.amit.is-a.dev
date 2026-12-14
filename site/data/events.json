@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-14T13:15:19Z",
+ "updated": "2026-12-14T13:45:23Z",
  "events": [
+  {
+   "id": "23398697816",
+   "time": "2026-12-14T13:45:03Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/972",
+   "title": "Add sb.json",
+   "kind": "pr",
+   "text": "reviewed PR #972 (approved)"
+  },
+  {
+   "id": "23398564015",
+   "time": "2026-12-14T13:43:45Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/972",
+   "title": "Add sb.json",
+   "kind": "pr",
+   "text": "reviewed PR #972 (commented)"
+  },
+  {
+   "id": "23398484401",
+   "time": "2026-12-14T13:43:00Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/964",
+   "title": "Add relax.is-a.bot",
+   "kind": "pr",
+   "text": "reviewed PR #964 (commented)"
+  },
+  {
+   "id": "23398537349",
+   "time": "2026-12-14T13:42:56Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/964",
+   "title": "Add relax.is-a.bot",
+   "kind": "pr",
+   "text": "labeled PR #964"
+  },
+  {
+   "id": "23398533134",
+   "time": "2026-12-14T13:42:56Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/964",
+   "title": "Add relax.is-a.bot",
+   "kind": "pr",
+   "text": "closed PR #964"
+  },
+  {
+   "id": "23398521970",
+   "time": "2026-12-14T13:42:56Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/964",
+   "title": "Add relax.is-a.bot",
+   "kind": "pr",
+   "text": "labeled PR #964"
+  },
   {
    "id": "23394708770",
    "time": "2026-12-14T12:59:46Z",
