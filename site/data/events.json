@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:45:17Z",
+ "updated": "2026-12-14T16:45:16Z",
  "events": [
   {
    "id": "23403276504",
@@ -990,6 +990,33 @@
    "title": "Add file manager to /admin",
    "kind": "pr",
    "text": "labeled PR #82"
+  },
+  {
+   "id": "30151455987",
+   "time": "2026-12-13T19:02:29Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/7957c26a27e4881ca4e31dfdcbf384111525bfca",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to admin-file-manager",
+   "commits": [
+    "Fix tab title on instantly built folder pages",
+    "Admin files: select several items to move or delete"
+   ],
+   "files": [
+    {
+     "name": "app/admin.py",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/fasttree.js",
+     "status": "modified"
+    },
+    {
+     "name": "tests/test_fast_tree.py",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "30128800449",
