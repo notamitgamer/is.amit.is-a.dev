@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-15T09:00:24Z",
+ "updated": "2026-12-15T11:45:17Z",
  "events": [
+  {
+   "id": "23533015365",
+   "time": "2026-12-15T11:38:02Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1007",
+   "title": "Add dentassist.is-a.bot domain",
+   "kind": "pr",
+   "text": "reviewed PR #1007 (approved)"
+  },
+  {
+   "id": "23532935724",
+   "time": "2026-12-15T11:37:17Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1007",
+   "title": "Add dentassist.is-a.bot domain",
+   "kind": "pr",
+   "text": "reviewed PR #1007 (commented)"
+  },
   {
    "id": "23484416723",
    "time": "2026-12-15T02:57:17Z",
@@ -562,6 +580,25 @@
    "title": "Update username and change record type in JSON",
    "kind": "pr",
    "text": "closed PR #957"
+  },
+  {
+   "id": "30232265530",
+   "time": "2026-12-14T12:57:15Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/1efbe95d85c4ba05ac70cb074b62b22e82d3a0ea",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Create sskribbld.json",
+    "Merge pull request #65190 from sSkribbld/main"
+   ],
+   "files": [
+    {
+     "name": "domains/sskribbld.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23393250141",
