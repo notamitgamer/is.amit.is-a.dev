@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:45:17Z",
+ "updated": "2026-12-15T08:45:16Z",
  "events": [
   {
    "id": "23484416723",
@@ -965,6 +965,35 @@
    "title": "Register sohaibprojects.is-a.dev",
    "kind": "pr",
    "text": "closed PR #64987"
+  },
+  {
+   "id": "30220109684",
+   "time": "2026-12-14T08:15:53Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/fcf9be0066ebc5b456f85217d2f13813227bf23e",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add maruf.json for domain configuration",
+    "Add Vercel domain verification JSON configuration",
+    "Add email field to maruf.json",
+    "Add email to owner in _vercel.maruf.json",
+    "Fix JSON formatting in maruf.json",
+    "Merge branch 'main' into main",
+    "Merge branch 'main' into main",
+    "Merge pull request #64986 from Ultimate32165/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.maruf.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/maruf.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23364975954",
