@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:30:17Z",
+ "updated": "2026-12-15T04:45:17Z",
  "events": [
   {
    "id": "23484416723",
@@ -754,6 +754,30 @@
    "text": "reviewed PR #64998 (approved)"
   },
   {
+   "id": "30202571703",
+   "time": "2026-12-14T08:29:08Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/67da71228c54de59a973930245b8959b999641e6",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Create ficrammanifur.json",
+    "Create _github-pages-challenge-ficrammanifur.ficrammanifur.json",
+    "Merge pull request #64997 from ficrammanifur/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_github-pages-challenge-ficrammanifur.ficrammanifur.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/ficrammanifur.json",
+     "status": "added"
+    }
+   ]
+  },
+  {
    "id": "23366244606",
    "time": "2026-12-14T08:29:02Z",
    "repo": "is-a-dev/register",
@@ -1281,6 +1305,24 @@
     },
     {
      "name": "app/templates/base.html",
+     "status": "modified"
+    }
+   ]
+  },
+  {
+   "id": "30202836862",
+   "time": "2026-12-14T01:49:16Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/aead98a95e1e2b47d30e921110415898117e1319",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to admin-file-manager",
+   "commits": [
+    "Stack previous/next cards and truncate long names"
+   ],
+   "files": [
+    {
+     "name": "app/static/app.css",
      "status": "modified"
     }
    ]
