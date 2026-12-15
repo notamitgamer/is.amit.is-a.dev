@@ -3,17 +3,19 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+
 permissions:
   contents: write
   pages: write
   id-token: write
+
 concurrency:
   group: update
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/fetch.py
@@ -36,4 +38,14 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
-      - uses: actions/deploy-pages@v4
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
