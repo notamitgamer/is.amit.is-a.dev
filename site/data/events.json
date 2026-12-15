@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:45:20Z",
+ "updated": "2026-12-15T01:45:16Z",
  "events": [
   {
    "id": "23435864211",
@@ -117,6 +117,42 @@
    "title": "Add singularity.json with domain owner and records",
    "kind": "comment",
    "text": "commented on PR #985"
+  },
+  {
+   "id": "30189256262",
+   "time": "2026-12-14T14:13:34Z",
+   "repo": "Prasshhchawda/singularityy",
+   "url": "https://github.com/Prasshhchawda/singularityy/commit/1b2463f2da5724da9fd92a62ea2dd4322ded1def",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Change A record to an array format"
+   ],
+   "files": [
+    {
+     "name": "domains/singularity.json",
+     "status": "modified"
+    }
+   ]
+  },
+  {
+   "id": "30189074856",
+   "time": "2026-12-14T14:12:31Z",
+   "repo": "Prasshhchawda/singularityy",
+   "url": "https://github.com/Prasshhchawda/singularityy/commit/13aec1cfbb6c00abcd72722364102637ad2d4d70",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Change A record format in singularity.json"
+   ],
+   "files": [
+    {
+     "name": "domains/singularity.json",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "23401557236",
