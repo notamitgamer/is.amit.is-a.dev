@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:48:51Z",
+ "updated": "2026-12-15T14:15:15Z",
  "events": [
   {
    "id": "23546941718",
@@ -1101,6 +1101,25 @@
    "title": "Add maheshsindam.json with domain owner details",
    "kind": "pr",
    "text": "reviewed PR #64995 (commented)"
+  },
+  {
+   "id": "30242744417",
+   "time": "2026-12-14T08:26:26Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/3b37b7630ae854a3e7f8bbc6f002c98afa282238",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add Vercel domain configuration for jesusforero",
+    "Merge pull request #64994 from foreg24/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.jesusforero.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23365988624",
