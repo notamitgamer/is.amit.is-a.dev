@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:30:27Z",
+ "updated": "2026-12-15T00:45:20Z",
  "events": [
   {
    "id": "23435864211",
@@ -288,6 +288,28 @@
    "title": "Add domains/linkrotate.json for linkrotate.is-a.bot",
    "kind": "pr",
    "text": "closed PR #981"
+  },
+  {
+   "id": "30184486312",
+   "time": "2026-12-14T14:00:33Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/commit/5ed66d6583a0583735ef8af2202740506eb984d5",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Register eve-muse.is-a.bot",
+    "Delete domains/eve-muse.json/eve-muse.json",
+    "Register eve-muse.is-a.bot",
+    "Clean up whitespace in eve-muse.json",
+    "Merge pull request #980 from phonullphonull-cell/main"
+   ],
+   "files": [
+    {
+     "name": "domains/eve-muse.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23400147380",
@@ -1121,6 +1143,28 @@
    "text": "pushed to admin-file-manager",
    "commits": [
     "Show the sort icon on the custom dropdown"
+   ],
+   "files": [
+    {
+     "name": "app/static/app.css",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/app.js",
+     "status": "modified"
+    }
+   ]
+  },
+  {
+   "id": "30184871578",
+   "time": "2026-12-14T01:41:48Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/6b34cd0816002a73afba01214bd8085f15dc6ffc",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to admin-file-manager",
+   "commits": [
+    "Row share sheet: match file page, block tap-through"
    ],
    "files": [
     {
