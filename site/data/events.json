@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-15T11:45:17Z",
+ "updated": "2026-12-15T13:00:33Z",
  "events": [
+  {
+   "id": "23541098080",
+   "time": "2026-12-15T12:54:24Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1052",
+   "title": "Update Vercel configuration with email and TXT record",
+   "kind": "pr",
+   "text": "reviewed PR #1052 (approved)"
+  },
+  {
+   "id": "23541064375",
+   "time": "2026-12-15T12:53:56Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1051",
+   "title": "Register fason",
+   "kind": "pr",
+   "text": "labeled PR #1051"
+  },
+  {
+   "id": "23541063845",
+   "time": "2026-12-15T12:53:56Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1051",
+   "title": "Register fason",
+   "kind": "pr",
+   "text": "labeled PR #1051"
+  },
+  {
+   "id": "23541046196",
+   "time": "2026-12-15T12:53:56Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1051#issuecomment-7735597232",
+   "title": "Register fason",
+   "kind": "comment",
+   "text": "commented on PR #1051"
+  },
+  {
+   "id": "23541004697",
+   "time": "2026-12-15T12:53:38Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1051",
+   "title": "Register fason",
+   "kind": "pr",
+   "text": "reviewed PR #1051 (commented)"
+  },
+  {
+   "id": "23541051731",
+   "time": "2026-12-15T12:53:36Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1051",
+   "title": "Register fason",
+   "kind": "pr",
+   "text": "closed PR #1051"
+  },
+  {
+   "id": "23540385080",
+   "time": "2026-12-15T12:47:54Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1049",
+   "title": "Register sushi.is-a.bot",
+   "kind": "pr",
+   "text": "reviewed PR #1049 (approved)"
+  },
+  {
+   "id": "23540365236",
+   "time": "2026-12-15T12:47:43Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1049",
+   "title": "Register sushi.is-a.bot",
+   "kind": "pr",
+   "text": "reviewed PR #1049 (commented)"
+  },
   {
    "id": "23533015365",
    "time": "2026-12-15T11:38:02Z",
