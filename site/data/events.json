@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:15:14Z",
+ "updated": "2026-12-15T21:00:21Z",
  "events": [
   {
    "id": "23546941718",
@@ -1077,6 +1077,26 @@
    "title": "feat(domain): add openvine.is-a.dev",
    "kind": "pr",
    "text": "closed PR #64999"
+  },
+  {
+   "id": "30270143148",
+   "time": "2026-12-14T08:31:20Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/c8dbf0ee3d9b49bc7afb77531d799ed491a906fd",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Create weichang.json",
+    "Update weichang.json",
+    "Merge pull request #64998 from WeiChang009/main"
+   ],
+   "files": [
+    {
+     "name": "domains/weichang.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23366442722",
