@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:00:22Z",
+ "updated": "2026-12-15T00:30:27Z",
  "events": [
   {
    "id": "23435864211",
@@ -1311,6 +1311,24 @@
    "text": "pushed to admin-file-manager",
    "commits": [
     "File page: put actions below the file name"
+   ],
+   "files": [
+    {
+     "name": "app/static/app.css",
+     "status": "modified"
+    }
+   ]
+  },
+  {
+   "id": "30183692040",
+   "time": "2026-12-13T18:59:05Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/a3bb426d7d42c9a60a1ee878663c089f52e85c58",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to admin-file-manager",
+   "commits": [
+    "File page: keep the name readable beside the actions"
    ],
    "files": [
     {
