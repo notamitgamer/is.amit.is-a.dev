@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:00:21Z",
+ "updated": "2026-12-15T20:15:14Z",
  "events": [
   {
    "id": "23546941718",
@@ -1441,6 +1441,31 @@
    "title": "Register repizy.is-a.dev",
    "kind": "pr",
    "text": "closed PR #64980"
+  },
+  {
+   "id": "30267706590",
+   "time": "2026-12-14T08:12:32Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/43027863169f615e240cbe7854ed824f40c688bc",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add ferkii.json for domain configuration",
+    "Add Vercel domain configuration file",
+    "Merge branch 'main' into main",
+    "Merge pull request #64960 from Ferkiiland/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.ferkii.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/ferkii.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23364651800",
