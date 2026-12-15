@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:15:15Z",
+ "updated": "2026-12-15T14:30:22Z",
  "events": [
   {
    "id": "23546941718",
@@ -396,6 +396,32 @@
    "title": "Update pymite6941.is-a.bot and clyde-ai.is-a.bot: change owner email",
    "kind": "pr",
    "text": "reviewed PR #984 (approved)"
+  },
+  {
+   "id": "30244104804",
+   "time": "2026-12-14T14:11:17Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/commit/4c1d51f80dff58b0a5cf011377cc3063ce7a4a37",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Remove owner email from pymite6941",
+    "Remove owner email from clyde-ai",
+    "Use pymite6941@gmail.com as owner email",
+    "Use pymite6941@gmail.com as owner email",
+    "Merge pull request #984 from PyMite6941/remove-owner-email"
+   ],
+   "files": [
+    {
+     "name": "domains/clyde-ai.json",
+     "status": "modified"
+    },
+    {
+     "name": "domains/pymite6941.json",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "23401325051",
