@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:15:18Z",
+ "updated": "2026-12-15T03:30:20Z",
  "events": [
   {
    "id": "23484416723",
@@ -940,6 +940,26 @@
    "title": "Register dharma is a dev",
    "kind": "pr",
    "text": "reviewed PR #64984 (approved)"
+  },
+  {
+   "id": "30197118082",
+   "time": "2026-12-14T08:14:50Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/d0d77cd38a258f2b6ae4da13dda494151bfad793",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Register dharma.is-a.dev for engineering portfolio",
+    "Add approved registration contact email",
+    "Merge pull request #64984 from dharmahulk/register-dharma-is-a-dev"
+   ],
+   "files": [
+    {
+     "name": "domains/dharma.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23364711958",
