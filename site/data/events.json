@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-15T13:00:33Z",
+ "updated": "2026-12-15T13:15:20Z",
  "events": [
+  {
+   "id": "23543123877",
+   "time": "2026-12-15T13:12:46Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1058",
+   "title": "Update yuki.is-a.bot CNAME to the project's own Vercel target",
+   "kind": "pr",
+   "text": "reviewed PR #1058 (approved)"
+  },
+  {
+   "id": "23542722910",
+   "time": "2026-12-15T13:09:05Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1057",
+   "title": "GitHub Pages verification for edith.is-a.bot",
+   "kind": "pr",
+   "text": "reviewed PR #1057 (approved)"
+  },
+  {
+   "id": "23542684271",
+   "time": "2026-12-15T13:08:41Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1056",
+   "title": "Add chensishen.json",
+   "kind": "pr",
+   "text": "reviewed PR #1056 (approved)"
+  },
+  {
+   "id": "23542549091",
+   "time": "2026-12-15T13:07:29Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1056",
+   "title": "Add chensishen.json",
+   "kind": "pr",
+   "text": "reviewed PR #1056 (commented)"
+  },
+  {
+   "id": "23542492809",
+   "time": "2026-12-15T13:06:57Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1055",
+   "title": "Register dx.is-a.bot",
+   "kind": "pr",
+   "text": "reviewed PR #1055 (commented)"
+  },
+  {
+   "id": "23542459098",
+   "time": "2026-12-15T13:06:41Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1054",
+   "title": "Add azu.json for domain configuration",
+   "kind": "pr",
+   "text": "reviewed PR #1054 (approved)"
+  },
+  {
+   "id": "23542377053",
+   "time": "2026-12-15T13:06:00Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1054",
+   "title": "Add azu.json for domain configuration",
+   "kind": "pr",
+   "text": "reviewed PR #1054 (commented)"
+  },
+  {
+   "id": "23542266348",
+   "time": "2026-12-15T13:05:00Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1053",
+   "title": "Add GitHub Pages verification TXT for codepulse.is-a.bot",
+   "kind": "pr",
+   "text": "reviewed PR #1053 (approved)"
+  },
+  {
+   "id": "23542150475",
+   "time": "2026-12-15T13:03:54Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1045#issuecomment-7735871437",
+   "title": "Add email & update to use yapmb org for repo for mod.is-a.bot",
+   "kind": "comment",
+   "text": "commented on PR #1045"
+  },
+  {
+   "id": "23542137997",
+   "time": "2026-12-15T13:03:50Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1045",
+   "title": "Add email & update to use yapmb org for repo for mod.is-a.bot",
+   "kind": "pr",
+   "text": "reviewed PR #1045 (commented)"
+  },
   {
    "id": "23541098080",
    "time": "2026-12-15T12:54:24Z",
@@ -99,6 +189,15 @@
    "title": "Animate the footer signature and sleeping cat",
    "kind": "pr",
    "text": "merged PR #84"
+  },
+  {
+   "id": "23542559324",
+   "time": "2026-12-15T01:49:15Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1045",
+   "title": "Add email & update to use yapmb org for repo for mod.is-a.bot",
+   "kind": "pr",
+   "text": "closed PR #1045"
   },
   {
    "id": "23435864211",
@@ -809,6 +908,31 @@
    "text": "reviewed PR #65003 (commented)"
   },
   {
+   "id": "30239328454",
+   "time": "2026-12-14T08:35:58Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/b77ec046ebaa5e428a20fb05da094b8ce7d08eda",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add ramx.json with owner and records information",
+    "Add Vercel domain verification configuration",
+    "Merge branch 'main' into main",
+    "Merge pull request #65002 from sriram162007/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.ramx.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/ramx.json",
+     "status": "added"
+    }
+   ]
+  },
+  {
    "id": "23366886103",
    "time": "2026-12-14T08:35:51Z",
    "repo": "is-a-dev/register",
@@ -1224,6 +1348,24 @@
    "title": "Add audio.pantane.json configuration file",
    "kind": "comment",
    "text": "commented on PR #64265"
+  },
+  {
+   "id": "30239175103",
+   "time": "2026-12-14T07:56:01Z",
+   "repo": "notamitgamer/bsc",
+   "url": "https://github.com/notamitgamer/bsc/commit/710ed817169319e3623a8dd066abcb4cae4f8e73",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Update footer-line.svg with new SVG design"
+   ],
+   "files": [
+    {
+     "name": "docs/public/footer-line.svg",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "30195481169",
