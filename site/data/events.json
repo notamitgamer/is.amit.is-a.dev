@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-15T13:15:20Z",
+ "updated": "2026-12-15T13:30:27Z",
  "events": [
+  {
+   "id": "23543499406",
+   "time": "2026-12-15T13:16:08Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1050",
+   "title": "Update yoio: add Google site verification TXT",
+   "kind": "pr",
+   "text": "reviewed PR #1050 (approved)"
+  },
   {
    "id": "23543123877",
    "time": "2026-12-15T13:12:46Z",
@@ -15328,6 +15337,15 @@
    "title": "",
    "kind": "other",
    "text": "created branch chore/clean-cron"
+  },
+  {
+   "id": "23545000791",
+   "time": "2026-12-05T08:46:16Z",
+   "repo": "notamitgamer/notamitgamer",
+   "url": "https://github.com/notamitgamer/notamitgamer/pull/13",
+   "title": "",
+   "kind": "pr",
+   "text": "closed PR #13"
   },
   {
    "id": "22555312024",
