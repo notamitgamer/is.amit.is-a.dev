@@ -1,6 +1,139 @@
 {
- "updated": "2026-12-16T22:00:24Z",
+ "updated": "2026-12-16T23:00:20Z",
  "events": [
+  {
+   "id": "30376418553",
+   "time": "2026-12-16T16:43:40Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/eea8227cc3e1bcc2b07585730f0680830f5aee1e",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Sharper dark theme, IBM Plex, grid thumbnails, tidier upload page",
+    "Square off remaining rounded corners",
+    "Sharp icons",
+    "Admin dashboard and sign-in restyle, in-page dialogs, phone file rows",
+    "Logo and app icons: white and lavender",
+    "Cool-tinted neutrals",
+    "Back to neutral black",
+    "Stats dashboard layout, admin username, no emoji in admin",
+    "Server thumbnails, image viewer, stats tabs, chart fix, admin cards on phones",
+    "One-line file names, cut in the middle on phones",
+    "Skeleton placeholder while thumbnails load",
+    "Merge pull request #85 from notamitgamer/theme-and-thumbnails"
+   ],
+   "files": [
+    {
+     "name": ".env.example",
+     "status": "modified"
+    },
+    {
+     "name": "README.md",
+     "status": "modified"
+    },
+    {
+     "name": "app/admin.py",
+     "status": "modified"
+    },
+    {
+     "name": "app/main.py",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/app.css",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/app.js",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/favicon.ico",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/icons/apple-touch-icon.png",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/icons/favicon-16x16.png",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/icons/favicon-32x32.png",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/icons/icon-192.png",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/icons/icon-512.png",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/icons/icon-maskable-192.png",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/icons/icon-maskable-512.png",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/icons/logo.svg",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/icons/og-logo.png",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/listing.js",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/manifest.json",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/pane.js",
+     "status": "modified"
+    },
+    {
+     "name": "app/templates/_icons.html",
+     "status": "modified"
+    },
+    {
+     "name": "app/templates/_listing.html",
+     "status": "modified"
+    },
+    {
+     "name": "app/templates/_page_upload.html",
+     "status": "modified"
+    },
+    {
+     "name": "app/templates/base.html",
+     "status": "modified"
+    },
+    {
+     "name": "app/templates/stats.html",
+     "status": "modified"
+    },
+    {
+     "name": "app/thumbs.py",
+     "status": "added"
+    },
+    {
+     "name": "render.yaml",
+     "status": "modified"
+    },
+    {
+     "name": "requirements.txt",
+     "status": "modified"
+    }
+   ]
+  },
   {
    "id": "23711219638",
    "time": "2026-12-16T16:43:38Z",
