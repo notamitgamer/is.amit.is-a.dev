@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:15:19Z",
+ "updated": "2026-12-16T23:45:18Z",
  "events": [
   {
    "id": "30376418553",
@@ -205,6 +205,32 @@
     },
     {
      "name": "app/templates/base.html",
+     "status": "modified"
+    }
+   ]
+  },
+  {
+   "id": "30379333685",
+   "time": "2026-12-16T11:49:59Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/be93cfe824127ed127b2b7eba482b911b474bc60",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to theme-and-thumbnails",
+   "commits": [
+    "Admin dashboard and sign-in restyle, in-page dialogs, phone file rows"
+   ],
+   "files": [
+    {
+     "name": "app/admin.py",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/app.css",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/app.js",
      "status": "modified"
     }
    ]
