@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:45:15Z",
+ "updated": "2026-12-16T04:45:19Z",
  "events": [
   {
    "id": "23546941718",
@@ -198,6 +198,30 @@
    "title": "Register sushi.is-a.bot",
    "kind": "pr",
    "text": "reviewed PR #1049 (commented)"
+  },
+  {
+   "id": "30304289147",
+   "time": "2026-12-15T11:38:38Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/commit/dae15e591ed25d133af2d0faf198a1279c7cd06e",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add dentassist.is-a.bot domain",
+    "Merge branch 'main' into main",
+    "Merge pull request #1007 from mdarfatwork/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.dentassist.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/dentassist.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23533015365",
