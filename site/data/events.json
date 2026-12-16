@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:30:20Z",
+ "updated": "2026-12-16T00:45:15Z",
  "events": [
   {
    "id": "23546941718",
@@ -690,6 +690,28 @@
    "title": "Venta Bot",
    "kind": "pr",
    "text": "closed PR #979"
+  },
+  {
+   "id": "30286885279",
+   "time": "2026-12-14T13:57:21Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/commit/d83d015588e4c906bd25c57dee4eed7f25be57d7",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Update _vercel.barry.json",
+    "Merge pull request #2 from barrybosssss/barrybosssss-patch-1",
+    "Update _vercel.barry.json",
+    "Merge branch 'main' into barrybosssss-patch-3",
+    "Merge pull request #977 from barrybosssss/barrybosssss-patch-3"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.barry.json",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "23399990851",
