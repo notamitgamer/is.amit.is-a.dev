@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:45:24Z",
+ "updated": "2026-12-16T21:15:14Z",
  "events": [
   {
    "id": "23711219638",
@@ -192,6 +192,25 @@
    "title": "Add azu.json for domain configuration",
    "kind": "pr",
    "text": "reviewed PR #1054 (commented)"
+  },
+  {
+   "id": "30369047204",
+   "time": "2026-12-15T13:05:12Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/commit/5503a68098651eea4862a394062aac9e253ee7ae",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "feat(domains): add GitHub Pages verification for codepulse.is-a.bot",
+    "Merge pull request #1053 from ymorningstar/verify-codepulse-github-pages"
+   ],
+   "files": [
+    {
+     "name": "domains/_github-pages-challenge-codepulse-oss.codepulse.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23542266348",
