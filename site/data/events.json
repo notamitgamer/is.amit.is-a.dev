@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:15:14Z",
+ "updated": "2026-12-16T21:30:19Z",
  "events": [
   {
    "id": "23711219638",
@@ -131,6 +131,25 @@
    "text": "reviewed PR #1050 (approved)"
   },
   {
+   "id": "30369565269",
+   "time": "2026-12-15T13:12:56Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/commit/a0c9346e113a9e126868108b566b9b2027426cbc",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Point yuki.is-a.bot at the project's own Vercel CNAME",
+    "Merge pull request #1058 from seniorpapaxd/fix-yuki-cname"
+   ],
+   "files": [
+    {
+     "name": "domains/yuki.json",
+     "status": "modified"
+    }
+   ]
+  },
+  {
    "id": "23543123877",
    "time": "2026-12-15T13:12:46Z",
    "repo": "free-domains/is-a.bot",
@@ -147,6 +166,25 @@
    "title": "GitHub Pages verification for edith.is-a.bot",
    "kind": "pr",
    "text": "reviewed PR #1057 (approved)"
+  },
+  {
+   "id": "30369590041",
+   "time": "2026-12-15T13:08:47Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/commit/3c15bb1e4bd85e403247476e0f788ab573ff50c2",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add chensishen.json",
+    "Merge pull request #1056 from chensishen/add-chensishen"
+   ],
+   "files": [
+    {
+     "name": "domains/chensishen.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23542684271",
