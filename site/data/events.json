@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:00:21Z",
+ "updated": "2026-12-16T00:30:20Z",
  "events": [
   {
    "id": "23546941718",
@@ -744,6 +744,37 @@
    "title": "Register pnwmc.is-a.bot",
    "kind": "pr",
    "text": "closed PR #975"
+  },
+  {
+   "id": "30285157815",
+   "time": "2026-12-14T13:45:04Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/commit/041016b6b8a34c920306fa3274aad95285bfe2aa",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add sb.json for domain configuration",
+    "Merge branch 'free-domains:main' into main",
+    "Merge branch 'main' into main",
+    "Update sac-bot.json",
+    "Create lcw7xdke4tks.sac-bot.json",
+    "Merge pull request #972 from ccreatesaserver-afk/main"
+   ],
+   "files": [
+    {
+     "name": "domains/lcw7xdke4tks.sac-bot.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/sac-bot.json",
+     "status": "modified"
+    },
+    {
+     "name": "domains/sb.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23398697816",
