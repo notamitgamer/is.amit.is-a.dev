@@ -1,6 +1,222 @@
 {
- "updated": "2026-12-18T05:30:26Z",
+ "updated": "2026-12-18T05:45:44Z",
  "events": [
+  {
+   "id": "23930832213",
+   "time": "2026-12-18T05:45:27Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65534",
+   "title": "Add ashu.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65534 (approved)"
+  },
+  {
+   "id": "23930791650",
+   "time": "2026-12-18T05:44:54Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65534",
+   "title": "Add ashu.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65534 (commented)"
+  },
+  {
+   "id": "23930635252",
+   "time": "2026-12-18T05:42:45Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65533",
+   "title": "Register sayit.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65533 (commented)"
+  },
+  {
+   "id": "23930780137",
+   "time": "2026-12-18T05:42:43Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65533",
+   "title": "Register sayit.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65533"
+  },
+  {
+   "id": "23930779854",
+   "time": "2026-12-18T05:42:43Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65533",
+   "title": "Register sayit.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65533"
+  },
+  {
+   "id": "23930605501",
+   "time": "2026-12-18T05:42:24Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65531",
+   "title": "Update youssif.is-a.dev (Vercel A record + _vercel verify + Zoho Mail)",
+   "kind": "pr",
+   "text": "reviewed PR #65531 (approved)"
+  },
+  {
+   "id": "23930472588",
+   "time": "2026-12-18T05:40:25Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65530",
+   "title": "Register anuhas.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65530 (approved)"
+  },
+  {
+   "id": "23930420580",
+   "time": "2026-12-18T05:39:40Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65530",
+   "title": "Register anuhas.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65530 (commented)"
+  },
+  {
+   "id": "23930386551",
+   "time": "2026-12-18T05:39:10Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65529",
+   "title": "Subdomain Register",
+   "kind": "pr",
+   "text": "reviewed PR #65529 (approved)"
+  },
+  {
+   "id": "23930348769",
+   "time": "2026-12-18T05:38:38Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65529",
+   "title": "Subdomain Register",
+   "kind": "pr",
+   "text": "reviewed PR #65529 (commented)"
+  },
+  {
+   "id": "23930315197",
+   "time": "2026-12-18T05:38:09Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65528",
+   "title": "Register wasimakhtar.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65528 (approved)"
+  },
+  {
+   "id": "23930219640",
+   "time": "2026-12-18T05:36:48Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65528",
+   "title": "Register wasimakhtar.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65528 (commented)"
+  },
+  {
+   "id": "23930201013",
+   "time": "2026-12-18T05:36:34Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65526",
+   "title": "wizjaydev.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65526 (approved)"
+  },
+  {
+   "id": "23930127663",
+   "time": "2026-12-18T05:35:31Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65526",
+   "title": "wizjaydev.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65526 (commented)"
+  },
+  {
+   "id": "23930106972",
+   "time": "2026-12-18T05:35:15Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65523",
+   "title": "Add Zoho mail records for danieldigitalstudio",
+   "kind": "pr",
+   "text": "reviewed PR #65523 (approved)"
+  },
+  {
+   "id": "23930021198",
+   "time": "2026-12-18T05:34:06Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65523",
+   "title": "Add Zoho mail records for danieldigitalstudio",
+   "kind": "pr",
+   "text": "reviewed PR #65523 (commented)"
+  },
+  {
+   "id": "23930003207",
+   "time": "2026-12-18T05:33:50Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65522#issuecomment-7831365956",
+   "title": "Register njasmineworld.is-a.dev",
+   "kind": "comment",
+   "text": "commented on PR #65522"
+  },
+  {
+   "id": "23929928411",
+   "time": "2026-12-18T05:32:46Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65522",
+   "title": "Register njasmineworld.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65522 (commented)"
+  },
+  {
+   "id": "23930004428",
+   "time": "2026-12-18T05:32:45Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65522",
+   "title": "Register njasmineworld.is-a.dev",
+   "kind": "pr",
+   "text": "closed PR #65522"
+  },
+  {
+   "id": "23930001415",
+   "time": "2026-12-18T05:32:45Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65522",
+   "title": "Register njasmineworld.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65522"
+  },
+  {
+   "id": "23930001152",
+   "time": "2026-12-18T05:32:45Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65522",
+   "title": "Register njasmineworld.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65522"
+  },
+  {
+   "id": "23929902971",
+   "time": "2026-12-18T05:32:14Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65521",
+   "title": "Add verify-2l7vu1i75egkn102czoiqsaw.darknet TXT record",
+   "kind": "pr",
+   "text": "labeled PR #65521"
+  },
+  {
+   "id": "23929902686",
+   "time": "2026-12-18T05:32:14Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65521",
+   "title": "Add verify-2l7vu1i75egkn102czoiqsaw.darknet TXT record",
+   "kind": "pr",
+   "text": "labeled PR #65521"
+  },
+  {
+   "id": "23929892288",
+   "time": "2026-12-18T05:32:14Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65521#issuecomment-7831339113",
+   "title": "Add verify-2l7vu1i75egkn102czoiqsaw.darknet TXT record",
+   "kind": "comment",
+   "text": "commented on PR #65521"
+  },
   {
    "id": "23929697589",
    "time": "2026-12-18T05:29:27Z",
@@ -9,6 +225,15 @@
    "title": "Add verify-2l7vu1i75egkn102czoiqsaw.darknet TXT record",
    "kind": "pr",
    "text": "reviewed PR #65521 (commented)"
+  },
+  {
+   "id": "23929892581",
+   "time": "2026-12-18T05:29:26Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65521",
+   "title": "Add verify-2l7vu1i75egkn102czoiqsaw.darknet TXT record",
+   "kind": "pr",
+   "text": "closed PR #65521"
   },
   {
    "id": "23929666590",
