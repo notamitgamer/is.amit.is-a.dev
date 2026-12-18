@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:15:23Z",
+ "updated": "2026-12-18T22:15:18Z",
  "events": [
   {
    "id": "23986253002",
@@ -1184,6 +1184,73 @@
    "title": "Register ai-notes.is-a.dev",
    "kind": "pr",
    "text": "closed PR #65499"
+  },
+  {
+   "id": "30573193560",
+   "time": "2026-12-18T05:23:08Z",
+   "repo": "notamitgamer/bsc",
+   "url": "https://github.com/notamitgamer/bsc/commit/45d174377ddaac7620348edd8ec6c8fdb2a40854",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "fix: PWA colors and desktop header links",
+    "fix: centre overflow button; replace tick and arrow glyphs with SVG icons",
+    "ui(1/5): square, hairline search popup and Ask AI panel",
+    "ui(2/5): code blocks get a header strip, always-visible copy, aligned gutter, tighter mobile text",
+    "ui(3/5): full-row sidebar highlight, centred arrows, remember opened groups",
+    "fix: stray bar on mobile hamburger/close button",
+    "ui(4/5): accessibility - focus outlines, reduced motion, contrast, alt text, footer landmark",
+    "ui(5/5): light/mobile clean-up - square tag chips and link-warning sheet, padded menu drawer rows",
+    "ui: remove the orange bar from the active sidebar row (tinted highlight stays)",
+    "Merge pull request #171 from notamitgamer/ui/pwa-colors-header-links"
+   ],
+   "files": [
+    {
+     "name": ".vscode/README.md",
+     "status": "modified"
+    },
+    {
+     "name": "docs/.vitepress/config.mts",
+     "status": "modified"
+    },
+    {
+     "name": "docs/.vitepress/theme/a11y.ts",
+     "status": "added"
+    },
+    {
+     "name": "docs/.vitepress/theme/components/DocFooterExtra.vue",
+     "status": "modified"
+    },
+    {
+     "name": "docs/.vitepress/theme/components/RoadmapCards.vue",
+     "status": "modified"
+    },
+    {
+     "name": "docs/.vitepress/theme/components/SidebarTags.vue",
+     "status": "modified"
+    },
+    {
+     "name": "docs/.vitepress/theme/index.ts",
+     "status": "modified"
+    },
+    {
+     "name": "docs/.vitepress/theme/sharp.css",
+     "status": "modified"
+    },
+    {
+     "name": "docs/.vitepress/theme/sidebar-memory.ts",
+     "status": "added"
+    },
+    {
+     "name": "docs/public/manifest.webmanifest",
+     "status": "modified"
+    },
+    {
+     "name": "docs/quickstart.md",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "23929205144",
