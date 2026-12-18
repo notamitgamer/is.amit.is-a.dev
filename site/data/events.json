@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-18T15:15:23Z",
+ "updated": "2026-12-18T15:30:24Z",
  "events": [
+  {
+   "id": "23986253002",
+   "time": "2026-12-18T15:29:00Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1065",
+   "title": "diegiwg.is-a.bot",
+   "kind": "pr",
+   "text": "reviewed PR #1065 (approved)"
+  },
+  {
+   "id": "23986177979",
+   "time": "2026-12-18T15:28:20Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1065",
+   "title": "diegiwg.is-a.bot",
+   "kind": "pr",
+   "text": "reviewed PR #1065 (approved)"
+  },
+  {
+   "id": "23986125163",
+   "time": "2026-12-18T15:27:52Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1065",
+   "title": "diegiwg.is-a.bot",
+   "kind": "pr",
+   "text": "reviewed PR #1065 (commented)"
+  },
+  {
+   "id": "23986064223",
+   "time": "2026-12-18T15:27:22Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1064",
+   "title": "Add yoio language subdomains (en.yoio, pt.yoio, ...)",
+   "kind": "pr",
+   "text": "reviewed PR #1064 (approved)"
+  },
   {
    "id": "23984411280",
    "time": "2026-12-18T15:12:39Z",
