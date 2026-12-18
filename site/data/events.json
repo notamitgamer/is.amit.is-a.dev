@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:15:18Z",
+ "updated": "2026-12-18T22:45:22Z",
  "events": [
   {
    "id": "23986253002",
@@ -171,6 +171,26 @@
    "title": "Add marcelbruckner.json for domain configuration",
    "kind": "pr",
    "text": "reviewed PR #65572 (commented)"
+  },
+  {
+   "id": "30574856071",
+   "time": "2026-12-18T07:58:27Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/b71b620fb1427dc3055474137a2e8ed6b99800b7",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add jupediacal.json configuration file",
+    "Add email field to owner in jupediacal.json",
+    "Merge pull request #65571 from Todness/main"
+   ],
+   "files": [
+    {
+     "name": "domains/jupediacal.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23941385119",
@@ -731,6 +751,30 @@
    "text": "reviewed PR #65542 (approved)"
   },
   {
+   "id": "30575443562",
+   "time": "2026-12-18T05:49:18Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/9eaa5e4ff921fe894b9d2d477bc8527397a82ebc",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add fiderana.is-a.dev domain",
+    "Add Vercel verification for fiderana.is-a.dev",
+    "Merge pull request #65539 from Fiderana-17/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.fiderana.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/fiderana.json",
+     "status": "added"
+    }
+   ]
+  },
+  {
    "id": "23931094156",
    "time": "2026-12-18T05:49:11Z",
    "repo": "is-a-dev/register",
@@ -837,6 +881,30 @@
    "title": "Register sayit.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #65533"
+  },
+  {
+   "id": "30574832537",
+   "time": "2026-12-18T05:42:33Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/54906f966e4708f6f3d3790905bd58dee23536f5",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "chore(youssif): configure A records + Zoho Mail",
+    "chore(youssif): point A record to Vercel (216.198.79.1) + add _vercel verification with Zoho MX/TXT",
+    "Merge pull request #65531 from ymorningstar/email-zoho"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.youssif.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/youssif.json",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "23930605501",
@@ -1260,6 +1328,28 @@
    "title": "Unified top bar + smooth sidebar (Firefox-style)",
    "kind": "pr",
    "text": "closed PR #87"
+  },
+  {
+   "id": "30574926006",
+   "time": "2026-12-18T02:11:43Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/6106966798ceb209b52d5a290f45c8ed3c4c5dd9",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to ui/unified-header-sidebar",
+   "commits": [
+    "Fill the sidebar toggle icon's left panel while the sidebar is open"
+   ],
+   "files": [
+    {
+     "name": "app/static/app.css",
+     "status": "modified"
+    },
+    {
+     "name": "app/templates/_navbar.html",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "30568457281",
