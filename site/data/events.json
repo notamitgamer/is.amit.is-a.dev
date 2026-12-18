@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-17T12:30:25Z",
+ "updated": "2026-12-18T02:00:19Z",
  "events": [
+  {
+   "id": "23914797223",
+   "time": "2026-12-18T01:57:59Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/pull/87",
+   "title": "Unified top bar + smooth sidebar (Firefox-style)",
+   "kind": "pr",
+   "text": "labeled PR #87"
+  },
+  {
+   "id": "23914663441",
+   "time": "2026-12-18T01:57:51Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/pull/87",
+   "title": "Unified top bar + smooth sidebar (Firefox-style)",
+   "kind": "pr",
+   "text": "opened PR #87"
+  },
   {
    "id": "30433465277",
    "time": "2026-12-17T05:55:57Z",
