@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-18T06:15:31Z",
+ "updated": "2026-12-18T06:30:47Z",
  "events": [
+  {
+   "id": "23933882364",
+   "time": "2026-12-18T06:26:13Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65559",
+   "title": "Add rijviislam.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65559 (approved)"
+  },
+  {
+   "id": "23933601147",
+   "time": "2026-12-18T06:22:33Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65559",
+   "title": "Add rijviislam.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65559 (commented)"
+  },
+  {
+   "id": "23933582120",
+   "time": "2026-12-18T06:22:09Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65558",
+   "title": "Register musivane.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65558"
+  },
+  {
+   "id": "23933581848",
+   "time": "2026-12-18T06:22:09Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65558",
+   "title": "Register musivane.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65558"
+  },
+  {
+   "id": "23933571493",
+   "time": "2026-12-18T06:22:09Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65558#issuecomment-7832220667",
+   "title": "Register musivane.is-a.dev",
+   "kind": "comment",
+   "text": "commented on PR #65558"
+  },
+  {
+   "id": "23933484517",
+   "time": "2026-12-18T06:21:02Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65558",
+   "title": "Register musivane.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65558 (commented)"
+  },
+  {
+   "id": "23933571898",
+   "time": "2026-12-18T06:21:01Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65558",
+   "title": "Register musivane.is-a.dev",
+   "kind": "pr",
+   "text": "closed PR #65558"
+  },
+  {
+   "id": "23933312519",
+   "time": "2026-12-18T06:18:44Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65556",
+   "title": "Add avneeshbhaskar.is-a.dev domain",
+   "kind": "pr",
+   "text": "reviewed PR #65556 (approved)"
+  },
+  {
+   "id": "23933221521",
+   "time": "2026-12-18T06:17:32Z",
+   "repo": "notamitgamer/bsc",
+   "url": "https://github.com/notamitgamer/bsc/pull/172",
+   "title": "ui: search focus frame, Semesters dropdown, hero illustration",
+   "kind": "pr",
+   "text": "reviewed PR #172 (approved)"
+  },
   {
    "id": "23932641724",
    "time": "2026-12-18T06:10:13Z",
