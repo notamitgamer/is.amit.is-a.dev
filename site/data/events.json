@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-18T13:30:28Z",
+ "updated": "2026-12-18T15:15:23Z",
  "events": [
+  {
+   "id": "23984411280",
+   "time": "2026-12-18T15:12:39Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1063#issuecomment-7844522998",
+   "title": "Update CNAME record in beanis.json",
+   "kind": "comment",
+   "text": "commented on PR #1063"
+  },
+  {
+   "id": "23984361714",
+   "time": "2026-12-18T15:12:15Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1063",
+   "title": "Update CNAME record in beanis.json",
+   "kind": "pr",
+   "text": "reviewed PR #1063 (commented)"
+  },
+  {
+   "id": "23984412894",
+   "time": "2026-12-18T15:12:14Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1063",
+   "title": "Update CNAME record in beanis.json",
+   "kind": "pr",
+   "text": "closed PR #1063"
+  },
+  {
+   "id": "23984102660",
+   "time": "2026-12-18T15:10:04Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1062",
+   "title": "Add GitHub Pages challenge JSON configuration",
+   "kind": "pr",
+   "text": "reviewed PR #1062 (approved)"
+  },
+  {
+   "id": "23983887194",
+   "time": "2026-12-18T15:08:21Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1062",
+   "title": "Add GitHub Pages challenge JSON configuration",
+   "kind": "pr",
+   "text": "reviewed PR #1062 (commented)"
+  },
+  {
+   "id": "23983846449",
+   "time": "2026-12-18T15:08:04Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1061",
+   "title": "Add JSON configuration for GitHub Pages challenge",
+   "kind": "pr",
+   "text": "reviewed PR #1061 (approved)"
+  },
+  {
+   "id": "23983299223",
+   "time": "2026-12-18T15:04:30Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1055",
+   "title": "Register dx.is-a.bot",
+   "kind": "pr",
+   "text": "reviewed PR #1055 (approved)"
+  },
+  {
+   "id": "23983208210",
+   "time": "2026-12-18T15:04:02Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/pull/1061",
+   "title": "Add JSON configuration for GitHub Pages challenge",
+   "kind": "pr",
+   "text": "reviewed PR #1061 (commented)"
+  },
   {
    "id": "23941787603",
    "time": "2026-12-18T08:02:50Z",
