@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:00:24Z",
+ "updated": "2026-12-18T20:15:20Z",
  "events": [
   {
    "id": "23986253002",
@@ -905,6 +905,26 @@
    "text": "reviewed PR #65526 (commented)"
   },
   {
+   "id": "30564408318",
+   "time": "2026-12-18T05:35:23Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/d16bf11ffa9acc11f3951858b454d83636c5e1d6",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add Zoho mail records for danieldigitalstudio",
+    "Use GitHub Pages A records with Zoho mail records",
+    "Merge pull request #65523 from nikolasdaniel491-max/zoho-mail-danieldigitalstudio"
+   ],
+   "files": [
+    {
+     "name": "domains/danieldigitalstudio.json",
+     "status": "modified"
+    }
+   ]
+  },
+  {
    "id": "23930106972",
    "time": "2026-12-18T05:35:15Z",
    "repo": "is-a-dev/register",
@@ -1038,6 +1058,25 @@
    "title": "Add buildoraa.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #65520"
+  },
+  {
+   "id": "30563737540",
+   "time": "2026-12-18T05:28:51Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/65ce339c5614a9f79fdec50731cc9b8d0a5c7c2b",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Create alsekem.json",
+    "Merge pull request #65511 from tiVan0/tiVan0-patch-1"
+   ],
+   "files": [
+    {
+     "name": "domains/alsekem.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23929637668",
