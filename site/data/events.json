@@ -1,6 +1,231 @@
 {
- "updated": "2026-12-18T05:45:44Z",
+ "updated": "2026-12-18T06:00:31Z",
  "events": [
+  {
+   "id": "23931692644",
+   "time": "2026-12-18T05:57:28Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65554",
+   "title": "Add cloud-not-included.json configuration file",
+   "kind": "pr",
+   "text": "reviewed PR #65554 (commented)"
+  },
+  {
+   "id": "23931649427",
+   "time": "2026-12-18T05:56:51Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65552",
+   "title": "Add saadali.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65552 (approved)"
+  },
+  {
+   "id": "23931588602",
+   "time": "2026-12-18T05:56:02Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65552",
+   "title": "Add saadali.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65552 (commented)"
+  },
+  {
+   "id": "23931563086",
+   "time": "2026-12-18T05:55:38Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65551",
+   "title": "Create kibbles.json",
+   "kind": "pr",
+   "text": "reviewed PR #65551 (approved)"
+  },
+  {
+   "id": "23931514744",
+   "time": "2026-12-18T05:54:58Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65551",
+   "title": "Create kibbles.json",
+   "kind": "pr",
+   "text": "reviewed PR #65551 (commented)"
+  },
+  {
+   "id": "23931489124",
+   "time": "2026-12-18T05:54:42Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65549",
+   "title": "LinuxIDE Request",
+   "kind": "pr",
+   "text": "reviewed PR #65549 (commented)"
+  },
+  {
+   "id": "23931502963",
+   "time": "2026-12-18T05:54:40Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65549",
+   "title": "LinuxIDE Request",
+   "kind": "pr",
+   "text": "labeled PR #65549"
+  },
+  {
+   "id": "23931502519",
+   "time": "2026-12-18T05:54:40Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65549",
+   "title": "LinuxIDE Request",
+   "kind": "pr",
+   "text": "labeled PR #65549"
+  },
+  {
+   "id": "23931444807",
+   "time": "2026-12-18T05:54:01Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65549",
+   "title": "LinuxIDE Request",
+   "kind": "pr",
+   "text": "reviewed PR #65549 (commented)"
+  },
+  {
+   "id": "23931489973",
+   "time": "2026-12-18T05:53:59Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65549",
+   "title": "LinuxIDE Request",
+   "kind": "pr",
+   "text": "closed PR #65549"
+  },
+  {
+   "id": "23931419007",
+   "time": "2026-12-18T05:53:43Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65546",
+   "title": "Add mahm0udhazem.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65546 (approved)"
+  },
+  {
+   "id": "23931390193",
+   "time": "2026-12-18T05:53:15Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65546",
+   "title": "Add mahm0udhazem.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65546 (commented)"
+  },
+  {
+   "id": "23931335845",
+   "time": "2026-12-18T05:52:30Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65545",
+   "title": "Add ladybug-cat-noir.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65545 (commented)"
+  },
+  {
+   "id": "23931379962",
+   "time": "2026-12-18T05:52:29Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65545",
+   "title": "Add ladybug-cat-noir.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65545"
+  },
+  {
+   "id": "23931379696",
+   "time": "2026-12-18T05:52:29Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65545",
+   "title": "Add ladybug-cat-noir.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65545"
+  },
+  {
+   "id": "23931289523",
+   "time": "2026-12-18T05:51:52Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65543",
+   "title": "Register youss.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65543 (approved)"
+  },
+  {
+   "id": "23931204210",
+   "time": "2026-12-18T05:50:40Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65543",
+   "title": "Register youss.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65543 (commented)"
+  },
+  {
+   "id": "23931176592",
+   "time": "2026-12-18T05:50:17Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65542",
+   "title": "Register parikshit.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65542 (approved)"
+  },
+  {
+   "id": "23931094156",
+   "time": "2026-12-18T05:49:11Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65539",
+   "title": "fiderana.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65539 (approved)"
+  },
+  {
+   "id": "23931045751",
+   "time": "2026-12-18T05:48:25Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65539",
+   "title": "fiderana.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65539 (commented)"
+  },
+  {
+   "id": "23930960550",
+   "time": "2026-12-18T05:47:14Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65538",
+   "title": "beanfolio.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65538 (commented)"
+  },
+  {
+   "id": "23931001674",
+   "time": "2026-12-18T05:47:13Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65538",
+   "title": "beanfolio.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65538"
+  },
+  {
+   "id": "23931001441",
+   "time": "2026-12-18T05:47:13Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65538",
+   "title": "beanfolio.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65538"
+  },
+  {
+   "id": "23930887116",
+   "time": "2026-12-18T05:46:13Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65535",
+   "title": "Add nachopalomares.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65535 (approved)"
+  },
+  {
+   "id": "23930847023",
+   "time": "2026-12-18T05:45:40Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65535",
+   "title": "Add nachopalomares.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65535 (commented)"
+  },
   {
    "id": "23930832213",
    "time": "2026-12-18T05:45:27Z",
