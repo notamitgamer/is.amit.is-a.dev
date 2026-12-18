@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:15:20Z",
+ "updated": "2026-12-18T21:00:26Z",
  "events": [
   {
    "id": "23986253002",
@@ -1160,6 +1160,24 @@
    "text": "closed PR #87"
   },
   {
+   "id": "30568457281",
+   "time": "2026-12-18T02:05:58Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/a95ae6c2fd84caf0eea3ed5078e8fb53355aca6d",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to ui/unified-header-sidebar",
+   "commits": [
+    "Use px for sidebar widths so every browser agrees on the size"
+   ],
+   "files": [
+    {
+     "name": "app/static/app.css",
+     "status": "modified"
+    }
+   ]
+  },
+  {
    "id": "23914797223",
    "time": "2026-12-18T01:57:59Z",
    "repo": "notamitgamer/cdnV2",
@@ -1176,6 +1194,15 @@
    "title": "Unified top bar + smooth sidebar (Firefox-style)",
    "kind": "pr",
    "text": "opened PR #87"
+  },
+  {
+   "id": "30567617325",
+   "time": "2026-12-18T01:57:28Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2",
+   "title": "",
+   "kind": "other",
+   "text": "created branch ui/unified-header-sidebar"
   },
   {
    "id": "30537505459",
