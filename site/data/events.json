@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:45:22Z",
+ "updated": "2026-12-18T23:15:23Z",
  "events": [
   {
    "id": "23986253002",
@@ -36,6 +36,28 @@
    "title": "Add yoio language subdomains (en.yoio, pt.yoio, ...)",
    "kind": "pr",
    "text": "reviewed PR #1064 (approved)"
+  },
+  {
+   "id": "30577984256",
+   "time": "2026-12-18T15:17:18Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/b4736c5fe6fba8dedc6c02a645c2c663b710de00",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add bottom-right Powered by watermark badge"
+   ],
+   "files": [
+    {
+     "name": "app/static/app.css",
+     "status": "modified"
+    },
+    {
+     "name": "app/templates/base.html",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "23984411280",
