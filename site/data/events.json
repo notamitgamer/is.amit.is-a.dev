@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-18T07:30:23Z",
+ "updated": "2026-12-18T08:00:30Z",
  "events": [
+  {
+   "id": "23941530999",
+   "time": "2026-12-18T08:00:06Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65573",
+   "title": "Add scottdanmu.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65573 (commented)"
+  },
+  {
+   "id": "23941512215",
+   "time": "2026-12-18T07:59:50Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65572",
+   "title": "Add marcelbruckner.json for domain configuration",
+   "kind": "pr",
+   "text": "reviewed PR #65572 (approved)"
+  },
+  {
+   "id": "23941402821",
+   "time": "2026-12-18T07:58:32Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65572",
+   "title": "Add marcelbruckner.json for domain configuration",
+   "kind": "pr",
+   "text": "reviewed PR #65572 (commented)"
+  },
+  {
+   "id": "23941385119",
+   "time": "2026-12-18T07:58:20Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65571",
+   "title": "Register jupediacal.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65571 (approved)"
+  },
+  {
+   "id": "23941366899",
+   "time": "2026-12-18T07:58:08Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65571",
+   "title": "Register jupediacal.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65571 (commented)"
+  },
   {
    "id": "23938539436",
    "time": "2026-12-18T07:24:33Z",
