@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:00:26Z",
+ "updated": "2026-12-18T21:15:23Z",
  "events": [
   {
    "id": "23986253002",
@@ -406,6 +406,41 @@
    "title": "Add avneeshbhaskar.is-a.dev domain",
    "kind": "pr",
    "text": "reviewed PR #65556 (approved)"
+  },
+  {
+   "id": "30568592514",
+   "time": "2026-12-18T06:17:44Z",
+   "repo": "notamitgamer/bsc",
+   "url": "https://github.com/notamitgamer/bsc/commit/278cc7cc22a53eefe2336e368ec37a781726c348",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "ui: remove blue focus frame on search input, restyle Semesters dropdown",
+    "ui: boxy hero illustration (light/dark SVG) on the right of the home page",
+    "ui: simplify hero illustration to one card and an offset block",
+    "ui: outline-only hero illustration with grid fading from the bottom-right corner",
+    "ui: hero is now only a large grid fading from the bottom-right corner",
+    "Merge pull request #172 from notamitgamer/ui/search-focus-dropdown-hero"
+   ],
+   "files": [
+    {
+     "name": "docs/.vitepress/theme/sharp.css",
+     "status": "modified"
+    },
+    {
+     "name": "docs/index.md",
+     "status": "modified"
+    },
+    {
+     "name": "docs/public/hero_dark.svg",
+     "status": "added"
+    },
+    {
+     "name": "docs/public/hero_light.svg",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23933221521",
