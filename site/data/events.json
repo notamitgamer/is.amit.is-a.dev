@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-18T08:00:30Z",
+ "updated": "2026-12-18T08:15:18Z",
  "events": [
+  {
+   "id": "23941787603",
+   "time": "2026-12-18T08:02:50Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65573",
+   "title": "Add scottdanmu.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65573"
+  },
+  {
+   "id": "23941787320",
+   "time": "2026-12-18T08:02:50Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65573",
+   "title": "Add scottdanmu.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65573"
+  },
+  {
+   "id": "23941773193",
+   "time": "2026-12-18T08:02:50Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65573#issuecomment-7834331369",
+   "title": "Add scottdanmu.is-a.dev",
+   "kind": "comment",
+   "text": "commented on PR #65573"
+  },
   {
    "id": "23941530999",
    "time": "2026-12-18T08:00:06Z",
@@ -9,6 +36,15 @@
    "title": "Add scottdanmu.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #65573 (commented)"
+  },
+  {
+   "id": "23941764887",
+   "time": "2026-12-18T08:00:04Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65573",
+   "title": "Add scottdanmu.is-a.dev",
+   "kind": "pr",
+   "text": "closed PR #65573"
   },
   {
    "id": "23941512215",
@@ -979,6 +1015,32 @@
    "files": [
     {
      "name": "app/static/app.js",
+     "status": "modified"
+    }
+   ]
+  },
+  {
+   "id": "30516228307",
+   "time": "2026-12-17T05:44:34Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/646670153650fd967c40a15be5a96d9e3b483eea",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Version app icon URLs so installed PWAs pick up the new logo"
+   ],
+   "files": [
+    {
+     "name": "app/main.py",
+     "status": "modified"
+    },
+    {
+     "name": "app/templates/_sidebar.html",
+     "status": "modified"
+    },
+    {
+     "name": "app/templates/base.html",
      "status": "modified"
     }
    ]
