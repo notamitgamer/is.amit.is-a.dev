@@ -1,6 +1,123 @@
 {
- "updated": "2026-12-18T02:00:19Z",
+ "updated": "2026-12-18T05:30:26Z",
  "events": [
+  {
+   "id": "23929697589",
+   "time": "2026-12-18T05:29:27Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65521",
+   "title": "Add verify-2l7vu1i75egkn102czoiqsaw.darknet TXT record",
+   "kind": "pr",
+   "text": "reviewed PR #65521 (commented)"
+  },
+  {
+   "id": "23929666590",
+   "time": "2026-12-18T05:29:01Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65520",
+   "title": "Add buildoraa.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65520 (commented)"
+  },
+  {
+   "id": "23929686989",
+   "time": "2026-12-18T05:29:00Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65520",
+   "title": "Add buildoraa.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65520"
+  },
+  {
+   "id": "23929686738",
+   "time": "2026-12-18T05:29:00Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65520",
+   "title": "Add buildoraa.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65520"
+  },
+  {
+   "id": "23929637668",
+   "time": "2026-12-18T05:28:37Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65511",
+   "title": "Add alsekem.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65511 (approved)"
+  },
+  {
+   "id": "23929593767",
+   "time": "2026-12-18T05:28:00Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65511",
+   "title": "Add alsekem.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65511 (commented)"
+  },
+  {
+   "id": "23929572118",
+   "time": "2026-12-18T05:27:36Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65499",
+   "title": "Register ai-notes.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65499"
+  },
+  {
+   "id": "23929565192",
+   "time": "2026-12-18T05:27:10Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65499",
+   "title": "Register ai-notes.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65499"
+  },
+  {
+   "id": "23929564778",
+   "time": "2026-12-18T05:27:10Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65499",
+   "title": "Register ai-notes.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65499"
+  },
+  {
+   "id": "23929534784",
+   "time": "2026-12-18T05:27:10Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65499#issuecomment-7831253114",
+   "title": "Register ai-notes.is-a.dev",
+   "kind": "comment",
+   "text": "commented on PR #65499"
+  },
+  {
+   "id": "23929503739",
+   "time": "2026-12-18T05:26:45Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65499",
+   "title": "Register ai-notes.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65499 (commented)"
+  },
+  {
+   "id": "23929535519",
+   "time": "2026-12-18T05:26:44Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65499",
+   "title": "Register ai-notes.is-a.dev",
+   "kind": "pr",
+   "text": "closed PR #65499"
+  },
+  {
+   "id": "23929205144",
+   "time": "2026-12-18T04:52:20Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/pull/87",
+   "title": "Unified top bar + smooth sidebar (Firefox-style)",
+   "kind": "pr",
+   "text": "closed PR #87"
+  },
   {
    "id": "23914797223",
    "time": "2026-12-18T01:57:59Z",
