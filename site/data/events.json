@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:00:24Z",
+ "updated": "2026-12-19T11:30:21Z",
  "events": [
   {
    "id": "23986253002",
@@ -1612,6 +1612,36 @@
    "title": "Unified top bar + smooth sidebar (Firefox-style)",
    "kind": "pr",
    "text": "closed PR #87"
+  },
+  {
+   "id": "30633683899",
+   "time": "2026-12-18T04:51:52Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/692209ea2496f16de9aec6cc6e825c636c251080",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to ui/unified-header-sidebar",
+   "commits": [
+    "Sidebar polish: rail labels, hover peek, resizable width, swipe-to-close drawer"
+   ],
+   "files": [
+    {
+     "name": "app/static/app.css",
+     "status": "modified"
+    },
+    {
+     "name": "app/static/pane.js",
+     "status": "modified"
+    },
+    {
+     "name": "app/templates/_sidebar.html",
+     "status": "modified"
+    },
+    {
+     "name": "app/templates/base.html",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "30574926006",
