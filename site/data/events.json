@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-19T13:00:22Z",
+ "updated": "2026-12-19T13:30:23Z",
  "events": [
+  {
+   "id": "24076610592",
+   "time": "2026-12-19T13:27:49Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65659",
+   "title": "Update adarshsingh.json",
+   "kind": "pr",
+   "text": "reviewed PR #65659 (approved)"
+  },
+  {
+   "id": "24076452442",
+   "time": "2026-12-19T13:24:55Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65659",
+   "title": "Update adarshsingh.json",
+   "kind": "pr",
+   "text": "reviewed PR #65659 (commented)"
+  },
+  {
+   "id": "24076351961",
+   "time": "2026-12-19T13:23:08Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65658",
+   "title": "Create _vercel.sanjoyaich.json",
+   "kind": "pr",
+   "text": "reviewed PR #65658 (approved)"
+  },
+  {
+   "id": "24076299028",
+   "time": "2026-12-19T13:22:11Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65702",
+   "title": "Create sanjoyaich.json",
+   "kind": "pr",
+   "text": "reviewed PR #65702 (approved)"
+  },
+  {
+   "id": "24076251618",
+   "time": "2026-12-19T13:21:18Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65702",
+   "title": "Create sanjoyaich.json",
+   "kind": "pr",
+   "text": "reviewed PR #65702 (commented)"
+  },
+  {
+   "id": "24076201551",
+   "time": "2026-12-19T13:20:23Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65657",
+   "title": "Add Vercel verification for malekbaouindi.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65657 (approved)"
+  },
+  {
+   "id": "24076196672",
+   "time": "2026-12-19T13:20:18Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65657",
+   "title": "Add Vercel verification for malekbaouindi.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65657 (commented)"
+  },
   {
    "id": "24075096727",
    "time": "2026-12-19T13:00:13Z",
