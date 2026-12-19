@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:45:33Z",
+ "updated": "2026-12-19T01:30:20Z",
  "events": [
   {
    "id": "23986253002",
@@ -986,6 +986,34 @@
    "text": "reviewed PR #65531 (approved)"
   },
   {
+   "id": "30588482826",
+   "time": "2026-12-18T05:41:24Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/e53c71b8941fd19f57ebf6b36494a1c143493121",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Create anuhas.json",
+    "Add Vercel configuration file for domain verification",
+    "Rename anuhas.json to domains/anuhas.json",
+    "Rename _vercel.anuhas.json to domains/_vercel.anuhas.json",
+    "Merge branch 'main' into main",
+    "Merge branch 'is-a-dev:main' into main",
+    "Merge pull request #65530 from anuhasip/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.anuhas.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/anuhas.json",
+     "status": "added"
+    }
+   ]
+  },
+  {
    "id": "23930472588",
    "time": "2026-12-18T05:40:25Z",
    "repo": "is-a-dev/register",
@@ -1002,6 +1030,30 @@
    "title": "Register anuhas.is-a.dev",
    "kind": "pr",
    "text": "reviewed PR #65530 (commented)"
+  },
+  {
+   "id": "30588275854",
+   "time": "2026-12-18T05:39:31Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/208c145baa6d2a6c868e60c0aab4a61482ee104b",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Create shikhar-gupta.json",
+    "Add JSON configuration for Vercel domain",
+    "Merge pull request #65529 from ShikharGupta0813/main"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.shikhar-gupta.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/shikhar-gupta.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23930386551",
