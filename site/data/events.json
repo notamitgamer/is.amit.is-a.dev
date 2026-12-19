@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:45:18Z",
+ "updated": "2026-12-19T04:30:23Z",
  "events": [
   {
    "id": "23986253002",
@@ -175,6 +175,25 @@
    "title": "Add scottdanmu.is-a.dev",
    "kind": "pr",
    "text": "closed PR #65573"
+  },
+  {
+   "id": "30602078851",
+   "time": "2026-12-18T07:59:57Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/f6937815baae307762a410d8d5324ef0c9939050",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add marcelbruckner.json for domain configuration",
+    "Merge pull request #65572 from Marceltov/Register-marcelbruckner"
+   ],
+   "files": [
+    {
+     "name": "domains/marcelbruckner.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23941512215",
