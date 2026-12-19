@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:15:17Z",
+ "updated": "2026-12-19T19:30:23Z",
  "events": [
   {
    "id": "24083024376",
@@ -720,6 +720,39 @@
    "title": "Admin login: GitHub only, remove username/password form",
    "kind": "comment",
    "text": "commented on PR #95"
+  },
+  {
+   "id": "30670420636",
+   "time": "2026-12-19T06:18:13Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/7339ca75e231c20a2120da31ced7e5141b817869",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Admin: don't flash the login form when already signed in",
+    "Admin: show a loading spinner while a signed-in page loads",
+    "Add /notice page, homepage one-liner about token-only uploads, and an owner-only note on the admin login",
+    "Merge pull request #92 from notamitgamer/fix/admin-login-flash"
+   ],
+   "files": [
+    {
+     "name": "app/admin.py",
+     "status": "modified"
+    },
+    {
+     "name": "app/main.py",
+     "status": "modified"
+    },
+    {
+     "name": "app/templates/_listing.html",
+     "status": "modified"
+    },
+    {
+     "name": "app/templates/notice.html",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "30669271996",
@@ -22136,15 +22169,6 @@
    "title": "Register subdomain: gsardar",
    "kind": "pr",
    "text": "labeled PR #63166"
-  },
-  {
-   "id": "21707297452",
-   "time": "2026-11-30T08:34:00Z",
-   "repo": "is-a-dev/register",
-   "url": "https://github.com/is-a-dev/register/pull/63164",
-   "title": "Register personal URL shortener",
-   "kind": "pr",
-   "text": "reviewed PR #63164 (approved)"
   }
  ]
 }
