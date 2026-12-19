@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:45:19Z",
+ "updated": "2026-12-19T06:00:29Z",
  "events": [
   {
    "id": "23986253002",
@@ -705,6 +705,31 @@
    "title": "Add cloud-not-included.json configuration file",
    "kind": "pr",
    "text": "closed PR #65554"
+  },
+  {
+   "id": "30608746747",
+   "time": "2026-12-18T05:57:15Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/a4f62f7b8441f2e3d699952d211929c5f9b6a3fa",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add saadali.is-a.dev",
+    "Use both recommended Vercel A records",
+    "Add Vercel domain verification TXT record",
+    "Merge pull request #65552 from saintshanks/add-saadali-is-a-dev"
+   ],
+   "files": [
+    {
+     "name": "domains/_vercel.saadali.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/saadali.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23931649427",
