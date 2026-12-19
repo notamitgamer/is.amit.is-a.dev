@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-19T14:45:22Z",
+ "updated": "2026-12-19T15:00:26Z",
  "events": [
+  {
+   "id": "24081265367",
+   "time": "2026-12-19T14:51:15Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65622",
+   "title": "Add erythraean.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65622 (approved)"
+  },
+  {
+   "id": "24081234445",
+   "time": "2026-12-19T14:50:42Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65622",
+   "title": "Add erythraean.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65622 (commented)"
+  },
+  {
+   "id": "24081225936",
+   "time": "2026-12-19T14:50:27Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65621",
+   "title": "Register breeze.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65621"
+  },
+  {
+   "id": "24081225639",
+   "time": "2026-12-19T14:50:27Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65621",
+   "title": "Register breeze.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65621"
+  },
+  {
+   "id": "24081221559",
+   "time": "2026-12-19T14:50:27Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65621#issuecomment-7869112807",
+   "title": "Register breeze.is-a.dev",
+   "kind": "comment",
+   "text": "commented on PR #65621"
+  },
+  {
+   "id": "24081150663",
+   "time": "2026-12-19T14:49:12Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65621",
+   "title": "Register breeze.is-a.dev",
+   "kind": "pr",
+   "text": "reviewed PR #65621 (commented)"
+  },
+  {
+   "id": "24081222397",
+   "time": "2026-12-19T14:49:11Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65621",
+   "title": "Register breeze.is-a.dev",
+   "kind": "pr",
+   "text": "closed PR #65621"
+  },
+  {
+   "id": "24081114380",
+   "time": "2026-12-19T14:48:19Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65616",
+   "title": "Request NS delegation for szaby.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65616"
+  },
+  {
+   "id": "24081114227",
+   "time": "2026-12-19T14:48:19Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65616",
+   "title": "Request NS delegation for szaby.is-a.dev",
+   "kind": "pr",
+   "text": "labeled PR #65616"
+  },
+  {
+   "id": "24081113865",
+   "time": "2026-12-19T14:48:19Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65616",
+   "title": "Request NS delegation for szaby.is-a.dev",
+   "kind": "pr",
+   "text": "unlabeled PR #65616"
+  },
+  {
+   "id": "24081101117",
+   "time": "2026-12-19T14:48:19Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65616#issuecomment-7869082195",
+   "title": "Request NS delegation for szaby.is-a.dev",
+   "kind": "comment",
+   "text": "commented on PR #65616"
+  },
   {
    "id": "24080924027",
    "time": "2026-12-19T14:45:13Z",
@@ -2685,6 +2784,15 @@
    "title": "Add email & update to use yapmb org for repo for mod.is-a.bot",
    "kind": "pr",
    "text": "closed PR #1045"
+  },
+  {
+   "id": "24081101064",
+   "time": "2026-12-14T21:45:39Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/pull/65616",
+   "title": "Request NS delegation for szaby.is-a.dev",
+   "kind": "pr",
+   "text": "closed PR #65616"
   },
   {
    "id": "30328642224",
@@ -22385,60 +22493,6 @@
    "title": "Add AppScreen to Design and UI",
    "kind": "pr",
    "text": "closed PR #261"
-  },
-  {
-   "id": "22925022541",
-   "time": "2026-11-16T16:12:09Z",
-   "repo": "wdhdev/free-for-life",
-   "url": "https://github.com/wdhdev/free-for-life/pull/266",
-   "title": "Add BillDog to Payments and Billing",
-   "kind": "pr",
-   "text": "closed PR #266"
-  },
-  {
-   "id": "22924902609",
-   "time": "2026-11-15T16:35:12Z",
-   "repo": "wdhdev/free-for-life",
-   "url": "https://github.com/wdhdev/free-for-life/pull/265",
-   "title": "Add cheapllm.shop to APIs, Data and ML",
-   "kind": "pr",
-   "text": "closed PR #265"
-  },
-  {
-   "id": "22924657444",
-   "time": "2026-11-15T16:17:00Z",
-   "repo": "wdhdev/free-for-life",
-   "url": "https://github.com/wdhdev/free-for-life/pull/264",
-   "title": "Add openradar to APIs, Data and ML",
-   "kind": "pr",
-   "text": "closed PR #264"
-  },
-  {
-   "id": "21973975705",
-   "time": "2026-11-11T12:10:24Z",
-   "repo": "wdhdev/free-for-life",
-   "url": "https://github.com/wdhdev/free-for-life/pull/258",
-   "title": "Add SendRaven (Email) and Domainee (SSL)",
-   "kind": "pr",
-   "text": "closed PR #258"
-  },
-  {
-   "id": "22924044143",
-   "time": "2026-10-30T13:37:25Z",
-   "repo": "wdhdev/free-for-life",
-   "url": "https://github.com/wdhdev/free-for-life/pull/238",
-   "title": "Add a security category with ShieldLabs Anonymity Checker",
-   "kind": "pr",
-   "text": "closed PR #238"
-  },
-  {
-   "id": "22923985078",
-   "time": "2026-10-26T22:49:43Z",
-   "repo": "wdhdev/free-for-life",
-   "url": "https://github.com/wdhdev/free-for-life/pull/234",
-   "title": "Add ADHDEvaluations, AI Benchmark Index, Apostille Finder, Dish Directory, ESA Vendors, FuneralCompare, ITINAgents, MarriageLicense.fyi, Mem",
-   "kind": "pr",
-   "text": "closed PR #234"
   }
  ]
 }
