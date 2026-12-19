@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-19T12:15:19Z",
+ "updated": "2026-12-19T12:30:23Z",
  "events": [
+  {
+   "id": "24072969987",
+   "time": "2026-12-19T12:19:53Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/pull/95",
+   "title": "Admin login: GitHub only, remove username/password form",
+   "kind": "pr",
+   "text": "reviewed PR #95 (commented)"
+  },
   {
    "id": "24072319866",
    "time": "2026-12-19T12:07:28Z",
@@ -1279,6 +1288,25 @@
    "title": "Subdomain Register",
    "kind": "pr",
    "text": "reviewed PR #65529 (commented)"
+  },
+  {
+   "id": "30638255068",
+   "time": "2026-12-18T05:38:19Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/5ded1f4787edf03147f55c09dc3aaa711f5a0f57",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add wasimakhtar.json for domain configuration",
+    "Merge pull request #65528 from smallprojectscom/main"
+   ],
+   "files": [
+    {
+     "name": "domains/wasimakhtar.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23930315197",
