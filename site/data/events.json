@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:45:38Z",
+ "updated": "2026-12-19T16:30:21Z",
  "events": [
   {
    "id": "24083024376",
@@ -869,6 +869,32 @@
    "title": "Add JSON configuration for GitHub Pages challenge",
    "kind": "pr",
    "text": "reviewed PR #1061 (commented)"
+  },
+  {
+   "id": "30656670607",
+   "time": "2026-12-18T14:59:39Z",
+   "repo": "free-domains/is-a.bot",
+   "url": "https://github.com/free-domains/is-a.bot/commit/f59cdb67f84d47154c0be844322d199d1f0750c6",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Create dx.json",
+    "Create edgeonereclaim.dx.json",
+    "Update email address in dx.json",
+    "Update email address for owner in JSON file",
+    "Merge pull request #1055 from dox0633/main"
+   ],
+   "files": [
+    {
+     "name": "domains/dx.json",
+     "status": "added"
+    },
+    {
+     "name": "domains/edgeonereclaim.dx.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23941787603",
@@ -22037,15 +22063,6 @@
    "title": "Register personal URL shortener",
    "kind": "comment",
    "text": "commented on PR #63164"
-  },
-  {
-   "id": "21707033721",
-   "time": "2026-11-30T08:31:00Z",
-   "repo": "is-a-dev/register",
-   "url": "https://github.com/is-a-dev/register/pull/63164",
-   "title": "Register personal URL shortener",
-   "kind": "pr",
-   "text": "reviewed PR #63164 (dismissed)"
   }
  ]
 }
