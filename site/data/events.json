@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:30:24Z",
+ "updated": "2026-12-19T08:00:24Z",
  "events": [
   {
    "id": "23986253002",
@@ -1645,6 +1645,24 @@
    "text": "pushed to ui/unified-header-sidebar",
    "commits": [
     "Use px for sidebar widths so every browser agrees on the size"
+   ],
+   "files": [
+    {
+     "name": "app/static/app.css",
+     "status": "modified"
+    }
+   ]
+  },
+  {
+   "id": "30618393657",
+   "time": "2026-12-18T02:05:20Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/6dd511913a416567d373e9020e8960e22983a7d7",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to ui/unified-header-sidebar",
+   "commits": [
+    "Keep the sidebar open/close animation when reduced motion is on"
    ],
    "files": [
     {
