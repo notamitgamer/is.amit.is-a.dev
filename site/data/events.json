@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:15:18Z",
+ "updated": "2026-12-19T19:15:17Z",
  "events": [
   {
    "id": "24083024376",
@@ -720,6 +720,25 @@
    "title": "Admin login: GitHub only, remove username/password form",
    "kind": "comment",
    "text": "commented on PR #95"
+  },
+  {
+   "id": "30669271996",
+   "time": "2026-12-19T06:03:23Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/commit/f4f1d9b432a4f0d42c56d494e7d6d40ddd469c4c",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Admin: style select dropdowns like the inputs (token expiry no longer uses the browser default)",
+    "Merge pull request #91 from notamitgamer/fix/admin-select-style"
+   ],
+   "files": [
+    {
+     "name": "app/admin.py",
+     "status": "modified"
+    }
+   ]
   },
   {
    "id": "30657645156",
@@ -22126,15 +22145,6 @@
    "title": "Register personal URL shortener",
    "kind": "pr",
    "text": "reviewed PR #63164 (approved)"
-  },
-  {
-   "id": "21707246958",
-   "time": "2026-11-30T08:33:25Z",
-   "repo": "is-a-dev/register",
-   "url": "https://github.com/is-a-dev/register/pull/63164",
-   "title": "Register personal URL shortener",
-   "kind": "pr",
-   "text": "reviewed PR #63164 (dismissed)"
   }
  ]
 }
