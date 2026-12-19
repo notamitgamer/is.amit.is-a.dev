@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:15:23Z",
+ "updated": "2026-12-19T05:45:19Z",
  "events": [
   {
    "id": "23986253002",
@@ -988,6 +988,25 @@
    "title": "beanfolio.is-a.dev",
    "kind": "pr",
    "text": "labeled PR #65538"
+  },
+  {
+   "id": "30607751244",
+   "time": "2026-12-18T05:46:21Z",
+   "repo": "is-a-dev/register",
+   "url": "https://github.com/is-a-dev/register/commit/1dd9139d9ff213d43f1e1b6eeefb9b9dc31c9af6",
+   "title": "",
+   "kind": "push",
+   "text": "pushed to main",
+   "commits": [
+    "Add nachopalomares.is-a.dev",
+    "Merge pull request #65535 from nachopalomares/main"
+   ],
+   "files": [
+    {
+     "name": "domains/nachopalomares.json",
+     "status": "added"
+    }
+   ]
   },
   {
    "id": "23930887116",
