@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-19T12:00:24Z",
+ "updated": "2026-12-19T12:15:19Z",
  "events": [
+  {
+   "id": "24072319866",
+   "time": "2026-12-19T12:07:28Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/pull/95",
+   "title": "Admin login: GitHub only, remove username/password form",
+   "kind": "pr",
+   "text": "reviewed PR #95 (commented)"
+  },
+  {
+   "id": "24072285666",
+   "time": "2026-12-19T12:06:48Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/pull/95",
+   "title": "Admin login: GitHub only, remove username/password form",
+   "kind": "pr",
+   "text": "reviewed PR #95 (commented)"
+  },
+  {
+   "id": "24072224580",
+   "time": "2026-12-19T12:05:38Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/pull/95",
+   "title": "Admin login: GitHub only, remove username/password form",
+   "kind": "pr",
+   "text": "reviewed PR #95 (commented)"
+  },
+  {
+   "id": "24072156006",
+   "time": "2026-12-19T12:04:20Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/pull/95",
+   "title": "Admin login: GitHub only, remove username/password form",
+   "kind": "pr",
+   "text": "reviewed PR #95 (commented)"
+  },
+  {
+   "id": "24072123202",
+   "time": "2026-12-19T12:03:43Z",
+   "repo": "notamitgamer/cdnV2",
+   "url": "https://github.com/notamitgamer/cdnV2/pull/95",
+   "title": "Admin login: GitHub only, remove username/password form",
+   "kind": "pr",
+   "text": "reviewed PR #95 (commented)"
+  },
   {
    "id": "24071358715",
    "time": "2026-12-19T11:48:47Z",
